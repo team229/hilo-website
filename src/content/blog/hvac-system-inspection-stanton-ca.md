@@ -20,7 +20,7 @@ It also catches small problems early. A developing duct leak, a blocked return o
 
 An HVAC system inspection is a structured evaluation of how your system moves and conditions air. It covers equipment, controls, ductwork and airflow. It is different from a simple tune-up, because it looks at how the whole system performs in your home.
 
-Inspections often lead to related services. These include [HVAC maintenance](/services/hvac-services/), [duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair/), [duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing/) or [air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing/), depending on what the findings show.
+Inspections often lead to related services. These include [HVAC maintenance](/services/hvac-services), [duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair), [duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing) or [air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing), depending on what the findings show.
 
 ## What Does an Inspection Check?
 
@@ -52,7 +52,7 @@ These airflow problems often have simple causes, but you cannot see them from th
 
 Air balancing adjusts dampers, registers and airflow so each room gets the right amount of air. An inspection comes first because you cannot balance what you have not measured. HiLo Heating and Air states that every air balancing job starts with an inspection.
 
-ENERGY STAR makes a related point in its duct sealing guidance. After sealing and insulating ducts, it advises having a professional check that the system is balanced. You can read it in the ENERGY STAR duct sealing flyer. See HiLo's [HVAC air balancing service](/services/indoor-air-quality-solutions/hvac-air-balancing/) for details.
+ENERGY STAR makes a related point in its duct sealing guidance. After sealing and insulating ducts, it advises having a professional check that the system is balanced. You can read it in the ENERGY STAR duct sealing flyer. See HiLo's [HVAC air balancing service](/services/indoor-air-quality-solutions/hvac-air-balancing) for details.
 
 ## What Problems Can an Inspection Reveal?
 
@@ -60,9 +60,9 @@ Sometimes balancing alone cannot fix the issue. HiLo states that an inspection c
 
 Duct leaks are another common finding. The U.S. EPA's ENERGY STAR program states that in a typical house, about 20 to 30 percent of the air moving through the duct system is lost to leaks, holes and poor connections. If your inspection points there, consider:
 
-1. [Duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing/) for small gaps.
-2. [Duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair/) for damaged or disconnected sections.
-3. [Duct installation](/services/indoor-air-quality-solutions/duct-installation/) for new runs or undersized ducts.
+1. [Duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing) for small gaps.
+2. [Duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair) for damaged or disconnected sections.
+3. [Duct installation](/services/indoor-air-quality-solutions/duct-installation) for new runs or undersized ducts.
 
 ## How Do You Judge the Quality of an Inspection?
 
@@ -85,7 +85,7 @@ Quality shows in the method. Use this checklist to compare any provider of HVAC 
 
 ## Why Choose Local HVAC Services in Stanton, CA?
 
-Local HVAC services Stanton CA homeowners use can respond quickly. HiLo Heating and Air is headquartered at 8131 Electric Ave in Stanton. It lists same-day service availability and 24/7 emergency service. See its [Stanton service page](/service-areas/stanton/) for local details.
+Local HVAC services Stanton CA homeowners use can respond quickly. HiLo Heating and Air is headquartered at 8131 Electric Ave in Stanton. It lists same-day service availability and 24/7 emergency service. See its [Stanton service page](/service-areas/stanton) for local details.
 
 ## Frequently Asked Questions
 
@@ -183,4 +183,4 @@ Do not guess at comfort problems. Start with measurement, because inspection fin
 
 ## Schedule Your HVAC System Inspection
 
-Ready to find out what is behind your uneven temperatures? Contact HiLo Heating and Air to schedule an HVAC system inspection in Stanton or elsewhere in Orange County. Call (714) 853-5534 or [request service online](/contact-us/). The company lists free estimates and same-day service availability.
+Ready to find out what is behind your uneven temperatures? Contact HiLo Heating and Air to schedule an HVAC system inspection in Stanton or elsewhere in Orange County. Call (714) 853-5534 or [request service online](/contact-us). The company lists free estimates and same-day service availability.

@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { initUtmPersistence, getPersistedUtmParams } from '../utils/utmPersistence';
 import { markLeadSubmitted } from '../utils/leadTracking';
 
-// Ads conversion is fired once on /thank-you/ (see thank-you.astro). Do not
+// Ads conversion is fired once on /thank-you (see thank-you.astro). Do not
 // fire it here as well — that double counted every lead.
 
 const issues = [

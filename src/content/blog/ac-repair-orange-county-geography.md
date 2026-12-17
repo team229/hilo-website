@@ -1,5 +1,5 @@
 ---
-title: "How Geography Shapes the Way Cooling Systems Wear Out in [Orange County](/service-areas/orange-county/)"
+title: "How Geography Shapes the Way Cooling Systems Wear Out in [Orange County](/service-areas/orange-county)"
 description: "Why does your Orange County AC break down while a friend's near the coast runs fine? HiLo Heating & Air explains how inland heat and coastal salt drive local wear."
 date: 2026-08-30
 category: "AC Repair"
@@ -7,7 +7,7 @@ author: "Cody"
 image: "/images/blog/ac-repair-orange-county-geography.webp"
 ---
 
-Few regions pack as much climate variety into such a small area as this one, where a coastal breeze can keep beach neighborhoods mild while inland communities bake under triple-digit heat the very same afternoon. That gap matters more than most homeowners realize when a cooling system starts acting up, since the search for [air conditioning repair Orange County](/services/air-conditioning-services/) residents run often turns up very different diagnoses depending on how far the home sits from the water and how much daily heat stress the equipment absorbs.
+Few regions pack as much climate variety into such a small area as this one, where a coastal breeze can keep beach neighborhoods mild while inland communities bake under triple-digit heat the very same afternoon. That gap matters more than most homeowners realize when a cooling system starts acting up, since the search for [air conditioning repair Orange County](/services/air-conditioning-services) residents run often turns up very different diagnoses depending on how far the home sits from the water and how much daily heat stress the equipment absorbs.
 
 ## Why Inland Homes See More Frequent Breakdowns
 
@@ -45,4 +45,4 @@ A cooling system that receives attention suited to its specific location tends t
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)

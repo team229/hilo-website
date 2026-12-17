@@ -7,7 +7,7 @@ author: "Cody"
 image: "/images/blog/commercial-hvac-services-guide.webp"
 ---
 
-[Commercial HVAC services](/services/commercial-hvac-services/) cover the repair, maintenance, and installation of heating and cooling equipment in business properties, including rooftop package units, multi-zone systems, and commercial furnaces, which differ in size, controls, and code requirements from residential home systems. Businesses typically need commercial HVAC services when a system fails during operating hours, when a maintenance contract is due, or when an aging rooftop unit needs replacement before it fails during a busy season. HiLo Heating & Air provides commercial HVAC services, including [emergency heating repair](/services/hvac-services/emergency-hvac-repair/) and [furnace repair](/services/heating-services/heating-repair/), for offices, restaurants, retail, warehouses, and medical facilities across [Orange County](/service-areas/orange-county/) and [Los Angeles](/service-areas/los-angeles/).
+[Commercial HVAC services](/services/commercial-hvac-services) cover the repair, maintenance, and installation of heating and cooling equipment in business properties, including rooftop package units, multi-zone systems, and commercial furnaces, which differ in size, controls, and code requirements from residential home systems. Businesses typically need commercial HVAC services when a system fails during operating hours, when a maintenance contract is due, or when an aging rooftop unit needs replacement before it fails during a busy season. HiLo Heating & Air provides commercial HVAC services, including [emergency heating repair](/services/hvac-services/emergency-hvac-repair) and [furnace repair](/services/heating-services/heating-repair), for offices, restaurants, retail, warehouses, and medical facilities across [Orange County](/service-areas/orange-county) and [Los Angeles](/service-areas/los-angeles).
 
 - **Best for:** offices, restaurants, retail spaces, warehouses, and medical facilities with rooftop or multi-zone systems.
 - **Core services:** commercial repair, maintenance contracts, installation, and replacement.
@@ -39,7 +39,7 @@ Rather than taking a claim of reliability on faith, there are specific things wo
 A few details that matter more in commercial settings than most business owners expect:
 
 - Rooftop units fail quietly. A slow refrigerant leak or a failing capacitor often shows up as gradually rising energy bills weeks before the unit stops entirely, which is why a scheduled HVAC maintenance service catches problems a reactive-only approach misses.
-- A surprising share of commercial cooling complaints trace back to leaky or poorly [sealed ductwork](/services/indoor-air-quality-solutions/hvac-duct-sealing/) rather than the rooftop unit itself, so a repair that only addresses the unit can leave the underlying problem unresolved.
+- A surprising share of commercial cooling complaints trace back to leaky or poorly [sealed ductwork](/services/indoor-air-quality-solutions/hvac-duct-sealing) rather than the rooftop unit itself, so a repair that only addresses the unit can leave the underlying problem unresolved.
 - Commercial furnace repair in Los Angeles buildings often involves older gas furnaces in warehouses and light industrial spaces that were sized for a different layout than the space now uses, which affects both efficiency and how a repair should be scoped.
 - Emergency heating repair requests spike hardest during the first real cold snap of the season, when systems that sat unused for months reveal problems that regular fall maintenance would have caught earlier.
 - Multi-tenant buildings frequently have shared or ambiguous responsibility for rooftop units between landlord and tenant, so confirming who is authorized to approve repair work before a technician arrives avoids delays during an actual emergency.
@@ -232,10 +232,10 @@ Commercial HVAC service is not simply residential service scaled up. Rooftop uni
 
 ## Schedule Commercial HVAC Service
 
-HiLo Heating & Air provides commercial HVAC services, including [furnace repair](/services/heating-services/heating-repair/), [emergency heating repair](/services/hvac-services/emergency-hvac-repair/), and ongoing maintenance contracts, for businesses across [Orange County](/service-areas/orange-county/) and [Los Angeles](/service-areas/los-angeles/).
+HiLo Heating & Air provides commercial HVAC services, including [furnace repair](/services/heating-services/heating-repair), [emergency heating repair](/services/hvac-services/emergency-hvac-repair), and ongoing maintenance contracts, for businesses across [Orange County](/service-areas/orange-county) and [Los Angeles](/service-areas/los-angeles).
 
 - **Call 24/7:** [(714) 853-5534](tel:+17148535534)
 - **Headquarters:** 8131 Electric Ave, Stanton, CA 90680
 - **License:** California C-20 HVAC Contractor #1155955
 
-Contact HiLo Heating & Air today to [schedule a commercial HVAC diagnostic or maintenance visit](/contact-us/).
+Contact HiLo Heating & Air today to [schedule a commercial HVAC diagnostic or maintenance visit](/contact-us).

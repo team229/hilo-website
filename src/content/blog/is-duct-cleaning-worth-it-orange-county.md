@@ -45,7 +45,7 @@ These are the calls where we tell people to keep their money.
 - **"The house is always dusty."** Usually a 1-inch filter changed twice a year, or a filter slot with gaps that let air bypass the media.
 - **Allergies, asthma, or eczema.** Cleaning is not a treatment.
 - **An annual plan with no inspection behind it.** There is no evidence-based annual requirement for residential ducts.
-- **Leaky or damaged ductwork.** A disconnected attic joint is not fixed by vacuuming. That needs [duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing/) or [duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair/).
+- **Leaky or damaged ductwork.** A disconnected attic joint is not fixed by vacuuming. That needs [duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing) or [duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair).
 - **A phone quote.** A whole-house price without seeing the system is a guess, usually a low one meant to get a truck in your driveway.
 
 ## Does Duct Cleaning Help Allergies, Asthma, or Eczema?
@@ -62,7 +62,7 @@ What actually helps:
 
 - **Filtration sized to the blower.** We usually land on MERV 11 to 13, changed on schedule. Higher is not better if the pressure drop starves airflow.
 - **Sealed ducts.** Attic returns pull in insulation fibers and outdoor air.
-- **Humidity control.** 30 to 50 percent indoors. Coastal homes may need dehumidification, and dry winter air may need a [humidifier](/services/indoor-air-quality-solutions/air-humidifiers/). If the house feels clammy rather than dusty, start with [why a house feels stuffy with the AC on](/blogs/why-house-feels-stuffy-with-ac-on-orange-county).- **A clean coil and drain pan.** The component cleaning the EPA actually suggests may pay off.
+- **Humidity control.** 30 to 50 percent indoors. Coastal homes may need dehumidification, and dry winter air may need a [humidifier](/services/indoor-air-quality-solutions/air-humidifiers). If the house feels clammy rather than dusty, start with [why a house feels stuffy with the AC on](/blogs/why-house-feels-stuffy-with-ac-on-orange-county).- **A clean coil and drain pan.** The component cleaning the EPA actually suggests may pay off.
 
 ## Why Is Duct Advice Different in Orange County?
 
@@ -107,16 +107,16 @@ HiLo quotes after inspecting, never over the phone. If you don't need cleaning, 
 
 | Your complaint | The service that addresses it |
 |---|---|
-| Visible debris, post-remodel dust, musty return | [Duct cleaning](/services/indoor-air-quality-solutions/duct-cleaning/) |
-| High bills, whistling vents, air escaping into the attic | [Duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing/) |
-| Crushed, torn, disconnected, or sagging run | [Duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair/) |
-| One room never gets comfortable | [Air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing/) |
-| Dryer takes two cycles, door is hot | [Dryer vent cleaning](/services/indoor-air-quality-solutions/dryer-vent-cleaning/) |
-| Static shocks, cracked wood, dry sinuses | [Whole-home humidifier](/services/indoor-air-quality-solutions/air-humidifiers/) |
+| Visible debris, post-remodel dust, musty return | [Duct cleaning](/services/indoor-air-quality-solutions/duct-cleaning) |
+| High bills, whistling vents, air escaping into the attic | [Duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing) |
+| Crushed, torn, disconnected, or sagging run | [Duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair) |
+| One room never gets comfortable | [Air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing) |
+| Dryer takes two cycles, door is hot | [Dryer vent cleaning](/services/indoor-air-quality-solutions/dryer-vent-cleaning) |
+| Static shocks, cracked wood, dry sinuses | [Whole-home humidifier](/services/indoor-air-quality-solutions/air-humidifiers) |
 
 One number matters more than dust. [ENERGY STAR](https://www.energystar.gov/saveathome/heating-cooling/duct-sealing) reports that in a typical house **20 to 30 percent of the air moving through the duct system is lost to leaks, holes, and poorly connected ducts**, and that [leaky ducts can reduce system efficiency by as much as 20 percent](https://www.energystar.gov/saveathome/heating-cooling/duct-sealing/benefits). That's a bigger number than anything dust does to your bill. Cleaning does not touch it.
 
-The [indoor air quality services](/services/indoor-air-quality-solutions/) page lays out how these fit together.
+The [indoor air quality services](/services/indoor-air-quality-solutions) page lays out how these fit together.
 
 ## Can You Clean Your Ducts Yourself?
 
@@ -156,7 +156,7 @@ We start at the air handler, not the vacuum. A technician checks filter conditio
 
 Then we say what the system needs: sealing a leaky run, repairing a crushed section, balancing a system that never delivered air evenly. Sometimes nothing.
 
-HiLo Heating & Air has been family-owned since 2016 and works out of 8131 Electric Ave, Stanton, CA 90680. We serve [Anaheim](/service-areas/anaheim/), [Santa Ana](/service-areas/santa-ana/), [Irvine](/service-areas/irvine/), [Huntington Beach](/service-areas/huntington-beach/), [Costa Mesa](/service-areas/costa-mesa/), [Garden Grove](/service-areas/garden-grove/), [Newport Beach](/service-areas/newport-beach/), and the rest of Orange County and Los Angeles. Call **(714) 853-5534**.
+HiLo Heating & Air has been family-owned since 2016 and works out of 8131 Electric Ave, Stanton, CA 90680. We serve [Anaheim](/service-areas/anaheim), [Santa Ana](/service-areas/santa-ana), [Irvine](/service-areas/irvine), [Huntington Beach](/service-areas/huntington-beach), [Costa Mesa](/service-areas/costa-mesa), [Garden Grove](/service-areas/garden-grove), [Newport Beach](/service-areas/newport-beach), and the rest of Orange County and Los Angeles. Call **(714) 853-5534**.
 
 ## Frequently Asked Questions
 
@@ -190,6 +190,6 @@ A known robocall pattern. The FTC requires a signed, written agreement before pr
 
 ---
 
-If your ducts are genuinely contaminated, cleaning is a fair spend and we will say so. If they're not, we'd rather show you what needs fixing. [Request an inspection](/contact-us/) or call **(714) 853-5534**.
+If your ducts are genuinely contaminated, cleaning is a fair spend and we will say so. If they're not, we'd rather show you what needs fixing. [Request an inspection](/contact-us) or call **(714) 853-5534**.
 
 *How this was written: Cody is a HiLo lead technician with EPA Section 608 certification, working under the company's C-20 license. Every EPA, CDC, FTC, and ENERGY STAR claim links to its source. Prices are Angi and NerdWallet 2026 data, checked in October 2026.*

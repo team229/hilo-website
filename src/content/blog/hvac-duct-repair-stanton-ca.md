@@ -20,7 +20,7 @@ That loss shows up as higher bills, weak airflow and rooms that never feel right
 
 HVAC duct repair is the process of finding and fixing damage in a duct system without replacing the whole thing. Technicians seal leaks, reconnect separated sections, patch holes and restore insulation. You may also see it called ductwork repair, air duct repair or leaky duct repair.
 
-Residential duct repair differs from duct cleaning. Cleaning removes debris. Repair fixes the physical damage that wastes air. See HiLo Heating and Air's [duct cleaning service](/services/indoor-air-quality-solutions/duct-cleaning/) if debris is also a concern.
+Residential duct repair differs from duct cleaning. Cleaning removes debris. Repair fixes the physical damage that wastes air. See HiLo Heating and Air's [duct cleaning service](/services/indoor-air-quality-solutions/duct-cleaning) if debris is also a concern.
 
 ## How Do You Know You Need Duct Repair?
 
@@ -33,7 +33,7 @@ Look for these signs:
 - Airflow feels weak even though the system runs.
 - You see crushed, sagging or disconnected ducts in the attic.
 
-Ducts fail gradually. A seam loosens, a section gets crushed, or rodents chew through insulation. Uneven rooms sometimes call for [air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing/) after repairs, so ask whether it applies to your home.
+Ducts fail gradually. A seam loosens, a section gets crushed, or rodents chew through insulation. Uneven rooms sometimes call for [air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing) after repairs, so ask whether it applies to your home.
 
 ## Should You Repair or Replace Your Ducts?
 
@@ -41,10 +41,10 @@ Repair works when damage is limited and the ducts are in fair condition. Replace
 
 Here is a simple guide:
 
-1. Small gaps at seams: [Duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing/) may be enough.
+1. Small gaps at seams: [Duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing) may be enough.
 2. Localized damage: Patch, reconnect or replace the affected section.
 3. Old, brittle or collapsing ducts: Plan for HVAC duct replacement or ductwork replacement.
-4. Wrong size for the system: [Duct installation](/services/indoor-air-quality-solutions/duct-installation/) with correct sizing may be necessary. See the duct installation page.
+4. Wrong size for the system: [Duct installation](/services/indoor-air-quality-solutions/duct-installation) with correct sizing may be necessary. See the duct installation page.
 
 Patching ducts that are failing everywhere only delays the real fix. A good contractor shows you what they found and explains why.
 
@@ -78,7 +78,7 @@ Professional help makes sense for ducts in attics and crawlspaces. The Departmen
 
 ## Why Choose Local HVAC Services in Stanton, CA?
 
-Local HVAC services Stanton CA homeowners use can respond quickly. HiLo Heating and Air is headquartered at 8131 Electric Ave in Stanton and serves cities across Orange County. See its [Stanton service area page](/service-areas/stanton/) for local details. It also lists same-day service availability and 24/7 emergency service. For related system problems, see its [HVAC repair page](/services/hvac-services/hvac-repair/).
+Local HVAC services Stanton CA homeowners use can respond quickly. HiLo Heating and Air is headquartered at 8131 Electric Ave in Stanton and serves cities across Orange County. See its [Stanton service area page](/service-areas/stanton) for local details. It also lists same-day service availability and 24/7 emergency service. For related system problems, see its [HVAC repair page](/services/hvac-services/hvac-repair).
 
 ## Frequently Asked Questions
 
@@ -176,4 +176,4 @@ Treat uneven rooms and rising bills as duct warning signs. Get an inspection bef
 
 ## Schedule a Duct Inspection
 
-Ready to look at your ducts? Contact HiLo Heating and Air for [HVAC duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair/) or replacement in Stanton and across Orange County. Call (714) 853-5534 or [request service online](/contact-us/). The company lists free estimates and same-day service availability.
+Ready to look at your ducts? Contact HiLo Heating and Air for [HVAC duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair) or replacement in Stanton and across Orange County. Call (714) 853-5534 or [request service online](/contact-us). The company lists free estimates and same-day service availability.

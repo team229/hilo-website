@@ -18,7 +18,7 @@ function autoBreadcrumbs(pathname: string): BreadcrumbItem[] {
   for (const part of segments) {
     currentPath += `/${part}`;
     const name = part.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-    crumbs.push({ name, href: `${currentPath}/` });
+    crumbs.push({ name, href: `${currentPath}` });
   }
   return crumbs;
 }

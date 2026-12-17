@@ -88,7 +88,7 @@ Correctly sized equipment comes from a load calculation, not from matching the t
 
 Oversizing is the most common error, and it causes real problems. An oversized air conditioner cools quickly, shuts off before it removes humidity, and short cycles, which wears the compressor and produces uneven temperatures.
 
-A good contractor will walk the property, check duct condition, measure return air capacity, and confirm electrical capacity before quoting equipment. That inspection is exactly what the team at HiLo Heating & Air does before recommending a system size on any [new HVAC system installation](/services/hvac-services/hvac-installation/).
+A good contractor will walk the property, check duct condition, measure return air capacity, and confirm electrical capacity before quoting equipment. That inspection is exactly what the team at HiLo Heating & Air does before recommending a system size on any [new HVAC system installation](/services/hvac-services/hvac-installation).
 
 ## The Refrigerant Change Every Buyer Should Understand
 
@@ -134,10 +134,10 @@ Prices vary by home, so treat any single number online with caution. These are t
 <tbody>
 <tr><th scope="row">System type</th><td>A straightforward split system air conditioner installation costs differently than a full system changeout with a furnace or heat pump.</td></tr>
 <tr><th scope="row">Capacity and efficiency tier</th><td>Higher SEER2 and variable-speed equipment cost more upfront.</td></tr>
-<tr><th scope="row">Duct condition</th><td>Undersized, leaking, or deteriorated ducts add [duct installation](/services/indoor-air-quality-solutions/duct-installation/) or [duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair/), usually worth doing during the changeout.</td></tr>
+<tr><th scope="row">Duct condition</th><td>Undersized, leaking, or deteriorated ducts add [duct installation](/services/indoor-air-quality-solutions/duct-installation) or [duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair), usually worth doing during the changeout.</td></tr>
 <tr><th scope="row">Electrical work</th><td>Panel capacity, new circuits, or a disconnect upgrade.</td></tr>
 <tr><th scope="row">Access and location</th><td>Attic, closet, rooftop, and crawlspace installs differ in labor.</td></tr>
-<tr><th scope="row">Zone count for ductless</th><td>[Mini split installation](/services/air-conditioning-services/mini-split-installation/) cost is driven mainly by the number of indoor heads, line set runs, and whether wall penetrations need patching.</td></tr>
+<tr><th scope="row">Zone count for ductless</th><td>[Mini split installation](/services/air-conditioning-services/mini-split-installation) cost is driven mainly by the number of indoor heads, line set runs, and whether wall penetrations need patching.</td></tr>
 <tr><th scope="row">Permits and required verification</th><td>Mechanical permits and field verification add to a properly done project.</td></tr>
 </tbody>
 </table>
@@ -152,7 +152,7 @@ Rather than guessing, ask for an itemized written quote. HiLo Heating & Air prov
 - Buying the highest efficiency tier while leaving leaky ducts untouched
 - Accepting a quote with no model numbers, no scope of work, and no permit line item
 - Skipping the airflow and charge measurements at commissioning
-- Ignoring humidity control. In some homes, [HVAC humidifier installation](/services/indoor-air-quality-solutions/air-humidifiers/) or better filtration solves comfort complaints that new equipment alone will not
+- Ignoring humidity control. In some homes, [HVAC humidifier installation](/services/indoor-air-quality-solutions/air-humidifiers) or better filtration solves comfort complaints that new equipment alone will not
 
 ## How to Compare Contractor Bids
 
@@ -217,7 +217,7 @@ In California, HVAC contractors hold a C-20 license, which can be verified throu
 <details class="faq-item" name="new-hvac-installation-faq">
 <summary>Can I install a furnace in a home that only has cooling?</summary>
 <div class="faq-body"><div class="faq-content">
-<p>Often yes, though it depends on gas line availability, venting, and combustion air. A heat pump may be simpler. <a href="/services/heating-services/heating-installation/">Furnace installation</a> in <a href="/service-areas/laguna-hills/">Laguna Hills, CA</a> and surrounding cities is quoted after an in-home assessment of those specifics.</p>
+<p>Often yes, though it depends on gas line availability, venting, and combustion air. A heat pump may be simpler. <a href="/services/heating-services/heating-installation">Furnace installation</a> in <a href="/service-areas/laguna-hills">Laguna Hills, CA</a> and surrounding cities is quoted after an in-home assessment of those specifics.</p>
 </div></div>
 </details>
 <details class="faq-item" name="new-hvac-installation-faq">
@@ -265,8 +265,8 @@ Installation quality determines how a system performs far more than the badge on
 
 ## Get a Free Estimate
 
-If you are weighing [repair against replacement](/services/hvac-services/hvac-replacement/), or comparing quotes and want a clear second opinion, HiLo Heating & Air can walk your property and give you a written assessment before you commit.
+If you are weighing [repair against replacement](/services/hvac-services/hvac-replacement), or comparing quotes and want a clear second opinion, HiLo Heating & Air can walk your property and give you a written assessment before you commit.
 
-Call [(714) 853-5534](tel:+17148535534) or [request service through the contact page](/contact-us/). Estimates are free, pricing is provided upfront, and financing is available. You can also review [AC installation](/services/air-conditioning-services/air-conditioning-installation/) and [heating installation](/services/heating-services/heating-installation/) options, or check coverage across [Orange County](/service-areas/orange-county/) and [Los Angeles](/service-areas/los-angeles/). The team is licensed, bonded, and insured under California license #1155955, with EPA certified technicians.
+Call [(714) 853-5534](tel:+17148535534) or [request service through the contact page](/contact-us). Estimates are free, pricing is provided upfront, and financing is available. You can also review [AC installation](/services/air-conditioning-services/air-conditioning-installation) and [heating installation](/services/heating-services/heating-installation) options, or check coverage across [Orange County](/service-areas/orange-county) and [Los Angeles](/service-areas/los-angeles). The team is licensed, bonded, and insured under California license #1155955, with EPA certified technicians.
 
 Before you compare bids, read the [2026 HVAC replacement cost guide for Orange County](/blogs/hvac-replacement-cost-orange-county) so you know which line items belong in the quote.

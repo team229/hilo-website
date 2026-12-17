@@ -1,17 +1,17 @@
 ---
 title: "Reading the Warning Signs Before a Furnace Fails Completely"
-description: "Strange furnace noises or a pilot light that won't stay lit? HiLo Heating & Air shares the warning signs and how to decide between furnace repair and replacement in [Rancho Santa Margarita](/service-areas/rancho-santa-margarita/)."
+description: "Strange furnace noises or a pilot light that won't stay lit? HiLo Heating & Air shares the warning signs and how to decide between furnace repair and replacement in [Rancho Santa Margarita](/service-areas/rancho-santa-margarita)."
 date: 2026-08-30
 category: "Heating Repair"
 author: "Cody"
 image: "/images/blog/furnace-repair-rancho-santa-margarita.webp"
 ---
 
-A heating system rarely stops working without giving some notice first. Strange noises, uneven warmth between rooms, or a pilot light that keeps going out are usually early signals rather than sudden failures. Homeowners who catch these clues early often need only a quick service call, while those who wait tend to search for [furnace repair](/services/heating-services/heating-repair/) Rancho Santa Margarita help during an actual cold-weather emergency, when scheduling is tighter and the damage has usually spread to other components.
+A heating system rarely stops working without giving some notice first. Strange noises, uneven warmth between rooms, or a pilot light that keeps going out are usually early signals rather than sudden failures. Homeowners who catch these clues early often need only a quick service call, while those who wait tend to search for [furnace repair](/services/heating-services/heating-repair) Rancho Santa Margarita help during an actual cold-weather emergency, when scheduling is tighter and the damage has usually spread to other components.
 
 ## Common Problems That Bring a Furnace to a Stop
 
-Ignition failures are among the most frequent reasons a system stops producing heat. A dirty flame sensor, a worn igniter, or a buildup of dust on internal components can prevent the burner from lighting properly. Thermostat miscommunication is another frequent culprit, where the unit either runs constantly or won't turn on at all despite a correct setting. Technicians handling furnace repair Rancho Santa Margarita households call in regularly report that a large share of service visits trace back to these two categories alone, and that regular [heating maintenance](/services/heating-services/heating-maintenance/) catches most of them before they become emergencies.
+Ignition failures are among the most frequent reasons a system stops producing heat. A dirty flame sensor, a worn igniter, or a buildup of dust on internal components can prevent the burner from lighting properly. Thermostat miscommunication is another frequent culprit, where the unit either runs constantly or won't turn on at all despite a correct setting. Technicians handling furnace repair Rancho Santa Margarita households call in regularly report that a large share of service visits trace back to these two categories alone, and that regular [heating maintenance](/services/heating-services/heating-maintenance) catches most of them before they become emergencies.
 
 Airflow restrictions caused by a clogged filter or blocked return vent also strain the system, forcing the blower motor to work harder than it should. Left unaddressed, this extra strain often shortens the lifespan of the motor itself.
 
@@ -47,4 +47,4 @@ A heating system that receives attention at the first sign of trouble tends to l
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)

@@ -15,7 +15,7 @@ export default function CTASection() {
             <a href="tel:+17148535534" className="inline-block bg-white text-brand-red font-bold px-8 py-4 rounded-xl text-lg hover:bg-gray-100 transition shadow-xl">
             📞 (714) 853-5534
           </a>
-          <a href="/contact-us/" className="inline-block bg-transparent border-2 border-white text-white font-bold px-8 py-4 rounded-xl text-lg hover:bg-white/10 transition">
+          <a href="/contact-us" className="inline-block bg-transparent border-2 border-white text-white font-bold px-8 py-4 rounded-xl text-lg hover:bg-white/10 transition">
             📅 Schedule Service
           </a>
         </div>

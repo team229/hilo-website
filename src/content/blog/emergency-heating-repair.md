@@ -7,7 +7,7 @@ author: "Cody"
 image: "/images/blog/emergency-heating-repair.webp"
 ---
 
-There's a specific kind of dread — waking up at 2 a.m. and the house has already gone cold. No warning. No slow fade. Just… silence where the furnace hum used to be. If you've lived through that, you already get why [emergency heating repair](https://hiloheatingandair.com/services/heating-services/heating-repair/) is its own category, separate from "let's schedule something for next Tuesday." This is "I need someone right now" territory. At Hilo Heating and Air we get calls like this constantly, especially once the temperature drops hard and fast overnight.
+There's a specific kind of dread — waking up at 2 a.m. and the house has already gone cold. No warning. No slow fade. Just… silence where the furnace hum used to be. If you've lived through that, you already get why [emergency heating repair](/services/heating-services/heating-repair) is its own category, separate from "let's schedule something for next Tuesday." This is "I need someone right now" territory. At Hilo Heating and Air we get calls like this constantly, especially once the temperature drops hard and fast overnight.
 
 ## What Actually Counts as an Emergency Here
 
@@ -15,7 +15,7 @@ Not every heating hiccup needs a 2 a.m. phone call, to be fair. But some absolut
 
 ## Why the Timing Piece Matters So Much
 
-A furnace quitting at 2 p.m. on a mild afternoon? Annoying, sure. A furnace quitting at midnight during a hard freeze is a completely different animal. Pipes freeze. Indoor temps drop faster than most people expect, especially in older homes or ones without great insulation. And that's really the whole point — [emergency heating repair](/services/heating-services/heating-repair/) can't run on some normal booked-out schedule. Certain problems can't wait until morning. Forget waiting until next week. A [heating maintenance](/services/heating-services/heating-maintenance/) visit during the fall is the best way to avoid that midnight call entirely.
+A furnace quitting at 2 p.m. on a mild afternoon? Annoying, sure. A furnace quitting at midnight during a hard freeze is a completely different animal. Pipes freeze. Indoor temps drop faster than most people expect, especially in older homes or ones without great insulation. And that's really the whole point — [emergency heating repair](/services/heating-services/heating-repair) can't run on some normal booked-out schedule. Certain problems can't wait until morning. Forget waiting until next week. A [heating maintenance](/services/heating-services/heating-maintenance) visit during the fall is the best way to avoid that midnight call entirely.
 
 ## The Usual Suspects Behind Sudden Failures
 
@@ -39,4 +39,4 @@ A heating emergency has a way of turning a totally normal night upside down, fas
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)

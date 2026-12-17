@@ -7,8 +7,8 @@ author: "Cody"
 image: "/images/blog/why-ac-dies-in-july.webp"
 ---
 
-There's a pattern that plays out every single summer. The temperature climbs, everyone's AC is running around the clock, and suddenly the repair calls start flooding in — not because units are cursed, but because most of them never got looked at before the season started. By the time anyone notices something's wrong, the system's already been struggling for weeks. When it finally gives out mid-July, that's when homeowners hunt for an [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair/) company that can actually get there the same day.
-That whole cycle is avoidable. Routine [air conditioning maintenance](/services/air-conditioning-services/ac-maintenance/) is the one thing that consistently separates the households calling for emergency repairs from the ones who barely think about their AC at all, because it just works. It's not complicated, it's not expensive compared to the alternative, and yet it's the first thing people skip when life gets busy.
+There's a pattern that plays out every single summer. The temperature climbs, everyone's AC is running around the clock, and suddenly the repair calls start flooding in — not because units are cursed, but because most of them never got looked at before the season started. By the time anyone notices something's wrong, the system's already been struggling for weeks. When it finally gives out mid-July, that's when homeowners hunt for an [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair) company that can actually get there the same day.
+That whole cycle is avoidable. Routine [air conditioning maintenance](/services/air-conditioning-services/ac-maintenance) is the one thing that consistently separates the households calling for emergency repairs from the ones who barely think about their AC at all, because it just works. It's not complicated, it's not expensive compared to the alternative, and yet it's the first thing people skip when life gets busy.
 At HiLo Heating & Air, we see both sides of this constantly — the homeowners who call us every spring for a checkup, and the ones who call us in August because their system finally gave out. We'd much rather see you in the first group. Here's why maintenance actually matters, what we look at during a visit, and why so many Anaheim residents trust us with their air conditioning maintenance.
 What Actually Happens During a Maintenance Visit
 People sometimes picture "maintenance" as someone glancing at the unit and calling it a day. It's a lot more thorough than that. A proper visit typically includes:
@@ -67,4 +67,4 @@ Frequently Asked Questions
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)

@@ -16,6 +16,7 @@ import Footer from '../components/Footer.astro';
 import CTASection from '../components/CTASection';
 import TrustStrip from '../components/TrustStrip.astro';
 import { faqs as faqData } from '../data/faqs';
+import LatestHvacTips from '../components/LatestHvacTips.astro';
 
 const homeFaq = faqData['home'];
 ---
@@ -32,6 +33,7 @@ const homeFaq = faqData['home'];
     <BrandsSection />
     <AboutStats />
     <ReviewsAndFAQ client:visible faqs={homeFaq.faqs} />
+    <LatestHvacTips />
     <ContactBar client:visible />
     <ServiceAreasMap />
     <CTASection client:visible />

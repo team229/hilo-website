@@ -6,7 +6,7 @@ import CTASection from '../../components/CTASection';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import RelatedPosts from '../../components/RelatedPosts.astro';
 import { getCollection, render } from 'astro:content';
-import { blogServiceMap, serviceLinks, serviceAreas } from '../../data/internalLinks';
+import { blogCityMap, blogServiceMap, serviceLinks, serviceAreas } from '../../data/internalLinks';
 import { getAuthor } from '../../data/authors';
 
 export async function getStaticPaths() {
@@ -42,6 +42,10 @@ const articleData = {
 };
 const slugKey = post.id.replace(/\.md$/, '');
 const relatedServices = blogServiceMap[slugKey] || [serviceLinks.hvac, serviceLinks.airConditioning, serviceLinks.heating];
+const citySlugs = blogCityMap[slugKey] ?? ['orange-county'];
+const cityLinks = citySlugs
+  .map((citySlug) => serviceAreas.find((area) => area.href === `/service-areas/${citySlug}`))
+  .filter((area): area is (typeof serviceAreas)[number] => Boolean(area));
 
 const blogFaqSchemas: Record<string, object> = {
   'hvac-duct-repair-stanton-ca': {
@@ -626,12 +630,22 @@ const faqSchema = blogFaqSchemas[slugKey];
               <a href={svc.href} class="inline-flex items-center gap-1.5 px-4 py-2 bg-white border border-slate-200 rounded-full text-sm font-semibold text-brand-blue hover:bg-brand-blue hover:text-white hover:border-brand-blue transition">{svc.name}</a>
             ))}
           </div>
+          {cityLinks.length > 0 && (
+            <div class="mt-5 border-t border-slate-200 pt-4">
+              <p class="text-sm text-slate-600 mb-2">Local pages related to this topic:</p>
+              <div class="flex flex-wrap gap-2">
+                {cityLinks.map((area) => (
+                  <a href={area.href} class="inline-flex items-center gap-1.5 px-4 py-2 bg-white border border-slate-200 rounded-full text-sm font-semibold text-brand-blue hover:bg-brand-blue hover:text-white hover:border-brand-blue transition">{area.name} HVAC services</a>
+                ))}
+              </div>
+            </div>
+          )}
           <div class="mt-4 flex flex-wrap gap-2">
-            <a href="/services/" class="text-sm font-semibold text-slate-500 hover:text-brand-blue">All services →</a>
+            <a href="/services" class="text-sm font-semibold text-slate-500 hover:text-brand-blue">All services →</a>
             <span class="text-slate-300">·</span>
-            <a href="/service-areas/" class="text-sm font-semibold text-slate-500 hover:text-brand-blue">Service areas →</a>
+            <a href="/service-areas" class="text-sm font-semibold text-slate-500 hover:text-brand-blue">Service areas →</a>
             <span class="text-slate-300">·</span>
-            <a href="/contact-us/" class="text-sm font-semibold text-slate-500 hover:text-brand-blue">Contact us →</a>
+            <a href="/contact-us" class="text-sm font-semibold text-slate-500 hover:text-brand-blue">Contact us →</a>
           </div>
         </div>
       </section>
@@ -642,7 +656,7 @@ const faqSchema = blogFaqSchemas[slugKey];
           {serviceAreas.slice(0, 8).map((area) => (
             <a href={area.href} class="text-xs font-medium text-slate-500 bg-white border border-slate-200 px-3 py-1.5 rounded-full hover:border-brand-blue hover:text-brand-blue transition">{area.name}</a>
           ))}
-          <a href="/service-areas/" class="text-xs font-semibold text-brand-blue px-3 py-1.5">View all →</a>
+          <a href="/service-areas" class="text-xs font-semibold text-brand-blue px-3 py-1.5">View all →</a>
         </div>
       </section>
 
@@ -651,7 +665,7 @@ const faqSchema = blogFaqSchemas[slugKey];
       <div class="bg-slate-50 py-16 sm:py-20">
         <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Need HVAC Help?</h2>
-          <p class="text-gray-500 mb-8">Call HiLo Heating and Air today for expert service. <a href="/services/" class="text-brand-blue underline hover:text-brand-red">Explore our services</a> or <a href="/service-areas/" class="text-brand-blue underline hover:text-brand-red">find your city</a>.</p>
+          <p class="text-gray-500 mb-8">Call HiLo Heating and Air today for expert service. <a href="/services" class="text-brand-blue underline hover:text-brand-red">Explore our services</a> or <a href="/service-areas" class="text-brand-blue underline hover:text-brand-red">find your city</a>.</p>
           <a href="tel:+17148535534" class="inline-flex items-center gap-2 bg-brand-blue text-white font-bold px-8 py-4 rounded-lg hover:bg-blue-700 transition text-lg">
             (714) 853-5534
           </a>
@@ -660,16 +674,16 @@ const faqSchema = blogFaqSchemas[slugKey];
 
       <div class="py-10 sm:py-12">
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap gap-3">
-          <a href="/blogs/" class="inline-flex items-center gap-2 text-brand-blue font-semibold hover:underline">
+          <a href="/blogs" class="inline-flex items-center gap-2 text-brand-blue font-semibold hover:underline">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
               <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
             </svg>
             Back to All Blogs
           </a>
           <span class="text-slate-300">·</span>
-          <a href="/services/" class="inline-flex items-center gap-1 text-slate-600 font-medium hover:text-brand-blue">Services</a>
+          <a href="/services" class="inline-flex items-center gap-1 text-slate-600 font-medium hover:text-brand-blue">Services</a>
           <span class="text-slate-300">·</span>
-          <a href="/service-areas/" class="inline-flex items-center gap-1 text-slate-600 font-medium hover:text-brand-blue">Service Areas</a>
+          <a href="/service-areas" class="inline-flex items-center gap-1 text-slate-600 font-medium hover:text-brand-blue">Service Areas</a>
         </div>
       </div>
     </article>

@@ -9,11 +9,11 @@ image: "/images/blog/ac-will-quit.webp"
 
 Last July, a homeowner called us in a panic. It was a Tuesday, 97 degrees outside, and her AC had stopped blowing cold air sometime overnight. She had family visiting. Her house was already 84 degrees inside by 10 AM. We got out there as fast as we could — and when our tech opened the unit, the evaporator coil was completely frozen solid. The culprit? A filter so clogged it had probably been in there for two years.
 
-That's a service call, a same-day [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair/) fee, and hours of her family sitting in the heat waiting for the coil to thaw. All of it completely avoidable.
+That's a service call, a same-day [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair) fee, and hours of her family sitting in the heat waiting for the coil to thaw. All of it completely avoidable.
 
-This is what **[air conditioning maintenance](/services/air-conditioning-services/ac-maintenance/)** actually prevents. Not just the inconvenience — the cost, the stress, the timing. Nobody's AC ever seems to break down on a mild day in October.
+This is what **[air conditioning maintenance](/services/air-conditioning-services/ac-maintenance)** actually prevents. Not just the inconvenience — the cost, the stress, the timing. Nobody's AC ever seems to break down on a mild day in October.
 
-At [**HiLo Heating & Air**](https://hiloheatingandair.com/), we'd rather you never experience that Tuesday.
+At [**HiLo Heating & Air**](/), we'd rather you never experience that Tuesday.
 
 ## What "Maintenance" Actually Means (It's More Than a Filter Swap)
 
@@ -31,7 +31,7 @@ There are signs that something's off with your AC, and most people notice them a
 
 Your electric bill crept up this summer compared to last. Not dramatically — maybe $20 or $30 a month. Easy to blame on usage or rates. But a system that's dirty or low on refrigerant pulls more power to do the same job. That's money leaving your wallet every month while nothing actually gets fixed.
 
-The air coming out of the vents feels a little… less. Not dramatically weak, just softer than it used to be. That's usually airflow restriction — a dirty filter, buildup on the blower wheel, or something blocking the return. [**Air conditioning**](https://hiloheatingandair.com/service/air-conditioning/) **maintenance** finds it.
+The air coming out of the vents feels a little… less. Not dramatically weak, just softer than it used to be. That's usually airflow restriction — a dirty filter, buildup on the blower wheel, or something blocking the return. [**Air conditioning**](/services/air-conditioning-services) **maintenance** finds it.
 
 You heard a sound. Maybe a rattle when it kicks on, a squeal that lasts a second, a low hum from the outdoor unit. You made a mental note. Then summer got busy and you forgot. Those sounds are components telling you they're struggling.
 
@@ -97,8 +97,8 @@ Air conditioning maintenance is not a complicated thing to get right. It just re
 
 If you haven't had a maintenance visit this year — or if you honestly can't remember the last time you did — give us a call. Let's take a look before summer makes the decision for you.
 
-**Book your air conditioning maintenance appointment with [HiLo Heating & Air today](https://hiloheatingandair.com/).**
+**Book your air conditioning maintenance appointment with [HiLo Heating & Air today](/).**
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)

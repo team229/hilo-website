@@ -7,11 +7,11 @@ author: "Cody"
 image: "/images/blog/ac-repair-los-angeles-city-strain.webp"
 ---
 
-Between long dry summers, dense traffic-heavy neighborhoods, and homes packed close together with little shade, cooling systems across the city work harder than in most parts of the country. It's no surprise that a spike in temperature or a sudden strange noise sends homeowners searching for air conditioning repair [Los Angeles](/service-areas/los-angeles/) technicians who can get to the problem before a full heat wave sets in. Knowing what typically goes wrong and how to spot it early can save both money and a very uncomfortable week indoors.
+Between long dry summers, dense traffic-heavy neighborhoods, and homes packed close together with little shade, cooling systems across the city work harder than in most parts of the country. It's no surprise that a spike in temperature or a sudden strange noise sends homeowners searching for air conditioning repair [Los Angeles](/service-areas/los-angeles) technicians who can get to the problem before a full heat wave sets in. Knowing what typically goes wrong and how to spot it early can save both money and a very uncomfortable week indoors.
 
 ## Why Systems Here Wear Out Faster Than Expected
 
-Many homes across the metro area still run units installed decades ago, often sized for a smaller household or an addition that changed the layout without upgrading the equipment. Add in stretches of triple-digit heat inland and salty coastal air closer to the water, and it becomes clear why so many households eventually need the [air conditioning repair](/services/air-conditioning-services/) Los Angeles companies handle on a near-daily basis during peak season. Systems that run nearly nonstop for months at a time simply accumulate wear faster than equipment in milder climates.
+Many homes across the metro area still run units installed decades ago, often sized for a smaller household or an addition that changed the layout without upgrading the equipment. Add in stretches of triple-digit heat inland and salty coastal air closer to the water, and it becomes clear why so many households eventually need the [air conditioning repair](/services/air-conditioning-services) Los Angeles companies handle on a near-daily basis during peak season. Systems that run nearly nonstop for months at a time simply accumulate wear faster than equipment in milder climates.
 
 Dust, smog, and construction debris common in a large urban environment also settle into coils and filters more quickly than in rural areas, forcing the system to work harder just to maintain normal airflow.
 
@@ -47,4 +47,4 @@ A cooling system that gets timely attention tends to last longer and perform bet
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)

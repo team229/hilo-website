@@ -52,7 +52,7 @@ const heroDesktop = await getImage({ src: heroBanner, widths: [1969, 1600, 1300,
         </h1>
 
         <p class="text-sm sm:text-base text-[#0B3764] max-w-xl mb-4 lg:mb-8 leading-relaxed font-semibold [text-shadow:0_0_6px_rgba(255,255,255,0.95),0_1px_3px_rgba(255,255,255,0.8)]">
-          Family owned &amp; operated HVAC company providing <a href="/services/air-conditioning-services/" class="text-[#0B3764] underline underline-offset-2 decoration-2 hover:text-[#12508f] transition-colors font-bold">same-day AC repair</a>, <a href="/services/heating-services/" class="text-[#0B3764] underline underline-offset-2 decoration-2 hover:text-[#12508f] transition-colors font-bold">heating service</a>, and <a href="/services/hvac-services/emergency-hvac-repair/" class="text-[#0B3764] underline underline-offset-2 decoration-2 hover:text-[#12508f] transition-colors font-bold">emergency HVAC repairs</a>.
+          Family owned &amp; operated HVAC company providing <a href="/services/air-conditioning-services" class="text-[#0B3764] underline underline-offset-2 decoration-2 hover:text-[#12508f] transition-colors font-bold">same-day AC repair</a>, <a href="/services/heating-services" class="text-[#0B3764] underline underline-offset-2 decoration-2 hover:text-[#12508f] transition-colors font-bold">heating service</a>, and <a href="/services/hvac-services/emergency-hvac-repair" class="text-[#0B3764] underline underline-offset-2 decoration-2 hover:text-[#12508f] transition-colors font-bold">emergency HVAC repairs</a>.
         </p>
 
         <div class="mb-5 lg:mb-8">
@@ -130,7 +130,7 @@ const heroDesktop = await getImage({ src: heroBanner, widths: [1969, 1600, 1300,
         }),
       });
       if (res.ok) {
-        // Mark the lead so /thank-you/ fires the Ads conversion exactly once.
+        // Mark the lead so /thank-you fires the Ads conversion exactly once.
         try { sessionStorage.setItem('hilo_lead_submitted', String(Date.now())); } catch (e) {}
         window.location.href = '/thank-you';
       } else {

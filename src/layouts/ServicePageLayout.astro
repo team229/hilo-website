@@ -12,6 +12,7 @@ import BrandsSection from '../components/BrandsSection.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import ServiceAreasLinks from '../components/ServiceAreasLinks.astro';
 import RelatedServices from '../components/RelatedServices.astro';
+import RelatedBlogPosts from '../components/RelatedBlogPosts.astro';
 import { faqs as faqData } from '../data/faqs';
 import { serviceLinks, hubServices } from '../data/internalLinks';
 
@@ -101,6 +102,8 @@ const pageFaqSchema = faqSchema ?? faqEntry?.faqSchema;
       <RelatedServices services={relatedServices as any} />
     ) : null}
 
+    <RelatedBlogPosts servicePath={Astro.url.pathname} />
+
     {showServiceAreas && (
       <ServiceAreasLinks title="Serving All of Orange County" subtitle="Choose your city for local HVAC service — same-day appointments available everywhere we serve." />
     )}
@@ -113,8 +116,8 @@ const pageFaqSchema = faqSchema ?? faqEntry?.faqSchema;
             {hubServices.map((svc) => (
               <a href={svc.href} class="px-3 py-1.5 bg-white border border-slate-200 rounded-full font-semibold text-slate-700 hover:bg-brand-blue hover:text-white hover:border-brand-blue transition text-xs sm:text-sm">{svc.name}</a>
             ))}
-            <a href="/blogs/" class="px-3 py-1.5 bg-white border border-slate-200 rounded-full font-semibold text-slate-700 hover:bg-brand-blue hover:text-white hover:border-brand-blue transition text-xs sm:text-sm">HVAC Blog</a>
-            <a href="/service-areas/" class="px-3 py-1.5 bg-white border border-slate-200 rounded-full font-semibold text-slate-700 hover:bg-brand-blue hover:text-white hover:border-brand-blue transition text-xs sm:text-sm">Service Areas</a>
+            <a href="/blogs" class="px-3 py-1.5 bg-white border border-slate-200 rounded-full font-semibold text-slate-700 hover:bg-brand-blue hover:text-white hover:border-brand-blue transition text-xs sm:text-sm">HVAC Blog</a>
+            <a href="/service-areas" class="px-3 py-1.5 bg-white border border-slate-200 rounded-full font-semibold text-slate-700 hover:bg-brand-blue hover:text-white hover:border-brand-blue transition text-xs sm:text-sm">Service Areas</a>
           </div>
         </div>
       </section>

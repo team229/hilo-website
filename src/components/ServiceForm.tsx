@@ -207,7 +207,7 @@ export default function ServiceForm() {
             currency: 'USD',
           });
         }
-        // Ads conversion fires once on /thank-you/ (see thank-you.astro).
+        // Ads conversion fires once on /thank-you (see thank-you.astro).
         markLeadSubmitted();
         window.location.href = '/thank-you';
       } else {

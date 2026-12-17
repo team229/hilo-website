@@ -9,9 +9,9 @@ image: "/images/blog/ac-blowing-warm-air.webp"
 
 There is nothing quite like the dread of turning on your air conditioner during a scorching Orange County summer day, only to be greeted by a blast of lukewarm or flat-out hot air.
 
-Before you start panicking about the cost of a brand-new system, take a deep breath. At **HiLo Heating and Air**, our motto is simple: *we prioritize [repair](/services/air-conditioning-services/emergency-ac-repair/) over replacement to save you money.* A warm AC doesn't automatically mean you need a new unit. In fact, many common culprits can be fixed quickly by a certified [AC repair](/services/air-conditioning-services/) technician.
+Before you start panicking about the cost of a brand-new system, take a deep breath. At **HiLo Heating and Air**, our motto is simple: *we prioritize [repair](/services/air-conditioning-services/emergency-ac-repair) over replacement to save you money.* A warm AC doesn't automatically mean you need a new unit. In fact, many common culprits can be fixed quickly by a certified [AC repair](/services/air-conditioning-services) technician.
 
-Here are the most common reasons your AC is blowing warm air and what you should do next. Walking through the list below first — checking the thermostat, filter, and airflow — can save you an unnecessary service call, while [AC maintenance](/services/air-conditioning-services/ac-maintenance/) keeps the problem from coming back.
+Here are the most common reasons your AC is blowing warm air and what you should do next. Walking through the list below first — checking the thermostat, filter, and airflow — can save you an unnecessary service call, while [AC maintenance](/services/air-conditioning-services/ac-maintenance) keeps the problem from coming back.
 
 ## 1. Your Thermostat is Set Correctly — But Moderated Wrong
 
@@ -45,10 +45,10 @@ If you've checked your thermostat and changed your filter, but your home is stil
 At Hilo Heating and Air, we serve **Anaheim, Stanton, and the greater Orange County area** with honest, transparent service. We believe in **Honest Work, Every Time.** We will never try to sell you a costly replacement system if a reliable, expert repair can safely get your cool breeze back.
 
 > **Is your AC acting up? Don't sweat it.**
-> Call us today at **(714) 853-5534** or email **info@hiloheatingandair.com** for fast, reliable [emergency HVAC](/services/hvac-services/emergency-hvac-repair/) service you can trust. We offer upfront pricing with absolutely no hidden charges!
+> Call us today at **(714) 853-5534** or email **info@hiloheatingandair.com** for fast, reliable [emergency HVAC](/services/hvac-services/emergency-hvac-repair) service you can trust. We offer upfront pricing with absolutely no hidden charges!
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)
 
 **Related reading:** the heating mirror of this problem — [why your heater is blowing cold air](/blogs/heater-blowing-cold-air-orange-county) and what usually causes it.

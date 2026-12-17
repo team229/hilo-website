@@ -11,7 +11,7 @@ I'll start with something most HVAC companies won't say out loud: the majority o
 
 That's the honest reality of how most businesses treat their heating and cooling systems. They're invisible until they're not.
 
-At **[HiLo Heating & Air](https://hiloheatingandair.com/)**, we do a lot of [emergency HVAC repair](/services/hvac-services/emergency-hvac-repair/) calls. We're good at them. But if we're being straight with you, we'd rather you never need one.
+At **[HiLo Heating & Air](/)**, we do a lot of [emergency HVAC repair](/services/hvac-services/emergency-hvac-repair) calls. We're good at them. But if we're being straight with you, we'd rather you never need one.
 
 ## First — Why Commercial Is Completely Different From Residential
 
@@ -19,7 +19,7 @@ This seems obvious once you say it out loud, but a lot of business owners don't 
 
 Your home AC runs a few hours a day. It's conditioning maybe 2,000 square feet, accounting for a couple of people and maybe a few appliances. A commercial system is doing something entirely different. It might be running 14 hours a day in a building with 40 employees, commercial kitchen equipment pushing out heat, a server closet that can't go above 75 degrees, and a customer-facing area that needs to stay comfortable regardless of how many people walk in at noon on a Tuesday.
 
-Rooftop package units, variable refrigerant flow systems, chilled water systems, commercial air handlers — this equipment is bigger, more complex, and wears differently than residential gear. **[commercial HVAC](/services/commercial-hvac-services/) services** require technicians who actually know these systems, not someone who handles home installs and figures the rest out as they go.
+Rooftop package units, variable refrigerant flow systems, chilled water systems, commercial air handlers — this equipment is bigger, more complex, and wears differently than residential gear. **[commercial HVAC](/services/commercial-hvac-services) services** require technicians who actually know these systems, not someone who handles home installs and figures the rest out as they go.
 
 **HiLo Heating & Air** works on commercial systems day in and day out. That matters more than it might seem.
 
@@ -45,7 +45,7 @@ Old equipment gets to a point where it costs more to maintain than it would to r
 
 An oversized commercial system will short-cycle constantly, wear out faster, and leave humidity problems behind because it doesn't run long enough to pull moisture out of the air. An undersized one just runs forever and never quite gets there. Neither is acceptable. **HiLo Heating & Air** sizes systems based on what your building actually needs.
 
-### [indoor air quality](/services/indoor-air-quality-solutions/)
+### [indoor air quality](/services/indoor-air-quality-solutions)
 
 More businesses are paying attention to this now than ever before, and for good reason. Filtration quality, ventilation rates, humidity levels, carbon dioxide buildup in densely occupied spaces — all of it affects how people feel, how well they work, and in some industries, whether you're meeting code requirements.
 
@@ -99,4 +99,4 @@ If you can't remember the last time your commercial system had a real inspection
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)

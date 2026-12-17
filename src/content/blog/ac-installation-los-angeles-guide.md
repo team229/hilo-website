@@ -1,14 +1,14 @@
 ---
 title: "What Nobody Tells You Before You Install a New AC in LA"
-description: "Planning a new AC install? HiLo Heating & Air handles expert AC installation [Los Angeles](/service-areas/los-angeles/) homeowners trust — fair pricing, right-sized systems, no shortcuts."
+description: "Planning a new AC install? HiLo Heating & Air handles expert AC installation [Los Angeles](/service-areas/los-angeles) homeowners trust — fair pricing, right-sized systems, no shortcuts."
 date: 2026-07-26
 category: "AC Installation"
 author: "Cody"
 image: "/images/blog/ac-installation-los-angeles-guide.webp"
 ---
 
-At some point, every AC owner in this city hits the same wall. The unit's old, it's limping through summer, the repair bills keep stacking up, and eventually your tech looks at you and says something like "honestly, at this point, replacing it probably makes more sense than fixing it again." That's usually the moment people start looking into [AC installation](/services/air-conditioning-services/air-conditioning-installation/) Los Angeles companies, half-relieved to finally deal with it and half-dreading the cost.
-Here's the part that doesn't get talked about enough: a bad installation can haunt you for years. Wrong size unit, sloppy ductwork, corners cut to save a few hundred bucks upfront — it all shows up later as higher bills, uneven cooling, and a system that dies way earlier than it should've. So the company you choose actually matters here, arguably more than for a repair job. And if you're not sure whether your old unit even needs replacing yet, a thorough [HVAC system inspection](/services/hvac-services/hvac-replacement/) answers that before you spend anything.
+At some point, every AC owner in this city hits the same wall. The unit's old, it's limping through summer, the repair bills keep stacking up, and eventually your tech looks at you and says something like "honestly, at this point, replacing it probably makes more sense than fixing it again." That's usually the moment people start looking into [AC installation](/services/air-conditioning-services/air-conditioning-installation) Los Angeles companies, half-relieved to finally deal with it and half-dreading the cost.
+Here's the part that doesn't get talked about enough: a bad installation can haunt you for years. Wrong size unit, sloppy ductwork, corners cut to save a few hundred bucks upfront — it all shows up later as higher bills, uneven cooling, and a system that dies way earlier than it should've. So the company you choose actually matters here, arguably more than for a repair job. And if you're not sure whether your old unit even needs replacing yet, a thorough [HVAC system inspection](/services/hvac-services/hvac-replacement) answers that before you spend anything.
 HiLo Heating & Air has installed enough systems across LA to know exactly where the shortcuts tend to happen, and why they cost people so much more down the line. Here's what actually goes into a good installation, what tends to go wrong with a bad one, and why locals keep coming back to us for AC installation Los Angeles wide.
 Why "Just Get a New AC" Is More Complicated Than It Sounds
 You'd think buying an AC is like buying an appliance — pick one, plug it in, done. It's not, not even close. A proper installation involves a handful of decisions that genuinely affect how the system performs for the next 15-plus years:
@@ -57,4 +57,4 @@ Frequently Asked Questions
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)

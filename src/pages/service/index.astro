@@ -2,27 +2,28 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
+import RelatedBlogPosts from '../../components/RelatedBlogPosts.astro';
 
 const categories = [
   {
     title: 'Air Conditioning',
     description: 'AC repair, installation, maintenance, and emergency service. Same-day service across Orange County.',
-    href: '/services/air-conditioning-services/',
+    href: '/services/air-conditioning-services',
   },
   {
     title: 'Heating',
     description: 'Furnace repair, heater installation, and heating maintenance. Keeping your home warm all winter.',
-    href: '/services/heating-services/',
+    href: '/services/heating-services',
   },
   {
     title: 'HVAC Services',
     description: 'Full HVAC maintenance, mini split installation, indoor air quality, and comprehensive system services.',
-    href: '/services/hvac-services/',
+    href: '/services/hvac-services',
   },
   {
     title: 'Indoor Air Quality',
     description: 'Air purification, humidity control, ventilation, and filtration solutions for cleaner indoor air.',
-    href: '/services/indoor-air-quality-solutions/',
+    href: '/services/indoor-air-quality-solutions',
   },
 ];
 ---
@@ -33,7 +34,7 @@ const categories = [
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 class="text-4xl sm:text-5xl font-bold text-white mb-4">Our HVAC Services</h1>
-        <p class="text-white/80 text-lg max-w-2xl mx-auto">Professional <a href="/services/heating-services/" class="text-white underline underline-offset-2 hover:text-white/70">heating</a>, <a href="/services/air-conditioning-services/" class="text-white underline underline-offset-2 hover:text-white/70">cooling</a>, and <a href="/services/indoor-air-quality-solutions/" class="text-white underline underline-offset-2 hover:text-white/70">air quality services</a> for Orange County homes and businesses.</p>
+        <p class="text-white/80 text-lg max-w-2xl mx-auto">Professional <a href="/services/heating-services" class="text-white underline underline-offset-2 hover:text-white/70">heating</a>, <a href="/services/air-conditioning-services" class="text-white underline underline-offset-2 hover:text-white/70">cooling</a>, and <a href="/services/indoor-air-quality-solutions" class="text-white underline underline-offset-2 hover:text-white/70">air quality services</a> for Orange County homes and businesses.</p>
       </div>
     </section>
 
@@ -53,6 +54,8 @@ const categories = [
         </div>
       </div>
     </section>
+
+    <RelatedBlogPosts servicePath={Astro.url.pathname} />
   </main>
   <Footer />
 </BaseLayout>

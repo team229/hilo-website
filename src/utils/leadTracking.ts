@@ -1,8 +1,8 @@
 // Shared lead-submission handshake between the forms and /thank-you/.
 //
-// The Ads conversion fires once, on /thank-you/, and only when this flag is
+// The Ads conversion fires once, on /thank-you, and only when this flag is
 // present. That prevents double counting (form submit + page view) and stops
-// direct/bookmarked visits to /thank-you/ from being recorded as leads.
+// direct/bookmarked visits to /thank-you from being recorded as leads.
 //
 // NOTE: the inline scripts in BaseLayout.astro and thank-you.astro use the same
 // literal key because Astro inline scripts cannot import modules. Keep in sync.

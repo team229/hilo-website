@@ -7,7 +7,7 @@ author: "Cody"
 image: "/images/blog/home-comfort-habit.webp"
 ---
 
-Funny thing about HVAC systems — nobody thinks about them until they quit on you. Then it's suddenly an emergency. A scramble. A same-day call because the house is either sweltering or freezing and you need someone there yesterday. Most of that stress? Avoidable, honestly. A decent [HVAC maintenance service](https://hiloheatingandair.com/services/), done on a regular schedule, catches the small stuff before it turns into the expensive stuff. And when the system does fail in the middle of a heatwave, having our [emergency HVAC repair](/services/hvac-services/emergency-hvac-repair/) team a phone call away takes the panic out of it. Not glamorous work. Kind of like changing your oil, or getting a dental cleaning — nobody's excited about it, but skipping it always costs more later.
+Funny thing about HVAC systems — nobody thinks about them until they quit on you. Then it's suddenly an emergency. A scramble. A same-day call because the house is either sweltering or freezing and you need someone there yesterday. Most of that stress? Avoidable, honestly. A decent [HVAC maintenance service](/services), done on a regular schedule, catches the small stuff before it turns into the expensive stuff. And when the system does fail in the middle of a heatwave, having our [emergency HVAC repair](/services/hvac-services/emergency-hvac-repair) team a phone call away takes the panic out of it. Not glamorous work. Kind of like changing your oil, or getting a dental cleaning — nobody's excited about it, but skipping it always costs more later.
 
 ## What This Kind of Service Actually Involves
 
@@ -19,7 +19,7 @@ Here's something people underestimate — a neglected system doesn't just risk a
 
 ## How You Know You're Overdue
 
-A few giveaways tend to show up. Uneven temps from room to room. Bills climbing with no obvious reason. Odd smells when the system kicks on. Weird noises — clicking, rattling, that sort of thing. A system running nonstop without ever actually hitting the temperature you set. Any of that popping up usually means, yeah, time to get an [HVAC maintenance](/services/hvac-services/) service scheduled instead of hoping it just fixes itself. It rarely does.
+A few giveaways tend to show up. Uneven temps from room to room. Bills climbing with no obvious reason. Odd smells when the system kicks on. Weird noises — clicking, rattling, that sort of thing. A system running nonstop without ever actually hitting the temperature you set. Any of that popping up usually means, yeah, time to get an [HVAC maintenance](/services/hvac-services) service scheduled instead of hoping it just fixes itself. It rarely does.
 
 ## So How Often Is Actually Enough?
 
@@ -39,4 +39,4 @@ An HVAC maintenance service isn't about ceremony. It's basic upkeep — saves mo
 
 ---
 
-**Related services:** [AC Repair](/services/air-conditioning-services/) · [Heating Repair](/services/heating-services/heating-repair/) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair/) · [All Services](/services/) · [Service Areas](/service-areas/)
+**Related services:** [AC Repair](/services/air-conditioning-services) · [Heating Repair](/services/heating-services/heating-repair) · [Emergency HVAC](/services/hvac-services/emergency-hvac-repair) · [All Services](/services) · [Service Areas](/service-areas)

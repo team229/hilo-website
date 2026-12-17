@@ -7,7 +7,7 @@ author: "Cody"
 image: "/images/blog/ac-repair-anaheim-same-day-emergency.webp"
 ---
 
-AC repair in Anaheim means diagnosing and fixing a home air conditioner that is blowing warm air, leaking, making noise, or not turning on. HiLo Heating & Air is a family-owned, California-licensed C-20 HVAC contractor (Lic. #1155955) based in neighboring Stanton. We offer same-day and 24/7 [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair/), and we waive the diagnostic fee when you approve a repair.
+AC repair in Anaheim means diagnosing and fixing a home air conditioner that is blowing warm air, leaking, making noise, or not turning on. HiLo Heating & Air is a family-owned, California-licensed C-20 HVAC contractor (Lic. #1155955) based in neighboring Stanton. We offer same-day and 24/7 [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair), and we waive the diagnostic fee when you approve a repair.
 
 ## What Should I Check Before Calling for AC Repair?
 
@@ -17,11 +17,11 @@ Three things take two minutes to check:
 2. **The air filter.** Replace it if it is clogged.
 3. **The breaker.** Reset the AC breaker once. If it trips again, leave it off and call a technician, because repeated resets can damage the system.
 
-If the system still won't cool, it needs a professional [AC repair](/services/air-conditioning-services/) diagnosis.
+If the system still won't cool, it needs a professional [AC repair](/services/air-conditioning-services) diagnosis.
 
 ## When Is AC Failure an Emergency?
 
-Treat it as an emergency when indoor heat puts someone at risk. The CDC lists older adults, infants and young children, pregnant women, and people with heart disease among those at greater risk on hot days. The CDC also advises older adults not to rely on a fan as their main cooling source during extreme heat. In those situations, call for [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair/) right away.
+Treat it as an emergency when indoor heat puts someone at risk. The CDC lists older adults, infants and young children, pregnant women, and people with heart disease among those at greater risk on hot days. The CDC also advises older adults not to rely on a fan as their main cooling source during extreme heat. In those situations, call for [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair) right away.
 
 ## What Is AC Repair in Anaheim?
 
@@ -35,10 +35,10 @@ Anyone whose system shows warning signs, such as:
 - **New noises.** You hear buzzing, grinding, clicking, or squealing.
 - **Short cycling.** The system turns on and off every few minutes.
 - **Leaks.** Water is pooling near the indoor unit.
-- **Uneven cooling.** Some rooms never cool down. That can point to [duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair/) or [air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing/) needs.
+- **Uneven cooling.** Some rooms never cool down. That can point to [duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair) or [air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing) needs.
 - **Higher bills.** Your electric bill has jumped without a clear reason.
 
-We serve homeowners, landlords, and property managers across Anaheim and nearby Orange, Garden Grove, and Santa Ana. Businesses can use our [commercial HVAC service](/services/commercial-hvac-services/).
+We serve homeowners, landlords, and property managers across Anaheim and nearby Orange, Garden Grove, and Santa Ana. Businesses can use our [commercial HVAC service](/services/commercial-hvac-services).
 
 ## Why Choose Professional AC Repair in Anaheim?
 
@@ -205,7 +205,7 @@ The table below summarizes the key specifications homeowners should expect from 
 <details class="faq-item" name="ac-repair-anaheim-faq">
 <summary>How can I prevent future breakdowns?</summary>
 <div class="faq-body"><div class="faq-content">
-<p>Change filters regularly and schedule [AC maintenance](/services/air-conditioning-services/ac-maintenance/) before summer.</p>
+<p>Change filters regularly and schedule [AC maintenance](/services/air-conditioning-services/ac-maintenance) before summer.</p>
 </div></div>
 </details>
 <details class="faq-item" name="ac-repair-anaheim-faq">
@@ -243,8 +243,8 @@ The table below summarizes the key specifications homeowners should expect from 
 
 ## Final Key Takeaway
 
-Most AC failures in [Anaheim](/service-areas/anaheim/) come from a small number of causes, and many can be fixed in one visit. Hire a licensed C-20 contractor with EPA-certified technicians, get the price first, and make sure any refrigerant leak is found and repaired rather than just topped off.
+Most AC failures in [Anaheim](/service-areas/anaheim) come from a small number of causes, and many can be fixed in one visit. Hire a licensed C-20 contractor with EPA-certified technicians, get the price first, and make sure any refrigerant leak is found and repaired rather than just topped off.
 
 ## Get AC Repair in Anaheim Today
 
-Is your AC down? Call (714) 853-5534 for same-day or 24/7 emergency service, or [request service online](/contact-us/). Considering a new system instead? Explore [AC installation](/services/air-conditioning-services/air-conditioning-installation/) or [learn more about us](/about-us/).
+Is your AC down? Call (714) 853-5534 for same-day or 24/7 emergency service, or [request service online](/contact-us). Considering a new system instead? Explore [AC installation](/services/air-conditioning-services/air-conditioning-installation) or [learn more about us](/about-us).

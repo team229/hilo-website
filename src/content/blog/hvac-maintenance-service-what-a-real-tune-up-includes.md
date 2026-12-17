@@ -8,7 +8,7 @@ image: "/images/blog/hvac-maintenance-service-what-a-real-tune-up-includes.webp"
 imageAlt: "HVAC technician performing a preventive maintenance tune-up on a residential air conditioning unit"
 ---
 
-An HVAC maintenance service is a scheduled inspection, cleaning, and performance test of your heating and cooling system, done before the season it will work hardest. It matters most for homeowners with systems over five years old, anyone seeing rising energy bills without a rate change, and households where a summer breakdown would be a serious problem. The best time to book [air conditioning maintenance](/services/air-conditioning-services/ac-maintenance/) is spring, and [heating maintenance](/services/heating-services/heating-maintenance/) in fall, so problems surface while temperatures are mild and scheduling is open.
+An HVAC maintenance service is a scheduled inspection, cleaning, and performance test of your heating and cooling system, done before the season it will work hardest. It matters most for homeowners with systems over five years old, anyone seeing rising energy bills without a rate change, and households where a summer breakdown would be a serious problem. The best time to book [air conditioning maintenance](/services/air-conditioning-services/ac-maintenance) is spring, and [heating maintenance](/services/heating-services/heating-maintenance) in fall, so problems surface while temperatures are mild and scheduling is open.
 
 The single most useful thing to know: a legitimate visit produces measurements, not just a clean bill of health. If your technician cannot tell you your temperature split, refrigerant pressures, and capacitor readings, you did not get a tune-up. Here is what a real HVAC maintenance service should cover.
 
@@ -118,7 +118,7 @@ Efficiency loss is gradual and invisible because a struggling system still produ
 
 The clearest example is airflow. The [U.S. Department of Energy](https://www.energy.gov/energysaver/maintaining-your-air-conditioner) notes in its guidance on maintaining your air conditioner that replacing a dirty, clogged filter with a clean one can lower an air conditioner's energy consumption by 5 to 15 percent. Dirty coils, low refrigerant charge, and leaking ducts compound that loss.
 
-This is why efficiency problems often trace back to distribution rather than equipment. If some rooms never cool, the fix may be [duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing/) or [air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing/) rather than a new unit.
+This is why efficiency problems often trace back to distribution rather than equipment. If some rooms never cool, the fix may be [duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing) or [air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing) rather than a new unit.
 
 ## How to Tell a Real Tune-Up From a Sales Visit
 
@@ -154,9 +154,9 @@ Before signing any plan, ask three things:
 
 Cooling seasons here are long and condensers run hard for months. Coastal areas add salt exposure, which accelerates corrosion on coil fins and electrical contacts. Inland areas deal with dust and higher peak loads.
 
-HiLo Heating & Air is a family owned and operated company serving [Orange County](/service-areas/orange-county/) and [Los Angeles](/service-areas/los-angeles/), including [Anaheim](/service-areas/anaheim/), [Santa Ana](/service-areas/santa-ana/), [Irvine](/service-areas/irvine/), [Garden Grove](/service-areas/garden-grove/), [Costa Mesa](/service-areas/costa-mesa/), and other nearby cities. Technicians are EPA certified and background checked, and the company holds California license #1155955. Same-day appointments are typically available, and the regular diagnostic fee is waived when a repair is approved.
+HiLo Heating & Air is a family owned and operated company serving [Orange County](/service-areas/orange-county) and [Los Angeles](/service-areas/los-angeles), including [Anaheim](/service-areas/anaheim), [Santa Ana](/service-areas/santa-ana), [Irvine](/service-areas/irvine), [Garden Grove](/service-areas/garden-grove), [Costa Mesa](/service-areas/costa-mesa), and other nearby cities. Technicians are EPA certified and background checked, and the company holds California license #1155955. Same-day appointments are typically available, and the regular diagnostic fee is waived when a repair is approved.
 
-If maintenance turns up a genuine failure, [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair/) is available around the clock, and [system replacement](/services/hvac-services/hvac-replacement/) is discussed only when repair no longer makes financial sense.
+If maintenance turns up a genuine failure, [emergency AC repair](/services/air-conditioning-services/emergency-ac-repair) is available around the clock, and [system replacement](/services/hvac-services/hvac-replacement) is discussed only when repair no longer makes financial sense.
 
 ## Frequently Asked Questions
 
@@ -218,7 +218,7 @@ If maintenance turns up a genuine failure, [emergency AC repair](/services/air-c
 <details class="faq-item" name="hvac-maintenance-service-faq">
 <summary>Do commercial systems need different maintenance?</summary>
 <div class="faq-body"><div class="faq-content">
-<p>Yes. Rooftop units, higher run hours, and multiple zones require more frequent visits and different testing. [Commercial HVAC service](/services/commercial-hvac-services/) is scheduled on its own cycle.</p>
+<p>Yes. Rooftop units, higher run hours, and multiple zones require more frequent visits and different testing. [Commercial HVAC service](/services/commercial-hvac-services) is scheduled on its own cycle.</p>
 </div></div>
 </details>
 </div>
@@ -256,4 +256,4 @@ Judge an HVAC maintenance service by what it measures, not by what it promises. 
 
 If it has been more than a year since your system was properly inspected, now is the time to get ahead of the season rather than react to it.
 
-Call HiLo Heating & Air at [(714) 853-5534](tel:+17148535534) for same-day scheduling, or [request service through the contact page](/contact-us/). You can also learn more about [AC maintenance](/services/air-conditioning-services/ac-maintenance/), [heating maintenance](/services/heating-services/heating-maintenance/), or the full range of [HVAC services](/services/hvac-services/) available across [Orange County](/service-areas/orange-county/) and [Los Angeles](/service-areas/los-angeles/). Estimates are free, pricing is provided upfront, and emergency service is available 24/7.
+Call HiLo Heating & Air at [(714) 853-5534](tel:+17148535534) for same-day scheduling, or [request service through the contact page](/contact-us). You can also learn more about [AC maintenance](/services/air-conditioning-services/ac-maintenance), [heating maintenance](/services/heating-services/heating-maintenance), or the full range of [HVAC services](/services/hvac-services) available across [Orange County](/service-areas/orange-county) and [Los Angeles](/service-areas/los-angeles). Estimates are free, pricing is provided upfront, and emergency service is available 24/7.

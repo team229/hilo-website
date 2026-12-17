@@ -27,10 +27,10 @@ const cities = [
 ];
 
 const popularServices = [
-  { name: 'Air Conditioning', href: '/service/air-conditioning/', icon: 'snow' },
-  { name: 'Heating', href: '/service/heating/', icon: 'flame' },
-  { name: 'HVAC Maintenance', href: '/service/hvac-services/', icon: 'wrench' },
-  { name: 'Indoor Air Quality', href: '/service/indoor-air-quality/', icon: 'air' },
+  { name: 'Air Conditioning', href: '/services/air-conditioning-services', icon: 'snow' },
+  { name: 'Heating', href: '/services/heating-services', icon: 'flame' },
+  { name: 'HVAC Maintenance', href: '/service/hvac-services', icon: 'wrench' },
+  { name: 'Indoor Air Quality', href: '/services/indoor-air-quality-solutions', icon: 'air' },
 ];
 
 function ServiceIcon({ type }: { type: string }) {
@@ -83,7 +83,7 @@ export default function ServiceAreas() {
               {cities.map((city) => (
                 <a
                   key={city.slug}
-                  href={`/service-areas/${city.slug}/`}
+                  href={`/service-areas/${city.slug}`}
                   className="flex items-center gap-2 border border-brand-blue/15 py-3 px-3 rounded-lg font-bold text-sm transition-all shadow-sm hover:border-brand-blue hover:bg-brand-blue/5 text-brand-blue bg-white hover:shadow-md hover:-translate-y-0.5"
                 >
                   <svg className="w-4 h-4 text-brand-red shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" /></svg>

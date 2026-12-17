@@ -8,7 +8,7 @@ image: "/images/blog/hvac-system-inspection.webp"
 imageAlt: "HVAC technician inspecting residential heating and cooling equipment during a system inspection"
 ---
 
-Heating and cooling equipment is easy to ignore. It hums along in a closet, an attic, or beside the house, quietly doing its job until the day it stops. By then, a small worn part has often turned into an expensive failure. A thorough [HVAC system inspection](/services/hvac-services/) is the closest thing homeowners have to a health checkup for their comfort equipment, catching problems while they are still cheap and simple to fix.
+Heating and cooling equipment is easy to ignore. It hums along in a closet, an attic, or beside the house, quietly doing its job until the day it stops. By then, a small worn part has often turned into an expensive failure. A thorough [HVAC system inspection](/services/hvac-services) is the closest thing homeowners have to a health checkup for their comfort equipment, catching problems while they are still cheap and simple to fix.
 
 ## What a Technician Actually Examines
 
@@ -42,7 +42,7 @@ Ductwork often matters as much as the equipment itself. Leaky joints, crushed fl
 
 ## When to Schedule One
 
-Twice a year is the traditional guideline: cooling checks in spring and heating checks in autumn. Waiting until the first heat wave or cold snap usually means longer waits, since that is when everyone calls at once. An HVAC system inspection also makes sense when buying a home, when a system changes owners, or after a major renovation that alters room layouts and airflow. If you're due for one, [AC maintenance](/services/air-conditioning-services/ac-maintenance/) in spring and [heating maintenance](/services/heating-services/heating-maintenance/) in autumn are the right seasonal checkpoints.
+Twice a year is the traditional guideline: cooling checks in spring and heating checks in autumn. Waiting until the first heat wave or cold snap usually means longer waits, since that is when everyone calls at once. An HVAC system inspection also makes sense when buying a home, when a system changes owners, or after a major renovation that alters room layouts and airflow. If you're due for one, [AC maintenance](/services/air-conditioning-services/ac-maintenance) in spring and [heating maintenance](/services/heating-services/heating-maintenance) in autumn are the right seasonal checkpoints.
 
 ## The Benefits Add Up Quietly
 
@@ -53,7 +53,7 @@ Twice a year is the traditional guideline: cooling checks in spring and heating 
 
 ## Indoor Air Quality Considerations
 
-Comfort is not only about temperature. Damp coils and dirty drain pans can encourage mold growth, while gaps in [return ducts](/services/indoor-air-quality-solutions/) pull dust from attics and crawl spaces into living areas. A careful inspection often reveals these hidden sources, which helps families dealing with allergies, lingering odors, or rooms that always feel stuffy.
+Comfort is not only about temperature. Damp coils and dirty drain pans can encourage mold growth, while gaps in [return ducts](/services/indoor-air-quality-solutions) pull dust from attics and crawl spaces into living areas. A careful inspection often reveals these hidden sources, which helps families dealing with allergies, lingering odors, or rooms that always feel stuffy.
 
 ## What Homeowners Can Do Between Visits
 
@@ -70,7 +70,7 @@ Ask whether the technician uses instruments rather than relying on a visual glan
 
 ## Final Thoughts
 
-Comfort equipment rewards attention. Treating an [HVAC system inspection](/services/hvac-services/) as routine care, rather than a reaction to failure, keeps homes safer, quieter, and less expensive to run. A few scheduled hours each year can prevent the kind of breakdown that always seems to arrive at the worst possible moment.
+Comfort equipment rewards attention. Treating an [HVAC system inspection](/services/hvac-services) as routine care, rather than a reaction to failure, keeps homes safer, quieter, and less expensive to run. A few scheduled hours each year can prevent the kind of breakdown that always seems to arrive at the worst possible moment.
 
 ## Frequently Asked Questions
 
@@ -134,4 +134,4 @@ Comfort equipment rewards attention. Treating an [HVAC system inspection](/servi
 
 ## Schedule Your HVAC System Inspection
 
-If it has been more than a year since your system was properly inspected, it's worth getting ahead of the season. Call HiLo Heating & Air at [(714) 853-5534](tel:+17148535534) for same-day scheduling, or [request service online](/contact-us/). We serve [Orange County](/service-areas/orange-county/) and [Los Angeles](/service-areas/los-angeles/) with upfront pricing, free estimates, and 24/7 emergency service.
+If it has been more than a year since your system was properly inspected, it's worth getting ahead of the season. Call HiLo Heating & Air at [(714) 853-5534](tel:+17148535534) for same-day scheduling, or [request service online](/contact-us). We serve [Orange County](/service-areas/orange-county) and [Los Angeles](/service-areas/los-angeles) with upfront pricing, free estimates, and 24/7 emergency service.
