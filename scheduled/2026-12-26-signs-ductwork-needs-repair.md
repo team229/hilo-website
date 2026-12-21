@@ -4,6 +4,8 @@ description: "Hot and cold rooms, high bills, dusty air? Learn the 8 signs your 
 date: 2026-12-26
 category: "Indoor Air Quality"
 author: "Cody"
+image: "/images/blog/signs-ductwork-needs-repair.webp"
+imageAlt: "Technician inspecting attic ductwork for leaks and disconnected joints"
 ---
 Quick answer: Your ducts may need repair or sealing if some rooms are always hotter or colder than others, energy bills are rising, airflow from vents is weak, there’s excess dust, you hear rattling or whistling, ducts in the attic are crushed or disconnected, you notice musty smells, or your system runs constantly. Leaky ducts waste conditioned air and make every HVAC system less efficient.
 

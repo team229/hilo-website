@@ -4,6 +4,8 @@ description: "Thinking about a ductless mini split? Learn how mini splits work, 
 date: 2026-12-05
 category: "AC Installation"
 author: "Cody"
+image: "/images/blog/ductless-mini-split-guide.webp"
+imageAlt: "Ductless mini split wall unit installed in a bright Orange County living room"
 ---
 Quick answer: A ductless [mini split](/services/ductless-mini-split-services) is a heat pump system with an outdoor unit connected to one or more indoor wall units by a small refrigerant line. It heats and cools individual rooms without ductwork. Installation cost depends on the number of indoor units (zones), system capacity, efficiency rating, brand, line-set length and electrical work. Mini splits are ideal for room additions, garages, ADUs and homes without ducts.
 

@@ -4,6 +4,8 @@ description: "A complete HVAC maintenance checklist for Orange County homeowners
 date: 2026-12-22
 category: "HVAC Maintenance"
 author: "Cody"
+image: "/images/blog/hvac-maintenance-checklist.webp"
+imageAlt: "HVAC technician performing a seasonal tune-up checklist on an AC and furnace"
 ---
 Quick answer: Good HV[AC maintenance](/services/air-conditioning-services/ac-maintenance) means changing filters regularly, keeping the outdoor unit clear and vents unblocked, and scheduling a professional tune-up at least once a year (ideally AC in spring and heating in fall). A proper tune-up cleans coils, checks refrigerant and electrical parts, tests safety controls, clears drain lines and confirms the system is running efficiently.
 

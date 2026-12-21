@@ -4,6 +4,8 @@ description: "Why is your furnace blowing cold air? Check these 8 common causes,
 date: 2026-12-01
 category: "Heating Repair"
 author: "Cody"
+image: "/images/blog/furnace-blowing-cold-air.webp"
+imageAlt: "HVAC technician checking a residential furnace after it blew cold air"
 ---
 Quick answer: A furnace usually blows cold air because the thermostat fan is set to “ON” instead of “AUTO”, the air filter is clogged and the furnace is overheating, the pilot light or ignition has failed, the flame sensor is dirty, the gas supply is off, or ducts are leaking. Check the thermostat and filter first; call a technician for ignition, gas or flame sensor problems.
 

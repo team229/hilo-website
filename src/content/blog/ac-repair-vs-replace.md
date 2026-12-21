@@ -4,6 +4,8 @@ description: "Should you repair or replace your air conditioner? Use age, repair
 date: 2026-12-12
 category: "AC Repair"
 author: "Cody"
+image: "/images/blog/ac-repair-vs-replace.webp"
+imageAlt: "Homeowner and HVAC technician deciding between AC repair and replacement"
 ---
 Quick answer: Repair your AC if it’s relatively young, the repair is minor and the system otherwise cools well. Consider replacing it if the system is older, needs frequent or expensive repairs, uses outdated R-22 refrigerant, struggles to cool your home or is driving up energy bills. A common rule of thumb: multiply the system’s age by the repair cost; if the result exceeds the cost of a new system, [replacement](/services/hvac-services/hvac-replacement) is usually the better value.
 

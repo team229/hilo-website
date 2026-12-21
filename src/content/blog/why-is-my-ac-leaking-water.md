@@ -4,6 +4,8 @@ description: "AC leaking water inside your home? Learn the common causes, from c
 date: 2026-12-19
 category: "AC Repair"
 author: "Cody"
+image: "/images/blog/why-is-my-ac-leaking-water.webp"
+imageAlt: "Water dripping from an air conditioner indoor unit onto a floor"
 ---
 Quick answer: An AC usually leaks water because the condensate drain line is clogged, the drain pan is cracked or overflowing, the condensate pump has failed, or the evaporator coil froze (from a dirty filter or low refrigerant) and is now melting. Turn the system off, check and replace the filter, and look for a clogged drain line. Call a technician for refrigerant issues, frozen coils that keep returning, or damaged pans and pumps.
 

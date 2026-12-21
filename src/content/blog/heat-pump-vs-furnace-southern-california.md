@@ -4,6 +4,8 @@ description: "Heat pump or gas furnace for your Orange County home? Compare how 
 date: 2026-12-08
 category: "Heating Installation"
 author: "Cody"
+image: "/images/blog/heat-pump-vs-furnace-southern-california.webp"
+imageAlt: "Heat pump outdoor unit beside a modern gas furnace in a Southern California home"
 ---
 Quick answer: A [heat pump](/services/heating-services/heating-installation) uses electricity to move heat into your home in winter and out in summer, so it heats and cools in one system. A furnace burns gas (or uses electric resistance) to create heat and works alongside a separate AC. In Southern California’s mild climate, heat pumps are usually very efficient and a strong choice; furnaces deliver very hot air quickly and suit homes with existing gas setups or owners who prefer gas heat.
 

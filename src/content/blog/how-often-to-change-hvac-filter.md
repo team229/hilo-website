@@ -4,6 +4,8 @@ description: "How often to change your furnace or AC filter, how pets, allergies
 date: 2026-12-15
 category: "HVAC Maintenance"
 author: "Cody"
+image: "/images/blog/how-often-to-change-hvac-filter.webp"
+imageAlt: "Clean HVAC air filter being replaced beside a furnace"
 ---
 Quick answer: Most homes should change a standard 1-inch HVAC filter every 1 to 3 months. Change it more often if you have pets, allergies, a large household, construction dust or wildfire smoke. Thicker 4- to 5-inch media filters typically last longer, often several months. Check your filter monthly: if it looks grey and clogged, replace it.
 
