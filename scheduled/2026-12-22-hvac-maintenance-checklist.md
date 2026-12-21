@@ -3,7 +3,7 @@ title: "HVAC Maintenance Checklist: What a Tune-Up Should Include"
 description: "A complete HVAC maintenance checklist for Orange County homeowners: what to do yourself, what a professional AC and furnace tune-up includes, how often to service and why it pays off."
 date: 2026-12-22
 category: "HVAC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/hvac-maintenance-checklist.webp"
 imageAlt: "HVAC technician performing a seasonal tune-up checklist on an AC and furnace"
 ---

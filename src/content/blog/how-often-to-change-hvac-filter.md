@@ -3,7 +3,7 @@ title: "How Often Should You Change Your HVAC Filter? (+ MERV Guide)"
 description: "How often to change your furnace or AC filter, how pets, allergies and wildfire smoke change that, what MERV ratings mean and how to pick the right filter for your home."
 date: 2026-12-15
 category: "HVAC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/how-often-to-change-hvac-filter.webp"
 imageAlt: "Clean HVAC air filter being replaced beside a furnace"
 ---

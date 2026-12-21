@@ -3,7 +3,7 @@ title: "HVAC System Inspection: What Really Gets Checked and Why It Protects You
 description: "What an HVAC system inspection really covers, when to schedule one, and how it lowers energy bills, extends equipment life, and protects your home."
 date: 2026-09-22
 category: "HVAC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/hvac-system-inspection.webp"
 imageAlt: "HVAC technician inspecting residential heating and cooling equipment during a system inspection"
 ---

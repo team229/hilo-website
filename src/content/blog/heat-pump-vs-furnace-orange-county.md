@@ -3,7 +3,7 @@ title: "Heat Pump vs. Furnace: Which Fits Your Orange County Home?"
 description: "Heat pumps fit Orange County's mild winters, but panel size, ducts, and 2026 electric rates decide it. A local guide to choosing heat for your home."
 date: 2026-10-28
 category: "Heating Installation"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/heat-pump-vs-furnace-orange-county.webp"
 imageAlt: "HVAC technician checking a modern heat pump condenser beside a stucco Orange County home in warm afternoon light"
 ---

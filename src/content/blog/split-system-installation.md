@@ -3,7 +3,7 @@ title: "Thinking About Ductless Cooling? Here's What a Split System Air Conditio
 description: "Split system air conditioner installation is a great ductless cooling option. Here's how it works, why it's efficient, and whether it's the right fit for your home."
 date: 2026-07-08
 category: "AC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ductless-cooling.webp"
 ---
 

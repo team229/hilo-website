@@ -3,7 +3,7 @@ title: "What Every Business Owner Gets Wrong About Commercial HVAC Services"
 description: "Most commercial HVAC system failures are preventable. Here's what business owners get wrong about commercial HVAC services and how to avoid costly emergency breakdowns."
 date: 2026-06-17
 category: "HVAC System"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/commercial-hvac-mistakes.webp"
 ---
 

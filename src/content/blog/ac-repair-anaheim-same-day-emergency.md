@@ -3,7 +3,7 @@ title: "AC Repair in Anaheim: Same-Day & 24/7 Emergency Air Conditioner Repair F
 description: "Same-day and emergency AC repair in Anaheim, CA from HiLo Heating & Air. Licensed C-20 contractor (#1155955), EPA-certified technicians, and free diagnostics with any repair. Call (714) 853-5534."
 date: 2026-09-15
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-repair-anaheim-same-day-emergency.webp"
 ---
 

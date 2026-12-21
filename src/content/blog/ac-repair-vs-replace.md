@@ -3,7 +3,7 @@ title: "AC Repair vs Replace: How to Decide"
 description: "Should you repair or replace your air conditioner? Use age, repair cost, refrigerant type, efficiency, comfort and energy bills to make the right call for your Orange County home."
 date: 2026-12-12
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-repair-vs-replace.webp"
 imageAlt: "Homeowner and HVAC technician deciding between AC repair and replacement"
 ---

@@ -3,7 +3,7 @@ title: "Heat Pump vs Furnace in Southern California: Which Is Better?"
 description: "Heat pump or gas furnace for your Orange County home? Compare how they work, efficiency, comfort, costs, lifespan and climate fit to choose the right heating system."
 date: 2026-12-08
 category: "Heating Installation"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/heat-pump-vs-furnace-southern-california.webp"
 imageAlt: "Heat pump outdoor unit beside a modern gas furnace in a Southern California home"
 ---

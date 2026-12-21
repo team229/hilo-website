@@ -3,7 +3,7 @@ title: "Why Does My AC Smell? A Guide for Orange County Homes"
 description: "Musty, burning, chemical, or rotten egg? Match the AC smell to its real cause, learn which ones mean shut it off now, and see what repairs cost in OC."
 date: 2026-10-29
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-smells-musty-burning-orange-county.webp"
 imageAlt: "HVAC technician using a flashlight to inspect a dusty evaporator coil and damp condensate pan"
 ---
@@ -165,4 +165,4 @@ If you are in [Anaheim](/service-areas/anaheim), [Santa Ana](/service-areas/sant
 
 If the smell is burning, or you smell gas, skip the form. Kill power at the breaker, or leave the house, and call.
 
-*Written by Cody at HiLo Heating & Air, 8131 Electric Ave, Stanton, CA 90680. Sources checked October 2026. Cost ranges are third-party data, not HiLo pricing; every job is quoted after an inspection.*
+*Written by the HiLo Heating & Air Conditioning team, 8131 Electric Ave, Stanton, CA 90680. Sources checked October 2026. Cost ranges are third-party data, not HiLo pricing; every job is quoted after an inspection.*

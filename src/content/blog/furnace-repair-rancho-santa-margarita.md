@@ -3,7 +3,7 @@ title: "Reading the Warning Signs Before a Furnace Fails Completely"
 description: "Strange furnace noises or a pilot light that won't stay lit? HiLo Heating & Air shares the warning signs and how to decide between furnace repair and replacement in [Rancho Santa Margarita](/service-areas/rancho-santa-margarita)."
 date: 2026-08-30
 category: "Heating Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/furnace-repair-rancho-santa-margarita.webp"
 ---
 

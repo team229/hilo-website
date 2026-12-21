@@ -3,7 +3,7 @@ title: "The HVAC Replacement Conversation Nobody Prepares You For"
 description: "A new HVAC system installation is a major purchase. Here's the honest guide to load calculations, ductwork, equipment selection, and installation day."
 date: 2026-06-17
 category: "HVAC System"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/hvac-replacement.webp"
 ---
 

@@ -3,7 +3,7 @@ title: "New HVAC System Installation: What to Verify Before You Sign the Contrac
 description: "What to verify before a new HVAC system installation: load calculations, permits, ductwork, refrigerant, and commissioning. Free estimates in Orange County and Los Angeles."
 date: 2026-09-19
 category: "HVAC System"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/new-hvac-system-installation-what-to-verify.webp"
 imageAlt: "New HVAC system installation with residential heating and cooling equipment installation in progress"
 ---

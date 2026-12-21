@@ -3,7 +3,7 @@ title: "The Real Reason Your AC Dies in July (And How to Stop It)"
 description: "Protect your comfort and your wallet with routine air conditioning maintenance from HiLo Heating & Air. Fast, honest tune-ups across Anaheim. Book now."
 date: 2026-07-26
 category: "AC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/why-ac-dies-in-july.webp"
 ---
 

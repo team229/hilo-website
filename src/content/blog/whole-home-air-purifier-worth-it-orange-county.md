@@ -3,7 +3,7 @@ title: "Is a Whole-Home Air Purifier Worth It in Orange County?"
 description: "Four technologies get sold as air purifiers. What each removes, what it misses, why duct leakage decides the result, and what each one costs installed."
 date: 2026-11-05
 category: "Indoor Air Quality"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/whole-home-air-purifier-worth-it-orange-county.webp"
 imageAlt: "HiLo technician servicing an indoor wall unit during an indoor air quality assessment"
 ---
@@ -179,4 +179,4 @@ Nationally, HomeGuide puts an extended media cabinet at $400 to $800 installed, 
 
 Still deciding? Measure first. The filter can wait.
 
-*Written by Cody at HiLo Heating & Air. Sources checked November 2026. Prices are third-party national data, not HiLo pricing.*
+*Written by the HiLo Heating & Air Conditioning team. Sources checked November 2026. Prices are third-party national data, not HiLo pricing.*

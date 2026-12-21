@@ -3,7 +3,7 @@ title: "HVAC System Inspection in Stanton, CA: What to Expect and Why It Matters
 description: "An HVAC system inspection finds the real cause of uneven rooms, weak airflow and high bills. Here is what to expect and why it matters."
 date: 2026-10-04
 category: "HVAC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/hvac-system-inspection-stanton-ca.webp"
 imageAlt: "HVAC technician performing a home system inspection in Stanton, California"
 ---

@@ -3,7 +3,7 @@ title: "Beat the Heat: A Homeowner's Guide to Keeping Your AC System Running Str
 description: "As summer heats up, watch for AC warning signs. Learn when to call for professional air conditioning repair in Orange County."
 date: 2026-07-26
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/beat-the-heat-ac-guide.webp"
 ---
 

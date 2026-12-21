@@ -3,7 +3,7 @@ title: "Ductless Mini Split Guide: Cost Factors, Pros & Cons"
 description: "Thinking about a ductless mini split? Learn how mini splits work, what affects installation cost, pros and cons, sizing, best uses for Orange County homes and maintenance tips."
 date: 2026-12-05
 category: "AC Installation"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ductless-mini-split-guide.webp"
 imageAlt: "Ductless mini split wall unit installed in a bright Orange County living room"
 ---

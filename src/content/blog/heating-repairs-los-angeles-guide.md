@@ -3,7 +3,7 @@ title: "Staying Warm: A Homeowner's Guide to Heating Repairs"
 description: "Los Angeles winters can turn chilly fast. Learn the warning signs of heating trouble and when to call for professional heating repair in Los Angeles."
 date: 2026-07-26
 category: "Heating Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/heating-repairs-los-angeles-guide.webp"
 ---
 

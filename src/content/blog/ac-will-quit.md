@@ -3,7 +3,7 @@ title: "Your AC Will Quit On You — Unless You Do This First"
 description: "Air conditioning maintenance is the one thing standing between you and a costly emergency breakdown. Here's what a real tune-up includes and why skipping it costs more."
 date: 2026-06-25
 category: "Air Conditioning Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-will-quit.webp"
 ---
 

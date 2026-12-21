@@ -3,7 +3,7 @@ title: "The Wide Range of Home Heating Problems Across [Los Angeles](/service-ar
 description: "Wall heaters, heat pumps, and central systems each fail differently. HiLo Heating & Air explains heating repair in Los Angeles across the city's varied housing stock."
 date: 2026-08-30
 category: "Heating Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/heating-repair-los-angeles-equipment-types.webp"
 ---
 

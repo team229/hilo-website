@@ -8,7 +8,7 @@ const blog = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     category: z.string(),
-    author: z.string().default('Cody'),
+    author: z.string().default('HiLo Heating & Air Conditioning'),
     image: z.string().optional(),
     imageAlt: z.string().optional(),
   }),

@@ -3,7 +3,7 @@ title: "Why Skipping HVAC Maintenance Almost Always Costs You More Later"
 description: "Skip the surprise breakdowns. HiLo Heating & Air's HVAC maintenance service keeps your system running efficiently year-round. Book your tune-up today."
 date: 2026-07-26
 category: "HVAC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/skipping-hvac-maintenance-costs-more.webp"
 ---
 

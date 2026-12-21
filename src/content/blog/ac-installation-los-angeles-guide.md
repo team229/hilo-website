@@ -3,7 +3,7 @@ title: "What Nobody Tells You Before You Install a New AC in LA"
 description: "Planning a new AC install? HiLo Heating & Air handles expert AC installation [Los Angeles](/service-areas/los-angeles) homeowners trust — fair pricing, right-sized systems, no shortcuts."
 date: 2026-07-26
 category: "AC Installation"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-installation-los-angeles-guide.webp"
 ---
 

@@ -3,7 +3,7 @@ title: "The Home Comfort Habit Most People Skip Until It's Too Late"
 description: "HVAC maintenance service is the habit that saves money and prevents breakdowns. Here's why twice-a-year tune-ups matter and what they include."
 date: 2026-07-08
 category: "Uncategorized"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/home-comfort-habit.webp"
 ---
 

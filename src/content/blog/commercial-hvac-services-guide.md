@@ -3,7 +3,7 @@ title: "Commercial HVAC Services in Orange County and Los Angeles: What Business
 description: "Learn what commercial HVAC services cover, who needs them, and how to vet a contractor in Orange County and Los Angeles. EPA-certified technicians, same-day dispatch."
 date: 2026-09-11
 category: "HVAC System"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/commercial-hvac-services-guide.webp"
 ---
 

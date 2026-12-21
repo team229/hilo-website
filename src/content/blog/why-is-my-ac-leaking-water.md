@@ -3,7 +3,7 @@ title: "Why Is My AC Leaking Water? 6 Causes & Fixes"
 description: "AC leaking water inside your home? Learn the common causes, from clogged condensate drains to frozen coils and low refrigerant, what you can check safely, and when to call a pro."
 date: 2026-12-19
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/why-is-my-ac-leaking-water.webp"
 imageAlt: "Water dripping from an air conditioner indoor unit onto a floor"
 ---

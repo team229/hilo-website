@@ -3,7 +3,7 @@ title: "Your AC Just Died. Here's What to Actually Do Before You Panic-Call"
 description: "AC died in the middle of a heatwave? HiLo Heating & Air offers fast, reliable emergency AC repair across Anaheim, day or night. Call now."
 date: 2026-07-26
 category: "Emergency AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-just-died-what-to-do.webp"
 ---
 

@@ -3,7 +3,7 @@ title: "Your Heater Died at 2 AM — Here's Exactly What to Do Next"
 description: "Your heater stopped working in the middle of the night. Here's what to do right now, what counts as a heating emergency, and how to avoid costly secondary damage."
 date: 2026-06-25
 category: "Uncategorized"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/heater-died-2am.webp"
 ---
 

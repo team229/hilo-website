@@ -3,7 +3,7 @@ title: "Thermostat Blank or Not Responding? Orange County Fixes"
 description: "Thermostat blank or not responding? Work through batteries, the breaker, settings, and the filter, then see when an Orange County homeowner should stop."
 date: 2026-11-30
 category: "Thermostat"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/thermostat-blank-not-responding-orange-county.webp"
 imageAlt: "Hand reaching for a blank, unresponsive wall thermostat in an Orange County home hallway"
 ---
@@ -192,4 +192,4 @@ Only after a technician confirms power at the thermostat and the unit has failed
 
 If the batteries, breaker, settings, and filter all check out, the next step is a meter and a look inside the cabinet. Call HiLo Heating & Air at (714) 853-5534 or [request a diagnostic visit](/contact-us). Tell us whether the screen is dark or just unresponsive.
 
-*Written by Cody at HiLo Heating & Air, 8131 Electric Ave, Stanton, CA 90680. Sources checked November 2026. Cost ranges are third-party data, not HiLo pricing; every job is quoted after an inspection.*
+*Written by the HiLo Heating & Air Conditioning team, 8131 Electric Ave, Stanton, CA 90680. Sources checked November 2026. Cost ranges are third-party data, not HiLo pricing; every job is quoted after an inspection.*

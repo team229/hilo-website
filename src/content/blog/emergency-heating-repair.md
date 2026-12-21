@@ -3,7 +3,7 @@ title: "When the Heat Dies at the Worst Possible Time: What You Need to Know Abo
 description: "Emergency heating repair is different from a routine service call. Here's what counts as a heating emergency, common causes, and what to expect when you call."
 date: 2026-07-08
 category: "Heating Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/emergency-heating-repair.webp"
 ---
 

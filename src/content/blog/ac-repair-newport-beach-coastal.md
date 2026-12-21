@@ -3,7 +3,7 @@ title: "Why [Newport Beach](/service-areas/newport-beach) Homeowners Can't Affor
 description: "Coastal salt air wears on cooling systems. HiLo Heating & Air shares the signs of AC trouble in Newport Beach and what a real repair visit should include."
 date: 2026-08-30
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-repair-newport-beach-coastal.webp"
 ---
 

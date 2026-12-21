@@ -3,7 +3,7 @@ title: "How Long Does an AC Last in Orange County? 12 to 15 Years"
 description: "Most central ACs in Orange County last 12 to 15 years, not 20. What shortens life here, how to read your unit's age, and when repair stops paying."
 date: 2026-11-27
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/how-long-does-ac-last-orange-county.webp"
 imageAlt: "HVAC technician inspecting an aging air conditioner condenser beside a beige stucco home in Orange County"
 ---

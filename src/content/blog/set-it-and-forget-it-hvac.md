@@ -3,7 +3,7 @@ title: "Why \"Set It and Forget It\" Doesn't Work for Your HVAC System"
 description: "Stop reacting to breakdowns. HiLo Heating & Air's seasonal HVAC maintenance keeps your system ready before summer heat or winter cold ever hits."
 date: 2026-07-26
 category: "HVAC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/set-it-and-forget-it-hvac.webp"
 ---
 

@@ -3,7 +3,7 @@ title: "Why Is My Energy Bill So High in Winter? Check This First"
 description: "Before you blame the furnace, split the bill. How Orange County homeowners find the real energy bill culprit in an hour, from strip heat to duct leaks."
 date: 2026-11-10
 category: "HVAC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/winter-energy-bill-high-orange-county.webp"
 imageAlt: "HiLo technician checking refrigerant pressures on an outdoor unit during an efficiency inspection"
 ---

@@ -8,18 +8,18 @@ export interface Author {
 }
 
 export const authors: Record<string, Author> = {
-  Cody: {
-    name: 'Cody',
-    role: 'Lead HVAC Technician & Content Lead',
-    bio: 'Cody is a lead technician at HiLo Heating & Air with over a decade of hands-on experience repairing, installing, and maintaining HVAC systems across Orange County. He holds EPA Section 608 certification and works under HiLo\u2019s California C-20 contractor license (#1155955). Cody writes HiLo\u2019s HVAC blog to help homeowners understand their systems, spot problems early, and make informed repair-versus-replace decisions.',
+  'HiLo Heating & Air Conditioning': {
+    name: 'HiLo Heating & Air Conditioning',
+    role: 'Licensed HVAC Contractor',
+    bio: 'HiLo Heating & Air Conditioning is a family-owned, licensed and insured HVAC company (CA Lic. #1155955) serving Anaheim, Orange County and Los Angeles since 2016. Its EPA-certified technicians repair, install, and maintain heating, cooling, ductless, and indoor air quality systems. The team writes this blog to help homeowners understand their equipment, spot problems early, and make informed repair-versus-replace decisions.',
     credentials: [
-      'EPA Section 608 Certified Technician',
-      'California C-20 HVAC Contractor (under HiLo license #1155955)',
-      '10+ years residential HVAC service in Orange County',
-      'NATE-ready training in air conditioning and heat pumps',
+      'California C-20 HVAC Contractor (Lic. #1155955)',
+      'Licensed, bonded and insured',
+      'EPA Section 608 Certified Technicians',
+      'Family-owned, serving Orange County since 2016',
     ],
     image: '/images/hvac-technician-at-work.webp',
-    imageAlt: 'Cody, lead HVAC technician at HiLo Heating & Air',
+    imageAlt: 'HiLo Heating & Air Conditioning HVAC technician at work',
   },
 };
 

@@ -3,7 +3,7 @@ title: "Why Your House Feels Stuffy With the AC On in Orange County"
 description: "Cool air, clammy rooms, no real relief. How to tell if humidity, stale air, uneven airflow, or odors are making your Orange County house feel stuffy."
 date: 2026-10-26
 category: "Indoor Air Quality"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/why-house-feels-stuffy-with-ac-on-orange-county.webp"
 imageAlt: "HVAC technician measuring airflow with a balometer at a ceiling vent in an Orange County hallway"
 ---
@@ -174,4 +174,4 @@ Grab a $15 hygrometer and write down two numbers: the stuffiest room and one tha
 
 If the numbers point at humidity, airflow, or a room that never gets air, call HiLo at [(714) 853-5534](tel:+17148535534) or [request a visit](/contact-us). We measure first and quote after.
 
-*Written by Cody at HiLo Heating & Air. Sources checked October 2026. Cost ranges are third-party data, not HiLo pricing; every job is quoted after an in-person inspection.*
+*Written by the HiLo Heating & Air Conditioning team. Sources checked October 2026. Cost ranges are third-party data, not HiLo pricing; every job is quoted after an in-person inspection.*

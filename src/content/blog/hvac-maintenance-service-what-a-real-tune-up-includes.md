@@ -3,7 +3,7 @@ title: "HVAC Maintenance Service: What a Real Tune-Up Should Include"
 description: "What an HVAC maintenance service should include: real tune-up checks, written measurements, and the best time to book AC and heating tune-ups in Orange County and Los Angeles."
 date: 2026-09-19
 category: "HVAC Maintenance"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/hvac-maintenance-service-what-a-real-tune-up-includes.webp"
 imageAlt: "HVAC technician performing a preventive maintenance tune-up on a residential air conditioning unit"
 ---

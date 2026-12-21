@@ -3,7 +3,7 @@ title: "Why Heating Systems in a Mild Climate Still Break Down"
 description: "Odd that a furnace struggles where it barely snows? HiLo Heating & Air explains the hidden costs of infrequent heating use and what a real furnace repair in LA includes."
 date: 2026-08-30
 category: "Heating Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/furnace-repair-los-angeles-mild-climate.webp"
 ---
 

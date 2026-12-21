@@ -3,7 +3,7 @@ title: "Is Duct Cleaning Worth It in Orange County? An Honest Look"
 description: "Usually not. What the EPA really says, the three cases that justify duct cleaning, real Orange County 2026 prices, and how to spot a $99 bait quote."
 date: 2026-10-26
 category: "Indoor Air Quality"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/is-duct-cleaning-worth-it-orange-county.webp"
 imageAlt: "HVAC technician connecting a vacuum hose to floor ductwork in an Orange County home"
 ---
@@ -192,4 +192,4 @@ A known robocall pattern. The FTC requires a signed, written agreement before pr
 
 If your ducts are genuinely contaminated, cleaning is a fair spend and we will say so. If they're not, we'd rather show you what needs fixing. [Request an inspection](/contact-us) or call **(714) 853-5534**.
 
-*How this was written: Cody is a HiLo lead technician with EPA Section 608 certification, working under the company's C-20 license. Every EPA, CDC, FTC, and ENERGY STAR claim links to its source. Prices are Angi and NerdWallet 2026 data, checked in October 2026.*
+*How this was written: HiLo Heating & Air Conditioning is a family-owned HVAC company whose technicians hold EPA Section 608 certification and work under the company's C-20 license. Every EPA, CDC, FTC, and ENERGY STAR claim links to its source. Prices are Angi and NerdWallet 2026 data, checked in October 2026.*

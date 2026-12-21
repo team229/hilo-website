@@ -3,7 +3,7 @@ title: "Planning a New Cooling System That Actually Fits Your Home"
 description: "Planning AC installation in [Los Angeles](/service-areas/los-angeles)? HiLo Heating & Air helps you plan ahead, size the system right, and avoid the shortcuts that lead to uneven cooling and high bills."
 date: 2026-08-30
 category: "AC Installation"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-installation-los-angeles-planning.webp"
 ---
 

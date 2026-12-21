@@ -3,7 +3,7 @@ title: "AC Repair Anaheim: Warning Signs, Common Failures, and Smart Decisions f
 description: "AC repair in Anaheim — learn the warning signs, common failures, simple pre-call checks, and how to choose a qualified HVAC technician in Orange County."
 date: 2026-09-22
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-repair-anaheim-warning-signs-common-failures.webp"
 imageAlt: "AC repair technician working on a residential air conditioning unit in Anaheim"
 ---

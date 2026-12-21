@@ -3,7 +3,7 @@ title: "Keeping Cool in a City That Rarely Gives Your AC a Break"
 description: "Wondering why your AC wears out fast in LA? HiLo Heating & Air explains common signs, what a real repair visit should cover, and the habits that cut emergency calls."
 date: 2026-08-30
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-repair-los-angeles-city-strain.webp"
 ---
 

@@ -3,7 +3,7 @@ title: "HVAC Replacement Cost in Orange County (2026 Prices)"
 description: "What a new HVAC system really costs in Orange County in 2026: ranges for AC, furnace, heat pumps and ducts, plus the scope detail that doubles the bill."
 date: 2026-10-29
 category: "HVAC Installation"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/hvac-replacement-cost-orange-county.webp"
 imageAlt: "HVAC technician reviewing a printed replacement quote with a homeowner in an Orange County hallway"
 ---

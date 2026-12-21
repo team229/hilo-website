@@ -3,7 +3,7 @@ title: "The [Anaheim](/service-areas/anaheim) Homeowner's Honest Guide to Gettin
 description: "Searching for AC repair in Anaheim you can actually trust? HiLo Heating & Air fixes AC problems fast, fair, and right the first time. Call today!"
 date: 2026-07-26
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/anaheim-ac-repair-guide.webp"
 ---
 

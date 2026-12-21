@@ -3,7 +3,7 @@ title: "How Geography Shapes the Way Cooling Systems Wear Out in [Orange County]
 description: "Why does your Orange County AC break down while a friend's near the coast runs fine? HiLo Heating & Air explains how inland heat and coastal salt drive local wear."
 date: 2026-08-30
 category: "AC Repair"
-author: "Cody"
+author: "HiLo Heating & Air Conditioning"
 image: "/images/blog/ac-repair-orange-county-geography.webp"
 ---
 
