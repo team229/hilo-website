@@ -42,7 +42,7 @@ fi
 # Load deploy credentials
 set -a
 # shellcheck disable=SC1091
-. /home/ec2-user/Clickboostmedia/websites/.env
+. /work/.env
 set +a
 
 for item in "${DUE[@]}"; do
