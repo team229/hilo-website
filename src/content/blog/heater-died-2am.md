@@ -11,7 +11,7 @@ It's midnight. The house is getting cold fast. You've checked the thermostat thr
 
 This is the moment most homeowners aren't prepared for. And honestly, it's not their fault. Nobody thinks about their heating and cooling system until it stops working. But when it does — especially in the middle of the night, or during a heat wave, or right before a holiday — you need answers quickly.
 
-That's where [emergency HVAC services](/service/hvac-services) come in. And that's exactly what HiLo Heating & Air was built for.
+That's where [emergency HVAC services](/services/hvac-services) come in. And that's exactly what HiLo Heating & Air was built for.
 
 ## So What Actually Counts as an "Emergency"?
 

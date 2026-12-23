@@ -379,9 +379,7 @@ export const blogCityMap: Record<string, string[]> = {
 
 // Service page -> 2-3 related blog posts (all 47 posts covered by at least one service page)
 export const serviceBlogMap: Record<string, string[]> = {
-  '/services': ['anaheim-ac-repair-guide', 'beat-the-heat-ac-guide', 'skipping-hvac-maintenance-costs-more'],
-  '/service': ['ac-repair-newport-beach-coastal', 'furnace-repair-los-angeles-mild-climate', 'furnace-repair-rancho-santa-margarita'],
-  '/service/hvac-services': ['heating-repair-los-angeles-equipment-types', 'hvac-replacement', 'hvac-maintenance-service-what-a-real-tune-up-includes'],
+  '/services': ['anaheim-ac-repair-guide', 'beat-the-heat-ac-guide', 'skipping-hvac-maintenance-costs-more', 'ac-repair-newport-beach-coastal', 'furnace-repair-los-angeles-mild-climate', 'furnace-repair-rancho-santa-margarita'],
   '/services/air-conditioning-services': ['ac-installation-los-angeles-guide', 'ac-smells-musty-burning-orange-county', 'ac-repair-orange-county-geography'],
   '/services/air-conditioning-services/ac-maintenance': ['hvac-maintenance-service-what-a-real-tune-up-includes', 'seasonal-hvac-maintenance', 'ac-will-quit'],
   '/services/air-conditioning-services/ac-repair': ['ac-blowing-warm-air', 'ac-leaking-water-orange-county', 'ac-repair-anaheim-warning-signs-common-failures'],
@@ -394,7 +392,7 @@ export const serviceBlogMap: Record<string, string[]> = {
   '/services/heating-services/heating-installation': ['furnace-installation-laguna-hills', 'heat-pump-vs-furnace-orange-county', 'new-hvac-system-installation-what-to-verify'],
   '/services/heating-services/heating-maintenance': ['seasonal-hvac-maintenance', 'furnace-making-noise-orange-county', 'winter-energy-bill-high-orange-county'],
   '/services/heating-services/heating-repair': ['heater-blowing-cold-air-orange-county', 'heater-died-2am', 'emergency-heating-repair'],
-  '/services/hvac-services': ['hvac-system-inspection', 'hvac-maintenance-service-what-a-real-tune-up-includes', 'set-it-and-forget-it-hvac'],
+  '/services/hvac-services': ['hvac-system-inspection', 'hvac-maintenance-service-what-a-real-tune-up-includes', 'set-it-and-forget-it-hvac', 'heating-repair-los-angeles-equipment-types', 'hvac-replacement'],
   '/services/hvac-services/emergency-hvac-repair': ['emergency-heating-repair', 'heater-died-2am', 'ac-just-died-what-to-do'],
   '/services/hvac-services/hvac-installation': ['new-hvac-system-installation-what-to-verify', 'ac-installation-los-angeles-planning', 'hvac-replacement'],
   '/services/hvac-services/hvac-repair': ['hvac-replacement-cost-orange-county', 'ac-repair-los-angeles-city-strain', 'hvac-system-inspection'],

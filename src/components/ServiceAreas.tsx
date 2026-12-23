@@ -29,7 +29,7 @@ const cities = [
 const popularServices = [
   { name: 'Air Conditioning', href: '/services/air-conditioning-services', icon: 'snow' },
   { name: 'Heating', href: '/services/heating-services', icon: 'flame' },
-  { name: 'HVAC Maintenance', href: '/service/hvac-services', icon: 'wrench' },
+  { name: 'HVAC Maintenance', href: '/services/hvac-services', icon: 'wrench' },
   { name: 'Indoor Air Quality', href: '/services/indoor-air-quality-solutions', icon: 'air' },
 ];
 
