@@ -1,5 +1,6 @@
 ---
-title: "Why [Newport Beach](/service-areas/newport-beach) Homeowners Can't Afford to Ignore a Struggling AC Unit"
+title: "Why Newport Beach Homeowners Can't Afford to Ignore a Struggling AC Unit"
+seoTitle: "Newport Beach AC Repair: Why Coastal Units Struggle"
 description: "Coastal salt air wears on cooling systems. HiLo Heating & Air shares the signs of AC trouble in Newport Beach and what a real repair visit should include."
 date: 2026-08-30
 category: "AC Repair"

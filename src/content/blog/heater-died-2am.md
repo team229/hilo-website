@@ -1,6 +1,7 @@
 ---
 title: "Your Heater Died at 2 AM — Here's Exactly What to Do Next"
-description: "Your heater stopped working in the middle of the night. Here's what to do right now, what counts as a heating emergency, and how to avoid costly secondary damage."
+seoTitle: "Your Heater Died at 2 AM — Here's Exactly What to Do Next"
+description: "Your heater stopped at 2 a.m. Learn what to do right now, what counts as a heating emergency and how to avoid costly damage. Call (714) 853-5534."
 date: 2026-06-25
 category: "Uncategorized"
 author: "HiLo Heating & Air Conditioning"

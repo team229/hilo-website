@@ -1,9 +1,9 @@
 import { useState, useEffect, useCallback, useRef } from 'react';
 
 const fleetImages = [
-  { src: '/images/fleet/112.webp', alt: 'Fully loaded HiLo Heating & Air service truck ready for HVAC repair in Orange County' },
-  { src: '/images/fleet/12.webp', alt: 'HiLo HVAC truck stocked with parts for same-day AC repair and heating service' },
-  { src: '/images/fleet/6666.webp', alt: 'HiLo Heating & Air dispatch fleet ready to service Orange County & LA' },
+  { src: '/images/fleet/112.webp', width: 800, height: 533, alt: 'Fully loaded HiLo Heating & Air service truck ready for HVAC repair in Orange County' },
+  { src: '/images/fleet/12.webp', width: 1024, height: 821, alt: 'HiLo HVAC truck stocked with parts for same-day AC repair and heating service' },
+  { src: '/images/fleet/6666.webp', width: 1024, height: 683, alt: 'HiLo Heating & Air dispatch fleet ready to service Orange County & LA' },
 ];
 
 const AUTO_ADVANCE_MS = 2000;
@@ -41,6 +41,8 @@ export default function FleetSlider() {
           key={img.src}
           src={img.src}
           alt={img.alt}
+          width={img.width}
+          height={img.height}
           loading={i === 0 ? 'eager' : 'lazy'}
           className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ${i === index ? 'opacity-100' : 'opacity-0'} ${i === 0 ? 'scale-105' : ''}`}
         />

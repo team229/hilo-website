@@ -1,6 +1,7 @@
 ---
 title: "Keeping Cool in a City That Rarely Gives Your AC a Break"
-description: "Wondering why your AC wears out fast in LA? HiLo Heating & Air explains common signs, what a real repair visit should cover, and the habits that cut emergency calls."
+seoTitle: "Keeping Cool in a City That Rarely Gives Your AC a Break"
+description: "Why does your AC wear out fast in LA? HiLo explains common signs, what a real repair visit covers and habits that cut emergencies. Call (714) 853-5534."
 date: 2026-08-30
 category: "AC Repair"
 author: "HiLo Heating & Air Conditioning"

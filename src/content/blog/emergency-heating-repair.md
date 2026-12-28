@@ -1,6 +1,7 @@
 ---
 title: "When the Heat Dies at the Worst Possible Time: What You Need to Know About Emergency Heating Repair"
-description: "Emergency heating repair is different from a routine service call. Here's what counts as a heating emergency, common causes, and what to expect when you call."
+seoTitle: "Emergency Heating Repair: What to Do When the Heat Dies"
+description: "Emergency heating repair is different from a routine service call. Learn what counts as a heating emergency and what to expect. Call (714) 853-5534."
 date: 2026-07-08
 category: "Heating Repair"
 author: "HiLo Heating & Air Conditioning"

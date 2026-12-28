@@ -1,6 +1,6 @@
 ---
 title: "AC Repair vs Replace: How to Decide"
-description: "Should you repair or replace your air conditioner? Use age, repair cost, refrigerant type, efficiency, comfort and energy bills to make the right call for your Orange County home."
+description: "Repair or replace your AC? Use age, repair cost, refrigerant type and energy bills to decide for your Orange County home. Call (714) 853-5534."
 date: 2026-12-12
 category: "AC Repair"
 author: "HiLo Heating & Air Conditioning"

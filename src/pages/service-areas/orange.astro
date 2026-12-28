@@ -14,7 +14,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="Furnace & AC Repair Orange CA | HiLo Heating & Air" description="HiLo Heating & Air provides furnace repair, AC repair, and HVAC installation in Orange, CA. Same-day service, upfront pricing, and free diagnostics with any repair. Family-owned C-20 licensed contractor serving Orange homeowners since 2016. Call (714) 853-5534!" faqSchema={faq.faqSchema}>
+<BaseLayout title="Furnace & AC Repair Orange CA | HiLo Heating & Air" description="Furnace repair, AC repair and HVAC installation in Orange, CA from HiLo. Same-day service, upfront pricing and free diagnostics. Call (714) 853-5534." faqSchema={faq.faqSchema}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -60,7 +60,9 @@ import VanSection from '../../components/VanSection.astro';
         <p>We're local, we've been here since 2016, and we treat every home like it's our own. When you call us for <strong>furnace repair Orange</strong> service, you're not going through a call center or waiting days for a callback. You get a real team that responds quickly, communicates clearly, and doesn't pad the bill.</p>
         <p>We also don't push replacements when a repair makes more sense. If your furnace can be fixed reliably, that's what we'll recommend. If it genuinely can't — because of age, a cracked heat exchanger, or the cost math just doesn't work — we'll tell you that too and walk you through your options honestly.</p>
         <p>Every repair we do is backed by a warranty. If something isn't right after we've been out, we come back and make it right.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/furnace-blowing-cold-air">why a furnace blows cold air</a>, <a href="/blogs/heat-pump-vs-furnace-orange-county">heat pump vs furnace</a> and <a href="/blogs/hvac-maintenance-checklist">HVAC maintenance checklist</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -91,7 +93,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

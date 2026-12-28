@@ -14,7 +14,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="HVAC Repair Irvine CA | HiLo Heating & Air" description="HiLo Heating & Air provides AC repair, furnace repair, and HVAC installation in Irvine, CA. Serving Irvine homeowners from Woodbridge to the Great Park with same-day service, upfront pricing, and EPA-certified technicians. Call (714) 853-5534 for fast Irvine HVAC service!" faqSchema={faq.faqSchema}>
+<BaseLayout title="HVAC Repair Irvine CA | HiLo Heating & Air" description="AC repair, furnace repair and HVAC installation in Irvine from HiLo, with same-day service, upfront pricing and certified technicians. Call (714) 853-5534." faqSchema={faq.faqSchema}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -50,7 +50,9 @@ import VanSection from '../../components/VanSection.astro';
         <h2>Local, and It Helps</h2>
         <p>We're based here, which matters more than people think. Irvine's older neighborhoods, newer builds, even certain HOA rules — all of it affects how HVAC systems age and what tends to break first. Every repair's done to code and backed by a guarantee. That's really the point of going local: someone's actually around if something needs a second look.</p>
         <p>Heat acting up, furnace gone quiet — either way, call HiLo Heating and Air. We'd rather fix it correctly the first time.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/what-size-ac-do-i-need-orange-county">what size AC your home needs</a>, <a href="/blogs/how-long-does-ac-last-orange-county">how long an AC lasts</a> and <a href="/blogs/smart-thermostat-worth-it-orange-county">are smart thermostats worth it</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -81,7 +83,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

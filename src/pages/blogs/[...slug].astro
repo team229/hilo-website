@@ -8,6 +8,7 @@ import RelatedPosts from '../../components/RelatedPosts.astro';
 import { getCollection, render } from 'astro:content';
 import { blogCityMap, blogServiceMap, serviceLinks, serviceAreas } from '../../data/internalLinks';
 import { getAuthor } from '../../data/authors';
+import imageDims from '../../data/imageDims.json';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -22,7 +23,7 @@ const { Content } = await render(post);
 
 const author = getAuthor(post.data.author);
 
-const title = `${post.data.title} | HiLo Heating & Air`;
+const title = post.data.seoTitle ?? `${post.data.title} | HiLo Heating & Air`;
 const description = post.data.description;
 const articleData = {
   datePublished: post.data.date.toISOString(),
@@ -574,6 +575,8 @@ const faqSchema = blogFaqSchemas[slugKey];
             <img
               src={post.data.image}
               alt={post.data.imageAlt || post.data.title}
+              width={(imageDims as any)[post.data.image]?.w}
+              height={(imageDims as any)[post.data.image]?.h}
               class="w-full rounded-t-2xl shadow-2xl object-cover aspect-[16/9]"
             />
           </div>
@@ -599,6 +602,9 @@ const faqSchema = blogFaqSchemas[slugKey];
                 <img
                   src={author.image}
                   alt={author.imageAlt || author.name}
+                  width={(imageDims as any)[author.image]?.w}
+                  height={(imageDims as any)[author.image]?.h}
+                  loading="lazy"
                   class="w-24 h-24 rounded-full object-cover shadow-sm"
                 />
               )}

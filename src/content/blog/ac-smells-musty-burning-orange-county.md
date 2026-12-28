@@ -1,5 +1,6 @@
 ---
 title: "Why Does My AC Smell? A Guide for Orange County Homes"
+seoTitle: "Why Does My AC Smell? A Guide for Orange County Homes | HiLo"
 description: "Musty, burning, chemical, or rotten egg? Match the AC smell to its real cause, learn which ones mean shut it off now, and see what repairs cost in OC."
 date: 2026-10-29
 category: "AC Repair"

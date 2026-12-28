@@ -115,7 +115,7 @@ export default function ReviewsAndFAQ({ faqs: faqProp }: { faqs?: { q: string; a
                     {r.initial}
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-gray-900">{r.name}</h4>
+                    <p className="text-sm font-bold text-gray-900">{r.name}</p>
                     <span className="text-xs text-gray-500 block">Verified Customer</span>
                   </div>
                 </div>

@@ -1,5 +1,6 @@
 ---
 title: "Why Seasonal HVAC Maintenance Is the Secret to a Comfortable Home Year-Round"
+seoTitle: "Seasonal HVAC Maintenance: Why It Keeps You Comfortable"
 description: "Seasonal HVAC maintenance catches small problems before they become expensive breakdowns. Here's why twice-a-year tune-ups matter and what they include."
 date: 2026-07-08
 category: "HVAC System"

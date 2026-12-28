@@ -14,7 +14,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="HVAC Services Laguna Hills CA | HiLo Heating & Air" description="HVAC services in Laguna Hills, CA — furnace and AC repair, installation, and maintenance with same-day service and free diagnostics. EPA-certified technicians serving Laguna Hills hillside homes. Call (714) 853-5534!" faqSchema={faq.faqSchema}>
+<BaseLayout title="HVAC Services Laguna Hills CA | HiLo Heating & Air" description="HVAC in Laguna Hills from HiLo: furnace and AC repair, installation and maintenance with same-day service and certified techs. Call (714) 853-5534." faqSchema={faq.faqSchema}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -49,7 +49,9 @@ import VanSection from '../../components/VanSection.astro';
         <h2>Local Installers Who Know the Area</h2>
         <p>Being based nearby means we already understand how Laguna Hills homes are built, what permitting typically involves, and which furnace sizes tend to work best for the area's housing styles. Every <strong>furnace installation Laguna Hills CA</strong> job is done to code, backed by a warranty on both labor and equipment, and handled by a team that's still around if anything needs adjusting once winter actually arrives.</p>
         <p>If your furnace is on its last legs, or you're starting from zero, give Hilo Heating and Air a call. We'd rather help you choose the right system upfront than have you calling back in two years.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/furnace-installation-laguna-hills">furnace installation in Laguna Hills</a>, <a href="/blogs/emergency-heating-repair">emergency heating repair</a> and <a href="/blogs/heater-blowing-cold-air-orange-county">why a heater blows cold air</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -80,7 +82,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

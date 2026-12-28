@@ -1,6 +1,7 @@
 ---
 title: "Reading the Warning Signs Before a Furnace Fails Completely"
-description: "Strange furnace noises or a pilot light that won't stay lit? HiLo Heating & Air shares the warning signs and how to decide between furnace repair and replacement in [Rancho Santa Margarita](/service-areas/rancho-santa-margarita)."
+seoTitle: "Reading the Warning Signs Before a Furnace Fails Completely"
+description: "Furnace noises or a pilot light that won't stay lit? See the signs and how to pick repair or replacement in Rancho Santa Margarita. Call (714) 853-5534."
 date: 2026-08-30
 category: "Heating Repair"
 author: "HiLo Heating & Air Conditioning"

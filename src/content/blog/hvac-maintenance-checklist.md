@@ -1,6 +1,7 @@
 ---
 title: "HVAC Maintenance Checklist: What a Tune-Up Should Include"
-description: "A complete HVAC maintenance checklist for Orange County homeowners: what to do yourself, what a professional AC and furnace tune-up includes, how often to service and why it pays off."
+seoTitle: "HVAC Maintenance Checklist: What a Tune-Up Should Include"
+description: "Use this HVAC maintenance checklist for Orange County homes: DIY tasks, what a pro tune-up includes and how often to service. Call (714) 853-5534."
 date: 2026-12-22
 category: "HVAC Maintenance"
 author: "HiLo Heating & Air Conditioning"

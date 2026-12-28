@@ -1,6 +1,7 @@
 ---
 title: "What Homeowners Should Know Before Replacing a Heating System in Laguna Hills"
-description: "Thinking about a new furnace in Laguna Hills CA? HiLo Heating & Air covers the warning signs, local sizing, efficiency ratings, and what a proper installation involves."
+seoTitle: "Furnace Installation in Laguna Hills: What to Know First"
+description: "Thinking about a new furnace in Laguna Hills? HiLo covers warning signs, sizing, efficiency ratings and what installation involves. Call (714) 853-5534."
 date: 2026-08-30
 category: "Heating Repair"
 author: "HiLo Heating & Air Conditioning"

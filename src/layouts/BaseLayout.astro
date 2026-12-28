@@ -187,7 +187,7 @@ if (article) {
     "image": article.image ? { "@type": "ImageObject", "url": article.image } : undefined,
     "datePublished": article.datePublished,
     "dateModified": article.dateModified || article.datePublished,
-    "author": { "@type": "Person", "name": article.author },
+    "author": { "@type": "Organization", "name": "HiLo Heating & Air Conditioning", "url": "https://www.hiloheatingandair.com/" },
     "publisher": { "@id": `${siteUrl}/#organization` },
     "mainEntityOfPage": { "@type": "WebPage", "@id": pageCanonical }
   });
@@ -205,13 +205,12 @@ const schemaOrg = {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   
-  <!-- Google Tag Manager -->
-  <script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-K6JCR8GK');</script>
-  <!-- End Google Tag Manager -->
+  <!-- Google Tag Manager + gtag: loader is injected after first interaction or a
+       short idle delay (see the bootstrap at the end of head). Only the inline
+       dataLayer / gtag queue lives here, so no call or form conversion is lost. -->
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+  </script>
   
   <meta name="description" content={description} />
   <meta name="robots" content={robots || 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large'} />
@@ -254,11 +253,12 @@ const schemaOrg = {
   <link rel="apple-touch-icon" href="/images/favicon-180.png" />
   <meta name="msapplication-TileImage" content="/images/favicon-270.png" />
 
-  <!-- Google tag (gtag.js) -->
+  <!-- Google tag (gtag.js) + GTM deferred loader -->
   <!-- is:inline is required: Astro otherwise compiles this to a module, which
        scopes gtag() locally and leaves window.gtag undefined, silently
-       disabling every conversion call on the site. -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18314297181"></script>
+       disabling every conversion call on the site. The gtag queue is populated
+       immediately; gtag.js and gtm.js are only fetched after the first user
+       interaction or a short idle delay so they stay off the critical path. -->
   <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -266,6 +266,38 @@ const schemaOrg = {
     gtag('js', new Date());
     gtag('config', 'AW-18314297181');
     gtag('config', 'G-REY6C0ZJ6D');
+
+    (function () {
+      var loaded = false;
+      function loadHiloTags() {
+        if (loaded) return;
+        loaded = true;
+        var w = window, d = document;
+        var g = d.createElement('script');
+        g.async = true;
+        g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18314297181';
+        d.head.appendChild(g);
+        w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+        var j = d.createElement('script');
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-K6JCR8GK';
+        var first = d.getElementsByTagName('script')[0];
+        if (first && first.parentNode) first.parentNode.insertBefore(j, first); else d.head.appendChild(j);
+      }
+      ['pointerdown', 'mousedown', 'keydown', 'touchstart', 'scroll'].forEach(function (evt) {
+        window.addEventListener(evt, loadHiloTags, {once: true, passive: true});
+      });
+      function scheduleIdle() {
+        if ('requestIdleCallback' in window) {
+          window.requestIdleCallback(function () { setTimeout(loadHiloTags, 1200); }, {timeout: 2500});
+        } else {
+          setTimeout(loadHiloTags, 1800);
+        }
+      }
+      if (document.readyState === 'complete') scheduleIdle();
+      else window.addEventListener('load', scheduleIdle, {once: true});
+      setTimeout(loadHiloTags, 4500);
+    })();
   </script>
   <!-- Global phone click tracking for all tel: links.
        Observe-only: pushes phone_click for GA4/GTM, deliberately NOT an Ads

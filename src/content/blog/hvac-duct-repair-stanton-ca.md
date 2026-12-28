@@ -1,5 +1,6 @@
 ---
 title: "HVAC Duct Repair in Stanton, CA: Signs, Costs to Consider and When to Replace"
+seoTitle: "HVAC Duct Repair in Stanton, CA: Signs & When to Replace"
 description: "Learn the signs your ducts need repair, what it costs to consider, and when replacement makes sense. Local duct repair in Stanton and Orange County."
 date: 2026-10-04
 category: "HVAC System"

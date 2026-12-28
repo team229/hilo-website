@@ -14,7 +14,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="AC Repair Huntington Beach | Same-Day & Free Diagnostic – HiLo" description="Coastal AC and HVAC repair in Huntington Beach from HiLo: same-day service, free diagnostics with repair, a 5.0 rating, and upfront pricing. Call (714) 853-5534." faqSchema={faq.faqSchema}>
+<BaseLayout title="AC Repair Huntington Beach | Same-Day Service | HiLo" description="Coastal AC and HVAC repair in Huntington Beach from HiLo. Same-day service, free diagnostics with repair and upfront pricing. Call (714) 853-5534." faqSchema={faq.faqSchema}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -67,7 +67,9 @@ import VanSection from '../../components/VanSection.astro';
           <li>Upfront flat pricing approved by you before wrenches turn</li>
         </ul>
         <p>You will never get a mystery fee or a pushy replacement pitch from us on a repair visit.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/ac-repair-newport-beach-coastal">coastal AC repair</a>, <a href="/blogs/ac-smells-musty-burning-orange-county">why your AC smells</a> and <a href="/blogs/winter-energy-bill-high-orange-county">why winter energy bills spike</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -98,7 +100,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

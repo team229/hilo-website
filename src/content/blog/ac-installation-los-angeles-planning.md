@@ -1,6 +1,7 @@
 ---
 title: "Planning a New Cooling System That Actually Fits Your Home"
-description: "Planning AC installation in [Los Angeles](/service-areas/los-angeles)? HiLo Heating & Air helps you plan ahead, size the system right, and avoid the shortcuts that lead to uneven cooling and high bills."
+seoTitle: "Planning a New Cooling System That Actually Fits Your Home"
+description: "Planning AC installation in Los Angeles? HiLo helps you size it right and avoid shortcuts that cause uneven cooling and high bills. Call (714) 853-5534."
 date: 2026-08-30
 category: "AC Installation"
 author: "HiLo Heating & Air Conditioning"

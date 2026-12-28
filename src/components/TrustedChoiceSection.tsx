@@ -86,6 +86,10 @@ export default function TrustedChoiceSection() {
               <img
                 src="/images/hvac-technician-at-work.webp"
                 alt="HiLo Heating &amp; Air technician servicing an indoor air handler in a residential closet"
+                width={1086}
+                height={1448}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto object-cover aspect-[4/3] sm:aspect-[4/5] lg:aspect-[3/4]"
               />
               <div className="absolute bottom-0 left-0 right-0 p-3 sm:p-4">
@@ -95,9 +99,9 @@ export default function TrustedChoiceSection() {
                       <span className="text-[#cc0000] font-extrabold tracking-wider text-[10px] uppercase block mb-0.5">
                         NEED RAPID DISPATCH?
                       </span>
-                      <h4 className="text-sm sm:text-lg font-extrabold text-[#002d62] mb-1.5 sm:mb-2">
+                      <p className="text-sm sm:text-lg font-extrabold text-[#002d62] mb-1.5 sm:mb-2">
                         Same-Day Fast Repair
-                      </h4>
+                      </p>
                       <div className="flex flex-wrap items-center gap-x-2 sm:gap-x-3 gap-y-1 text-[10px] font-bold text-gray-600">
                         <span className="flex items-center">
                           <Check className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-[#cc0000] mr-1" strokeWidth={2.5} />

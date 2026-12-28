@@ -14,7 +14,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="HVAC Repair Placentia CA | HiLo Heating & Air" description="HVAC repair in Placentia, CA for ranch and citrus-town homes — same-day dispatch, free diagnostics with any repair, and upfront pricing. EPA-certified techs serving Placentia since 2016. Call (714) 853-5534!" faqSchema={faq.faqSchema}>
+<BaseLayout title="HVAC Repair Placentia CA | HiLo Heating & Air" description="HVAC repair in Placentia from HiLo, with same-day dispatch, free diagnostics with repair and upfront pricing from local techs. Call (714) 853-5534." faqSchema={faq.faqSchema}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -67,7 +67,9 @@ import VanSection from '../../components/VanSection.astro';
           <li>Full cleanup and cooling test before we leave</li>
         </ul>
         <p>Families here invite us back because we treat their homes like our own. That reputation matters more to us than any single ticket.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/ac-repair-anaheim-warning-signs-common-failures">AC repair warning signs</a>, <a href="/blogs/hvac-maintenance-checklist">HVAC maintenance checklist</a> and <a href="/blogs/how-long-does-ac-last-orange-county">how long an AC lasts</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -98,7 +100,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

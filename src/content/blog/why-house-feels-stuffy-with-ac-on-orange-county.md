@@ -1,5 +1,6 @@
 ---
 title: "Why Your House Feels Stuffy With the AC On in Orange County"
+seoTitle: "Why Your House Feels Stuffy With the AC On in Orange County"
 description: "Cool air, clammy rooms, no real relief. How to tell if humidity, stale air, uneven airflow, or odors are making your Orange County house feel stuffy."
 date: 2026-10-26
 category: "Indoor Air Quality"

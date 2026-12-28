@@ -14,7 +14,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="HVAC Repair Rancho Santa Margarita CA | HiLo Heating & Air" description="HVAC repair in Rancho Santa Margarita, CA — furnace and AC service with same-day dispatch, free diagnostics with repair, and upfront flat pricing. EPA-certified technicians serving Rancho Santa Margarita hillside homes. Call (714) 853-5534!" faqSchema={faq.faqSchema}>
+<BaseLayout title="HVAC Repair Rancho Santa Margarita | HiLo Heating & Air" description="HVAC repair in Rancho Santa Margarita from HiLo. Furnace and AC service with same-day dispatch, free diagnostics and upfront pricing. Call (714) 853-5534." faqSchema={faq.faqSchema}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -49,7 +49,9 @@ import VanSection from '../../components/VanSection.astro';
         <h2>Local, and It Shows</h2>
         <p>We're not driving in from somewhere far. Being based nearby means knowing the housing styles, the typical furnace setups, what tends to fail first given the climate here. Every job's done to code, backed by a guarantee — if something feels off after we leave, we're close enough to come back and sort it.</p>
         <p>If your furnace's acting up, give Hilo Heating and Air a call. Better to fix it properly now than deal with the same problem again in a month.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/furnace-repair-rancho-santa-margarita">furnace repair in Rancho Santa Margarita</a>, <a href="/blogs/furnace-blowing-cold-air">why a furnace blows cold air</a> and <a href="/blogs/emergency-heating-repair">emergency heating repair</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -80,7 +82,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

@@ -10,7 +10,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="HVAC Services Stanton CA | HiLo Heating & Air" description="HiLo Heating & Air is Stanton, CA's local HVAC company — headquartered at 8131 Electric Ave. We provide AC repair, furnace repair, installation, and maintenance with same-day service, free diagnostics, and EPA-certified technicians. Call (714) 853-5534!" >
+<BaseLayout title="HVAC Services Stanton CA | HiLo Heating & Air" description="HiLo Heating & Air is headquartered in Stanton, CA at 8131 Electric Ave, with AC repair, furnace repair and same-day installation. Call (714) 853-5534." >
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -44,7 +44,9 @@ import VanSection from '../../components/VanSection.astro';
 
         <h2>Why People Stick With Us</h2>
         <p>Hilo Heating and Air isn't the biggest company in Orange County, and that's kind of the point. We show up, we're straight with you about pricing, and we don't vanish after the invoice. That's pretty much our whole pitch. Most of our work comes from referrals — neighbors telling neighbors — which says more about us than any ad ever could.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/hvac-duct-repair-stanton-ca">HVAC duct repair in Stanton</a>, <a href="/blogs/hvac-system-inspection-stanton-ca">HVAC system inspection in Stanton</a> and <a href="/blogs/ac-will-quit">how AC maintenance prevents breakdowns</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -75,7 +77,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

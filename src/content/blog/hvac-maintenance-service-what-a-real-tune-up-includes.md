@@ -1,6 +1,7 @@
 ---
 title: "HVAC Maintenance Service: What a Real Tune-Up Should Include"
-description: "What an HVAC maintenance service should include: real tune-up checks, written measurements, and the best time to book AC and heating tune-ups in Orange County and Los Angeles."
+seoTitle: "HVAC Maintenance Service: What a Real Tune-Up Should Include"
+description: "What a real HVAC maintenance service includes: tune-up checks, written measurements and the best time to book AC and heating service. Call (714) 853-5534."
 date: 2026-09-19
 category: "HVAC Maintenance"
 author: "HiLo Heating & Air Conditioning"
@@ -116,7 +117,7 @@ Seasonal HVAC maintenance also lets a technician load-test the system under mild
 
 Efficiency loss is gradual and invisible because a struggling system still produces cold air. It just runs longer to do it.
 
-The clearest example is airflow. The [U.S. Department of Energy](https://www.energy.gov/energysaver/maintaining-your-air-conditioner) notes in its guidance on maintaining your air conditioner that replacing a dirty, clogged filter with a clean one can lower an air conditioner's energy consumption by 5 to 15 percent. Dirty coils, low refrigerant charge, and leaking ducts compound that loss.
+The clearest example is airflow. The [U.S. Department of Energy](https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-central-air-conditioners) notes in its guidance on maintaining your air conditioner that replacing a dirty, clogged filter with a clean one can lower an air conditioner's energy consumption by 5 to 15 percent. Dirty coils, low refrigerant charge, and leaking ducts compound that loss.
 
 This is why efficiency problems often trace back to distribution rather than equipment. If some rooms never cool, the fix may be [duct sealing](/services/indoor-air-quality-solutions/hvac-duct-sealing) or [air balancing](/services/indoor-air-quality-solutions/hvac-air-balancing) rather than a new unit.
 
@@ -218,7 +219,7 @@ If maintenance turns up a genuine failure, [emergency AC repair](/services/air-c
 <details class="faq-item" name="hvac-maintenance-service-faq">
 <summary>Do commercial systems need different maintenance?</summary>
 <div class="faq-body"><div class="faq-content">
-<p>Yes. Rooftop units, higher run hours, and multiple zones require more frequent visits and different testing. [Commercial HVAC service](/services/commercial-hvac-services) is scheduled on its own cycle.</p>
+<p>Yes. Rooftop units, higher run hours, and multiple zones require more frequent visits and different testing. <a href="/services/commercial-hvac-services">Commercial HVAC service</a> is scheduled on its own cycle.</p>
 </div></div>
 </details>
 </div>

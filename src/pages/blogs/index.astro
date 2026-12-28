@@ -5,6 +5,7 @@ import Footer from '../../components/Footer.astro';
 import CTASection from '../../components/CTASection';
 import { getCollection } from 'astro:content';
 import { getAuthor } from '../../data/authors';
+import imageDims from '../../data/imageDims.json';
 
 const posts = (await getCollection('blog')).sort(
   (a, b) => b.data.date.valueOf() - a.data.date.valueOf()
@@ -47,8 +48,8 @@ const faqSchemaObject = {
   ]
 };
 
-const title = 'Blogs | HiLo Heating & Air';
-const description = 'Expert HVAC advice, tips, and guides from the HiLo Heating and Air team. Learn about AC repair, heating maintenance, and indoor air quality.';
+const title = 'HVAC Tips & Guides for Orange County | HiLo';
+const description = 'HVAC tips and guides from HiLo Heating & Air for Orange County homeowners: AC repair, heating maintenance and indoor air quality. Call (714) 853-5534.';
 ---
 
 <BaseLayout title={title} description={description} faqSchema={faqSchemaObject}>
@@ -72,6 +73,8 @@ const description = 'Expert HVAC advice, tips, and guides from the HiLo Heating 
                     <img
                       src={post.data.image}
                       alt={post.data.imageAlt || post.data.title}
+                      width={(imageDims as any)[post.data.image]?.w}
+                      height={(imageDims as any)[post.data.image]?.h}
                       class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
                     />

@@ -1,6 +1,7 @@
 ---
 title: "8 Signs Your Ductwork Needs Repair or Sealing"
-description: "Hot and cold rooms, high bills, dusty air? Learn the 8 signs your HVAC ducts need repair, sealing or replacement, why attic ducts leak in Orange County homes, and what pros do."
+seoTitle: "8 Signs Your Ductwork Needs Repair or Sealing | HiLo"
+description: "Hot and cold rooms, high bills or dusty air? Learn 8 signs your HVAC ducts need repair, sealing or replacement and what pros do. Call (714) 853-5534."
 date: 2026-12-26
 category: "Indoor Air Quality"
 author: "HiLo Heating & Air Conditioning"

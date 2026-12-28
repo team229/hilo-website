@@ -1,5 +1,6 @@
 ---
 title: "Heater Blowing Cold Air? A Technician's Diagnostic Guide"
+seoTitle: "Heater Blowing Cold Air? A Technician's Diagnostic Guide"
 description: "Heater blowing cold air? Learn whether your system is failing to make heat or failing to deliver it, plus the quick checks an Orange County tech runs."
 date: 2026-10-28
 category: "Heating Repair"

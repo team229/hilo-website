@@ -14,7 +14,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="AC & HVAC Repair Garden Grove | Same-Day & Free Diagnostic – HiLo" description="Need AC or HVAC repair in Garden Grove? HiLo Heating & Air offers same-day service, free diagnostics with repair, a 5.0 rating, and upfront pricing. Call (714) 853-5534." faqSchema={faq.faqSchema}>
+<BaseLayout title="AC & HVAC Repair Garden Grove | Same-Day Service | HiLo" description="AC and HVAC repair in Garden Grove from HiLo Heating & Air. Same-day service, free diagnostics with repair and honest upfront pricing. Call (714) 853-5534." faqSchema={faq.faqSchema}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -59,7 +59,9 @@ import VanSection from '../../components/VanSection.astro';
 
         <h2>Ready to Get Your AC Fixed?</h2>
         <p>A small AC issue today can turn into an expensive replacement if it sits too long. Call HiLo Heating and Air, and find out firsthand why Garden Grove families keep coming back to us for <strong>air conditioning repair Garden Grove</strong> services they can actually trust.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/ac-repair-anaheim-warning-signs-common-failures">AC repair warning signs</a>, <a href="/blogs/hvac-system-inspection">what an HVAC inspection checks</a> and <a href="/blogs/how-long-does-ac-last-orange-county">how long an AC lasts</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -90,7 +92,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

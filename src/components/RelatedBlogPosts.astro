@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import { getRelatedBlogSlugs } from '../data/internalLinks';
+import imageDims from '../data/imageDims.json';
 
 interface Props {
   servicePath?: string;
@@ -39,7 +40,7 @@ const posts = wantedSlugs
           <a href={`/blogs/${post.id}`} class="group bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg hover:border-brand-blue/20 transition-all flex flex-col">
             {post.data.image && (
               <div class="aspect-[16/10] overflow-hidden">
-                <img src={post.data.image} alt={post.data.imageAlt || post.data.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <img src={post.data.image} alt={post.data.imageAlt || post.data.title} width={(imageDims as any)[post.data.image]?.w} height={(imageDims as any)[post.data.image]?.h} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
               </div>
             )}
             <div class="p-5 flex flex-col flex-1">

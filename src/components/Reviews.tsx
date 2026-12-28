@@ -39,7 +39,7 @@ export default function Reviews() {
               <div className="flex items-center gap-3 mt-6 pt-4 border-t border-white/10">
                 <div className="w-10 h-10 rounded-full bg-brand-red flex items-center justify-center font-extrabold text-sm text-white shadow">{r.initial}</div>
                 <div>
-                  <h4 className="text-xs font-bold text-white">{r.name}</h4>
+                  <p className="text-xs font-bold text-white">{r.name}</p>
                   <span className="text-[10px] text-white/85 font-semibold block">Verified Customer</span>
                 </div>
               </div>

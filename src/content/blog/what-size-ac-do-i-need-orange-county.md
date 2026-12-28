@@ -1,5 +1,6 @@
 ---
 title: "What Size AC Do I Need? Manual J Sizing for Orange County"
+seoTitle: "What Size AC Do I Need? Manual J Sizing for Orange County"
 description: "Square-foot charts guess. A Manual J load calculation sizes your AC for Orange County heat, glass, ducts, and design temperature. How to check a bid."
 date: 2026-11-25
 category: "AC Installation"

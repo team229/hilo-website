@@ -1,5 +1,6 @@
 ---
 title: "Is Duct Cleaning Worth It in Orange County? An Honest Look"
+seoTitle: "Is Duct Cleaning Worth It in Orange County? An Honest Look"
 description: "Usually not. What the EPA really says, the three cases that justify duct cleaning, real Orange County 2026 prices, and how to spot a $99 bait quote."
 date: 2026-10-26
 category: "Indoor Air Quality"

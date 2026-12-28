@@ -1,5 +1,6 @@
 ---
 title: "Why is My AC Blowing Warm Air? (And When to Call an Orange County Pro)"
+seoTitle: "AC Blowing Warm Air? Causes and When to Call a Pro"
 description: "Your AC blowing warm air has several common causes. Here's what to check before calling a pro, and when it's time for expert help in Orange County."
 date: 2026-05-25
 category: "AC Repair"

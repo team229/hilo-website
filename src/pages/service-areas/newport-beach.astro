@@ -14,7 +14,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="Coastal HVAC Repair Newport Beach CA | HiLo Heating & Air" description="Coastal HVAC repair and AC service in Newport Beach, CA — salt-air condenser care, same-day dispatch, free diagnostics with repair, and EPA-certified technicians. Newport Beach homes near the coast trust HiLo since 2016. Call (714) 853-5534!" faqSchema={faq.faqSchema}>
+<BaseLayout title="Coastal HVAC Repair Newport Beach CA | HiLo Heating & Air" description="Coastal HVAC and AC repair in Newport Beach from HiLo. Salt-air condenser care, same-day dispatch and free diagnostics with repair. Call (714) 853-5534." faqSchema={faq.faqSchema}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -49,7 +49,9 @@ import VanSection from '../../components/VanSection.astro';
         <h2>Local Techs Who Know the Area</h2>
         <p>Being based nearby isn't just convenience — it means our team already understands what salt air, humidity, and ocean proximity do to HVAC equipment over time. Every job is done to code, backed by a guarantee, and handled by people who'll still be around if something needs a second look later. That's the real value behind hiring a local company instead of someone driving in from out of the area.</p>
         <p>If your AC's struggling — short on power, blowing warm air, or just refusing to start — give HiLo Heating and Air a call. We'd rather diagnose it right the first time than have you calling back next month.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/ac-repair-newport-beach-coastal">why coastal homes need AC attention</a>, <a href="/blogs/ac-smells-musty-burning-orange-county">why your AC smells</a> and <a href="/blogs/ac-leaking-water-orange-county">why AC units leak water</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -80,7 +82,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

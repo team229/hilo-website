@@ -1,5 +1,6 @@
 ---
 title: "Furnace Making Noise? What Each Sound Means in Orange County"
+seoTitle: "Furnace Making Noise? What Each Sound Means in Orange County"
 description: "Banging, rattling, clicking, or squealing? Learn what each furnace noise means, which ones are dangerous, and when to shut the unit off and call."
 date: 2026-11-15
 category: "Heating Repair"

@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import imageDims from '../data/imageDims.json';
 
 const now = Date.now();
 const posts = (await getCollection('blog'))
@@ -32,6 +33,8 @@ const posts = (await getCollection('blog'))
                   <img
                     src={post.data.image}
                     alt={post.data.imageAlt || post.data.title}
+                    width={(imageDims as any)[post.data.image]?.w}
+                    height={(imageDims as any)[post.data.image]?.h}
                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />

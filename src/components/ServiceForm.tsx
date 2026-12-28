@@ -305,7 +305,7 @@ export default function ServiceForm() {
 
         <div>
           <label htmlFor="sf-property" className={labelClass}>
-            Property Type <span className="normal-case font-medium text-slate-400">(optional)</span>
+            Property Type <span className="normal-case font-medium text-slate-600">(optional)</span>
           </label>
           <select id="sf-property" name="propertyType"
             className={`${inputClass} appearance-none bg-white`}
@@ -317,14 +317,15 @@ export default function ServiceForm() {
         </div>
 
         <div>
-          <label className={labelClass}>
-            Upload Photos <span className="normal-case font-medium text-slate-400">(optional)</span>
+          <label htmlFor="sf-photos" className={labelClass}>
+            Upload Photos <span className="normal-case font-medium text-slate-600">(optional)</span>
           </label>
           <p className="text-xs text-slate-500 mb-2">
             Unit, thermostat, error code, leak, or anything that helps us diagnose faster.
           </p>
           <input
             ref={fileInputRef}
+            id="sf-photos"
             type="file"
             accept="image/*"
             multiple
@@ -336,7 +337,7 @@ export default function ServiceForm() {
             <ul className="mt-3 space-y-2">
               {photos.map((photo, index) => (
                 <li key={`${photo.name}-${index}`} className="flex items-center gap-3 rounded-lg border border-brand-blue/10 bg-brand-blue/[0.03] p-2">
-                  <img src={photo.dataUrl} alt="" className="h-12 w-12 rounded object-cover" />
+                  <img src={photo.dataUrl} alt="" width={48} height={48} className="h-12 w-12 rounded object-cover" />
                   <span className="flex-1 truncate text-xs font-semibold text-brand-blue">{photo.name}</span>
                   <button type="button" onClick={() => removePhoto(index)}
                     className="text-xs font-bold text-brand-red hover:underline">
@@ -350,7 +351,7 @@ export default function ServiceForm() {
 
         <div>
           <label htmlFor="sf-notes" className={labelClass}>
-            Additional Notes <span className="normal-case font-medium text-slate-400">(optional)</span>
+            Additional Notes <span className="normal-case font-medium text-slate-600">(optional)</span>
           </label>
           <textarea id="sf-notes" name="notes" rows={3}
             placeholder="Gate code, access info, anything else we should know..."

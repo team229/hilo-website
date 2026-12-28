@@ -1,6 +1,7 @@
 ---
 title: "New HVAC System Installation: What to Verify Before You Sign the Contract"
-description: "What to verify before a new HVAC system installation: load calculations, permits, ductwork, refrigerant, and commissioning. Free estimates in Orange County and Los Angeles."
+seoTitle: "New HVAC Installation: What to Verify Before You Sign"
+description: "What to verify before a new HVAC installation: load calculations, permits, ductwork, refrigerant and commissioning before you sign. Call (714) 853-5534."
 date: 2026-09-19
 category: "HVAC System"
 author: "HiLo Heating & Air Conditioning"
@@ -134,10 +135,10 @@ Prices vary by home, so treat any single number online with caution. These are t
 <tbody>
 <tr><th scope="row">System type</th><td>A straightforward split system air conditioner installation costs differently than a full system changeout with a furnace or heat pump.</td></tr>
 <tr><th scope="row">Capacity and efficiency tier</th><td>Higher SEER2 and variable-speed equipment cost more upfront.</td></tr>
-<tr><th scope="row">Duct condition</th><td>Undersized, leaking, or deteriorated ducts add [duct installation](/services/indoor-air-quality-solutions/duct-installation) or [duct repair](/services/indoor-air-quality-solutions/hvac-duct-repair), usually worth doing during the changeout.</td></tr>
+<tr><th scope="row">Duct condition</th><td>Undersized, leaking, or deteriorated ducts add <a href="/services/indoor-air-quality-solutions/duct-installation">duct installation</a> or <a href="/services/indoor-air-quality-solutions/hvac-duct-repair">duct repair</a>, usually worth doing during the changeout.</td></tr>
 <tr><th scope="row">Electrical work</th><td>Panel capacity, new circuits, or a disconnect upgrade.</td></tr>
 <tr><th scope="row">Access and location</th><td>Attic, closet, rooftop, and crawlspace installs differ in labor.</td></tr>
-<tr><th scope="row">Zone count for ductless</th><td>[Mini split installation](/services/air-conditioning-services/mini-split-installation) cost is driven mainly by the number of indoor heads, line set runs, and whether wall penetrations need patching.</td></tr>
+<tr><th scope="row">Zone count for ductless</th><td><a href="/services/air-conditioning-services/mini-split-installation">Mini split installation</a> cost is driven mainly by the number of indoor heads, line set runs, and whether wall penetrations need patching.</td></tr>
 <tr><th scope="row">Permits and required verification</th><td>Mechanical permits and field verification add to a properly done project.</td></tr>
 </tbody>
 </table>

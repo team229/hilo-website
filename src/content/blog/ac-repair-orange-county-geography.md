@@ -1,6 +1,7 @@
 ---
-title: "How Geography Shapes the Way Cooling Systems Wear Out in [Orange County](/service-areas/orange-county)"
-description: "Why does your Orange County AC break down while a friend's near the coast runs fine? HiLo Heating & Air explains how inland heat and coastal salt drive local wear."
+title: "How Geography Shapes the Way Cooling Systems Wear Out in Orange County"
+seoTitle: "Orange County AC Repair: How Geography Wears Your Unit"
+description: "Why does your Orange County AC break down while a friend's near the coast runs fine? See how inland heat and coastal salt drive wear. Call (714) 853-5534."
 date: 2026-08-30
 category: "AC Repair"
 author: "HiLo Heating & Air Conditioning"

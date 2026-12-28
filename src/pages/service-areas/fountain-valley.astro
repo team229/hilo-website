@@ -14,7 +14,7 @@ import BrandsSection from '../../components/BrandsSection.astro';
 import VanSection from '../../components/VanSection.astro';
 ---
 
-<BaseLayout title="HVAC Repair Fountain Valley CA | HiLo Heating & Air" description="HVAC repair and AC service in Fountain Valley, CA with same-day dispatch, free diagnostics on every repair, and EPA-certified technicians. Serving Fountain Valley tract homes near Mile Square Park since 2016. Call (714) 853-5534!" faqSchema={faq.faqSchema}>
+<BaseLayout title="HVAC Repair Fountain Valley CA | HiLo Heating & Air" description="HVAC and AC repair in Fountain Valley from HiLo, with same-day dispatch, free diagnostics with repair and EPA-certified techs. Call (714) 853-5534." faqSchema={faq.faqSchema}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -67,7 +67,9 @@ import VanSection from '../../components/VanSection.astro';
           <li>Clear texts with photos before we replace anything pricey</li>
         </ul>
         <p>Our goal is simple: cool house tonight, no regrets tomorrow morning.</p>
-      </div>
+      
+        <p><strong>Related reading:</strong> <a href="/blogs/hvac-maintenance-service-what-a-real-tune-up-includes">what a real HVAC tune-up includes</a>, <a href="/blogs/ac-repair-orange-county-geography">how local climate affects cooling systems</a> and <a href="/blogs/how-often-to-change-hvac-filter">how often to change your HVAC filter</a>.</p>
+        </div>
     </section>
 
     <section class="py-16 sm:py-24 bg-white">
@@ -98,7 +100,7 @@ import VanSection from '../../components/VanSection.astro';
               </div>
             </div>
           </div>
-          <ServiceForm client:load />
+          <ServiceForm client:visible />
         </div>
       </div>
     </section>

@@ -1,6 +1,7 @@
 ---
 title: "Your AC Will Quit On You — Unless You Do This First"
-description: "Air conditioning maintenance is the one thing standing between you and a costly emergency breakdown. Here's what a real tune-up includes and why skipping it costs more."
+seoTitle: "Your AC Will Quit On You — Unless You Do This First"
+description: "AC maintenance is what stands between you and a costly breakdown. See what a real tune-up includes and why skipping it costs more. Call (714) 853-5534."
 date: 2026-06-25
 category: "Air Conditioning Maintenance"
 author: "HiLo Heating & Air Conditioning"

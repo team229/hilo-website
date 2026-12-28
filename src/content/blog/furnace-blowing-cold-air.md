@@ -1,6 +1,7 @@
 ---
 title: "Furnace Blowing Cold Air? 8 Causes & Fixes"
-description: "Why is your furnace blowing cold air? Check these 8 common causes, from thermostat settings and dirty filters to ignition and flame sensor problems, and know when to call a pro."
+seoTitle: "Furnace Blowing Cold Air? 8 Common Causes & Fixes | HiLo"
+description: "Furnace blowing cold air? Check 8 common causes, from thermostat settings and dirty filters to ignition and flame sensor faults. Call (714) 853-5534."
 date: 2026-12-01
 category: "Heating Repair"
 author: "HiLo Heating & Air Conditioning"

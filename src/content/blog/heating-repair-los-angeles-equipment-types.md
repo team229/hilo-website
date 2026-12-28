@@ -1,6 +1,7 @@
 ---
-title: "The Wide Range of Home Heating Problems Across [Los Angeles](/service-areas/los-angeles)"
-description: "Wall heaters, heat pumps, and central systems each fail differently. HiLo Heating & Air explains heating repair in Los Angeles across the city's varied housing stock."
+title: "The Wide Range of Home Heating Problems Across Los Angeles"
+seoTitle: "The Wide Range of Home Heating Problems Across Los Angeles"
+description: "Wall heaters, heat pumps and central systems fail differently. See how heating repair in LA fits the city's varied housing stock. Call (714) 853-5534."
 date: 2026-08-30
 category: "Heating Repair"
 author: "HiLo Heating & Air Conditioning"

@@ -1,6 +1,7 @@
 ---
 title: "Thinking About Ductless Cooling? Here's What a Split System Air Conditioner Installation Really Involves"
-description: "Split system air conditioner installation is a great ductless cooling option. Here's how it works, why it's efficient, and whether it's the right fit for your home."
+seoTitle: "Split System AC Installation: What It Really Involves"
+description: "Split system AC installation as a ductless cooling option: how it works, why it is efficient and whether it fits your home. Call (714) 853-5534."
 date: 2026-07-08
 category: "AC Maintenance"
 author: "HiLo Heating & Air Conditioning"
