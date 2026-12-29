@@ -58,11 +58,34 @@ footer .hover\:text-brand-red:hover,
    contain-intrinsic-size keeps scroll height stable until the real size is known. */
 main > section:nth-of-type(n+3) {
   content-visibility: auto;
-  contain-intrinsic-size: auto 760px;
 }
-footer {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 600px;
+/* Fallback sizes match each section's rendered height at the main breakpoints so the
+   scrollbar and sections below do not move before a section has been rendered once.
+   (`auto` remembers the real height after the first render.) */
+main > section:nth-of-type(3) { contain-intrinsic-size: auto 767px; }
+main > section:nth-of-type(4) { contain-intrinsic-size: auto 1050px; }
+main > section:nth-of-type(5) { contain-intrinsic-size: auto 466px; }
+main > section:nth-of-type(6) { contain-intrinsic-size: auto 687px; }
+main > section:nth-of-type(7) { contain-intrinsic-size: auto 760px; }
+main > section:nth-of-type(8) { contain-intrinsic-size: auto 1023px; }
+footer { content-visibility: auto; contain-intrinsic-size: auto 834px; }
+@media (max-width: 1023px) {
+  main > section:nth-of-type(3) { contain-intrinsic-size: auto 1460px; }
+  main > section:nth-of-type(4) { contain-intrinsic-size: auto 1600px; }
+  main > section:nth-of-type(5) { contain-intrinsic-size: auto 466px; }
+  main > section:nth-of-type(6) { contain-intrinsic-size: auto 1145px; }
+  main > section:nth-of-type(7) { contain-intrinsic-size: auto 1301px; }
+  main > section:nth-of-type(8) { contain-intrinsic-size: auto 1579px; }
+  footer { contain-intrinsic-size: auto 1460px; }
+}
+@media (max-width: 767px) {
+  main > section:nth-of-type(3) { contain-intrinsic-size: auto 1430px; }
+  main > section:nth-of-type(4) { contain-intrinsic-size: auto 2090px; }
+  main > section:nth-of-type(5) { contain-intrinsic-size: auto 422px; }
+  main > section:nth-of-type(6) { contain-intrinsic-size: auto 1300px; }
+  main > section:nth-of-type(7) { contain-intrinsic-size: auto 2260px; }
+  main > section:nth-of-type(8) { contain-intrinsic-size: auto 1860px; }
+  footer { contain-intrinsic-size: auto 2050px; }
 }
 
 @media (max-width: 767px) {
