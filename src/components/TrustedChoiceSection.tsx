@@ -85,6 +85,8 @@ export default function TrustedChoiceSection() {
             <div className="relative rounded-2xl overflow-hidden shadow-[0_8px_30px_rgba(0,0,0,0.08)]">
               <img
                 src="/images/hvac-technician-at-work.webp"
+                srcSet="/images/hvac-technician-at-work-360.webp 360w, /images/hvac-technician-at-work-480.webp 480w, /images/hvac-technician-at-work-640.webp 640w, /images/hvac-technician-at-work-800.webp 800w, /images/hvac-technician-at-work.webp 1086w"
+                sizes="(max-width: 640px) 92vw, (max-width: 1023px) 80vw, 480px"
                 alt="HiLo Heating &amp; Air technician servicing an indoor air handler in a residential closet"
                 width={1086}
                 height={1448}

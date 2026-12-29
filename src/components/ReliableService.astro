@@ -1,5 +1,5 @@
 ---
-import { Image } from 'astro:assets';
+import { getImage } from 'astro:assets';
 import repair3 from '../assets/repair-3.webp';
 import chatgpt from '../assets/chatgpt-reliable.webp';
 import reliableRepair from '../assets/reliable-repair.webp';
@@ -11,6 +11,21 @@ const slides = [
   { src: reliableRepair, alt: 'HiLo Heating & Air professional HVAC repair service' },
   { src: repair5, alt: 'Expert HVAC maintenance and repair' },
 ];
+
+// Optimised WebP variants; only the first slide is in the initial HTML. The others are
+// fetched once the slider is near the viewport and the main thread is idle.
+const optimized = await Promise.all(
+  slides.map((s) =>
+    getImage({ src: s.src, widths: [400, 480, 640, 800], format: 'webp', quality: 70 }),
+  ),
+);
+const slideImages = slides.map((s, i) => ({
+  ...s,
+  src: optimized[i].src,
+  srcset: optimized[i].srcSet.attribute,
+}));
+const imgSizes = '(max-width: 640px) 90vw, (max-width: 1023px) 80vw, 480px';
+const placeholder = 'data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
 ---
 
 <section class="py-16 sm:py-24 bg-[#f3f7f9]">
@@ -40,13 +55,38 @@ const slides = [
         <div class="relative bg-white border border-gray-100 rounded-2xl overflow-hidden shadow-lg p-3">
           <div class="relative rounded-xl overflow-hidden aspect-square bg-[#002d62]">
             <div class="relative h-full w-full group" data-reliable-carousel>
-              {slides.map((s, i) => (
+              {slideImages.map((s, i) => (
                 <div
                   class={`absolute inset-0 transition-opacity duration-700 ease-in-out ${i === 0 ? 'opacity-100' : 'opacity-0'}`}
                   data-slide={i}
                   aria-hidden={i === 0 ? 'false' : 'true'}
                 >
-                  <Image src={s.src} alt={s.alt} class="object-cover w-full h-full" widths={[800, 640, 480]} sizes="(max-width: 1024px) 100vw, 50vw" />
+                  {i === 0 ? (
+                    <img
+                      src={s.src}
+                      srcset={s.srcset}
+                      sizes={imgSizes}
+                      alt={s.alt}
+                      width="1254"
+                      height="1254"
+                      loading="lazy"
+                      decoding="async"
+                      class="object-cover w-full h-full"
+                    />
+                  ) : (
+                    <img
+                      src={placeholder}
+                      data-slide-src={s.src}
+                      data-slide-srcset={s.srcset}
+                      sizes={imgSizes}
+                      alt={s.alt}
+                      width="1254"
+                      height="1254"
+                      loading="lazy"
+                      decoding="async"
+                      class="object-cover w-full h-full opacity-0"
+                    />
+                  )}
                 </div>
               ))}
 
@@ -67,16 +107,21 @@ const slides = [
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth="2.5"><path strokeLinecap="round" strokeLinejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
               </button>
 
-              <div class="absolute bottom-3 left-1/2 -translate-x-1/2 z-10 flex items-center gap-2">
+              <div class="absolute bottom-2 left-1/2 -translate-x-1/2 z-10 flex items-center gap-0.5">
                 {slides.map((_, i) => (
                   <button
                     key={i}
                     type="button"
-                    class={`h-2 rounded-full transition-all duration-300 ${i === 0 ? 'w-7 bg-[#cc0000]' : 'w-2 bg-white/70 hover:bg-white'}`}
+                    class="flex h-6 min-w-6 items-center justify-center px-0.5"
                     aria-label={`Go to slide ${i + 1}`}
                     aria-current={i === 0 ? 'true' : 'false'}
                     data-reliable-dot={i}
-                  />
+                  >
+                    <span
+                      class={`block h-2 rounded-full transition-colors duration-300 ${i === 0 ? 'w-7 bg-[#cc0000]' : 'w-2 bg-white/70'}`}
+                      aria-hidden="true"
+                    />
+                  </button>
                 ))}
               </div>
             </div>
@@ -100,6 +145,7 @@ const slides = [
   if (root) {
     const slides = Array.from(root.querySelectorAll('[data-slide]'));
     const dots = Array.from(root.querySelectorAll('[data-reliable-dot]'));
+    const dotPills = dots.map((dot) => dot.querySelector('span'));
     const prevBtn = root.querySelector('[data-reliable-prev]');
     const nextBtn = root.querySelector('[data-reliable-next]');
     const total = slides.length;
@@ -107,6 +153,26 @@ const slides = [
     let index = 0;
     let timer = 0;
     let paused = false;
+    let visible = false;
+    let extrasLoaded = false;
+
+    const loadSlide = (i) => {
+      const img = slides[i]?.querySelector('img[data-slide-src]');
+      if (!img) return;
+      const src = img.getAttribute('data-slide-src');
+      const srcset = img.getAttribute('data-slide-srcset');
+      if (srcset) img.setAttribute('srcset', srcset);
+      if (src) img.setAttribute('src', src);
+      img.removeAttribute('data-slide-src');
+      img.removeAttribute('data-slide-srcset');
+      img.classList.remove('opacity-0');
+    };
+
+    const loadRemainingSlides = () => {
+      if (extrasLoaded) return;
+      extrasLoaded = true;
+      for (let i = 1; i < total; i++) loadSlide(i);
+    };
 
     const setActive = (next) => {
       index = (next + total) % total;
@@ -118,30 +184,69 @@ const slides = [
       });
       dots.forEach((dot, i) => {
         const active = i === index;
-        dot.classList.toggle('w-7', active);
-        dot.classList.toggle('bg-[#cc0000]', active);
-        dot.classList.toggle('w-2', !active);
-        dot.classList.toggle('bg-white/70', !active);
+        const pill = dotPills[i];
+        if (pill) {
+          pill.classList.toggle('w-7', active);
+          pill.classList.toggle('bg-[#cc0000]', active);
+          pill.classList.toggle('w-2', !active);
+          pill.classList.toggle('bg-white/70', !active);
+        }
         dot.setAttribute('aria-current', String(active));
       });
     };
 
+    const stop = () => {
+      if (timer) window.clearInterval(timer);
+      timer = 0;
+    };
+
+    // The timer only runs while the slider is on screen; never before it is visible.
     const start = () => {
-      clearInterval(timer);
+      stop();
+      if (!visible) return;
       timer = window.setInterval(() => {
-        if (!paused) setActive(index + 1);
+        if (paused || !visible) return;
+        if (!extrasLoaded) return;
+        setActive(index + 1);
       }, AUTO_ADVANCE_MS);
     };
 
-    prevBtn?.addEventListener('click', () => { setActive(index - 1); start(); });
-    nextBtn?.addEventListener('click', () => { setActive(index + 1); start(); });
-    dots.forEach((dot, i) => dot.addEventListener('click', () => { setActive(i); start(); }));
+    prevBtn?.addEventListener('click', () => { loadRemainingSlides(); setActive(index - 1); start(); });
+    nextBtn?.addEventListener('click', () => { loadRemainingSlides(); setActive(index + 1); start(); });
+    dots.forEach((dot, i) => dot.addEventListener('click', () => { loadRemainingSlides(); setActive(i); start(); }));
 
     root.addEventListener('mouseenter', () => { paused = true; });
     root.addEventListener('mouseleave', () => { paused = false; });
     root.addEventListener('focusin', () => { paused = true; });
     root.addEventListener('focusout', () => { paused = false; });
 
-    start();
+    const scheduleExtras = () => {
+      const idle = window.requestIdleCallback
+        ? window.requestIdleCallback(loadRemainingSlides, { timeout: 1500 })
+        : window.setTimeout(loadRemainingSlides, 400);
+      return idle;
+    };
+
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            visible = entry.isIntersecting;
+            if (visible) {
+              if (!extrasLoaded) scheduleExtras();
+              start();
+            } else {
+              stop();
+            }
+          }
+        },
+        { rootMargin: '250px 0px' },
+      );
+      io.observe(root);
+    } else {
+      visible = true;
+      loadRemainingSlides();
+      start();
+    }
   }
 </script>

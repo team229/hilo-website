@@ -52,3 +52,32 @@ footer .hover\:text-brand-red:hover,
 .bg-slate-900 .hover\:text-brand-red:hover {
   color: #ffb3b3;
 }
+
+/* --- Round 2 mobile performance --- */
+/* Skip layout/paint of below-the-fold sections until they approach the viewport.
+   contain-intrinsic-size keeps scroll height stable until the real size is known. */
+main > section:nth-of-type(n+3) {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 760px;
+}
+footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
+}
+
+@media (max-width: 767px) {
+  /* Backdrop filters and very large shadows are costly on mobile GPUs; the backgrounds are
+     already 95% opaque, so drop only the blur and soften the largest shadows. */
+  .backdrop-blur,
+  .backdrop-blur-sm {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .shadow-2xl {
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18) !important;
+  }
+  /* transition-all animates every property; limit transitions to the ones actually used. */
+  .transition-all {
+    transition-property: opacity, transform, color, background-color, border-color, box-shadow !important;
+  }
+}
