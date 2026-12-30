@@ -108,6 +108,8 @@ Watch the stat during a short cycle.
 
 That second pattern gets thermostats replaced for no reason. The call is arriving and something downstream is refusing it.
 
+Not sure the thermostat is to blame? See the common causes of [furnace short cycling](/blogs/furnace-short-cycling).
+
 ## When It Is Not the Thermostat
 
 **The float switch.** A clogged drain fills the pan, the float rises, and the switch opens the 24 volt circuit. The screen goes dark and the AC stops mid-cycle. In coastal Orange County this happens in winter too, not just July, because marine layer humidity keeps the coil condensing when nobody expects it.

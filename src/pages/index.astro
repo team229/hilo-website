@@ -17,11 +17,16 @@ import CTASection from '../components/CTASection';
 import TrustStrip from '../components/TrustStrip.astro';
 import { faqs as faqData } from '../data/faqs';
 import LatestHvacTips from '../components/LatestHvacTips.astro';
+import { heroDesktop, heroMobile } from '../data/heroImages';
 
 const homeFaq = faqData['home'];
 ---
 
-<BaseLayout   title="HVAC Repair & AC Installation in Orange County | HiLo" description="HiLo Heating & Air offers same-day AC repair, heating service & HVAC installation in Orange County. Free diagnostics with repair. Call (714) 853-5534!" faqSchema={homeFaq.faqSchema}>
+<BaseLayout bodyClass="home-page"   title="HVAC Repair & AC Installation in Orange County | HiLo" description="HiLo Heating & Air offers same-day AC repair, heating service & HVAC installation in Orange County. Free diagnostics with repair. Call (714) 853-5534!" faqSchema={homeFaq.faqSchema}>
+  <Fragment slot="head">
+    <link rel="preload" as="image" media="(max-width:1023px)" imagesrcset={heroMobile.srcSet.attribute} imagesizes="100vw" fetchpriority="high" />
+    <link rel="preload" as="image" media="(min-width:1024px)" imagesrcset={heroDesktop.srcSet.attribute} imagesizes="100vw" fetchpriority="high" />
+  </Fragment>
   <Header />
   <main>
     <HeroSection />

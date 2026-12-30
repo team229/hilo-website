@@ -16,6 +16,8 @@ interface Props {
   robots?: string;
   faqSchema?: object;
   article?: ArticleProp;
+  /** Extra class(es) for <body> (e.g. home-page for homepage-only styles). */
+  bodyClass?: string;
 }
 
 const { 
@@ -25,6 +27,7 @@ const {
   robots,
   faqSchema,
   article,
+  bodyClass = '',
 } = Astro.props;
 
 const siteUrl = 'https://www.hiloheatingandair.com';
@@ -49,7 +52,7 @@ const breadcrumbItems = generateBreadcrumbs(Astro.url.pathname);
 const schemaGraph = [
     {
       "@type": "BreadcrumbList",
-      "@id": `${siteUrl}/#breadcrumblist`,
+      "@id": `${pageCanonical}#breadcrumb`,
       "itemListElement": breadcrumbItems.map((item) => ({
         "@type": "ListItem",
         "position": item.position,
@@ -58,25 +61,8 @@ const schemaGraph = [
       }))
     },
     {
-      "@type": "Organization",
-      "@id": `${siteUrl}/#organization`,
-      "name": "HiLo Heating and Air",
-      "description": "Reliable HVAC Services You Can Trust.",
-      "url": `${siteUrl}/`,
-      "logo": {
-        "@type": "ImageObject",
-        "url": `${siteUrl}/images/hvac-logo.png`,
-        "@id": `${siteUrl}/#organizationLogo`,
-        "width": 1254,
-        "height": 1254
-      },
-      "image": {
-        "@id": `${siteUrl}/#organizationLogo`
-      }
-    },
-    {
       "@type": "WebPage",
-      "@id": `${siteUrl}/#webpage`,
+      "@id": `${pageCanonical}#webpage`,
       "url": pageCanonical,
       "name": title,
       "description": description,
@@ -85,10 +71,13 @@ const schemaGraph = [
         "@id": `${siteUrl}/#website`
       },
       "breadcrumb": {
-        "@id": `${siteUrl}/#breadcrumblist`
+        "@id": `${pageCanonical}#breadcrumb`
       },
-      "datePublished": "2023-06-29T04:25:49+00:00",
-      "dateModified": "2026-07-16T20:14:01+00:00"
+      // Blog posts carry the Article's real dates; other pages have no reliable
+      // published/modified date, so none is emitted.
+      ...(article
+        ? { "datePublished": article.datePublished, "dateModified": article.dateModified || article.datePublished }
+        : {})
     },
     {
       "@type": "WebSite",
@@ -107,6 +96,12 @@ const schemaGraph = [
       "alternateName": "HiLo Heating and Air",
       "description": "Family owned & operated HVAC company providing same-day AC repair, heating service, mini split installation, and emergency HVAC repairs in Anaheim and Orange County.",
       "image": `${siteUrl}/images/hvac-logo.png`,
+      "logo": {
+        "@type": "ImageObject",
+        "url": `${siteUrl}/images/hvac-logo.png`,
+        "width": 1254,
+        "height": 1254
+      },
       "@id": `${siteUrl}/#organization`,
       "url": `${siteUrl}/`,
       "telephone": "(714) 853-5534",
@@ -182,14 +177,14 @@ if (article) {
   schemaGraph.push({
     "@type": "Article",
     "@id": `${pageCanonical}#article`,
-    "headline": title,
+    "headline": title.replace(/\s*\|\s*HiLo(?:\s+Heating\s*&\s*Air)?\s*$/i, ''),
     "description": description,
     "image": article.image ? { "@type": "ImageObject", "url": article.image } : undefined,
     "datePublished": article.datePublished,
     "dateModified": article.dateModified || article.datePublished,
     "author": { "@type": "Organization", "name": "HiLo Heating & Air Conditioning", "url": "https://www.hiloheatingandair.com/" },
     "publisher": { "@id": `${siteUrl}/#organization` },
-    "mainEntityOfPage": { "@type": "WebPage", "@id": pageCanonical }
+    "mainEntityOfPage": { "@id": `${pageCanonical}#webpage` }
   });
 }
 
@@ -273,16 +268,29 @@ const schemaOrg = {
         if (loaded) return;
         loaded = true;
         var w = window, d = document;
+        // Stagger the two third-party bundles: gtag.js (AW config) first, then the
+        // GTM container in a separate idle slot after gtag.js has loaded, so its
+        // boot and the Google tag it injects do not run in the same long task.
+        var gtmStarted = false;
+        function startGtm() {
+          if (gtmStarted) return;
+          gtmStarted = true;
+          w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+          var j = d.createElement('script');
+          j.async = true;
+          j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-K6JCR8GK';
+          d.head.appendChild(j);
+        }
         var g = d.createElement('script');
         g.async = true;
         g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18314297181';
+        g.onload = function () {
+          if ('requestIdleCallback' in w) w.requestIdleCallback(startGtm, {timeout: 1500});
+          else setTimeout(startGtm, 300);
+        };
+        g.onerror = startGtm;
         d.head.appendChild(g);
-        w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
-        var j = d.createElement('script');
-        j.async = true;
-        j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-K6JCR8GK';
-        var first = d.getElementsByTagName('script')[0];
-        if (first && first.parentNode) first.parentNode.insertBefore(j, first); else d.head.appendChild(j);
+        setTimeout(startGtm, 1800);
       }
       ['pointerdown', 'mousedown', 'keydown', 'touchstart', 'scroll'].forEach(function (evt) {
         window.addEventListener(evt, loadHiloTags, {once: true, passive: true});
@@ -388,10 +396,10 @@ const schemaOrg = {
     })();
   </script>
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+  <!-- Brand fonts are self-hosted (see @font-face in global.css). Preload the two
+       Latin faces so headings and body text render in the final font on first paint. -->
+  <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
   
   <!-- Schema.org Structured Data -->
   <script type="application/ld+json" set:html={JSON.stringify(schemaOrg)} />
@@ -403,7 +411,7 @@ const schemaOrg = {
   <title>{title}</title>
   <slot name="head" />
 </head>
-<body class="min-h-screen">
+<body class={`min-h-screen${bodyClass ? ' ' + bodyClass : ''}`}>
   <!-- Google Tag Manager (noscript) -->
   <noscript>
     <iframe

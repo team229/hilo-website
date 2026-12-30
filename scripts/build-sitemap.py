@@ -78,7 +78,11 @@ def collect_posts():
         full = os.path.join("src/content/blog", name)
         fm = frontmatter(full)
         m = re.search(r"^date:\s*(\d{4}-\d{2}-\d{2})", fm, re.M)
-        lastmod = m.group(1) if m else (git_date(full) or date.today().isoformat())
+        fm_date = m.group(1) if m else None
+        # Content changes after the frontmatter date (edits, added links) count too.
+        commit_date = git_date(full)
+        candidates = [d for d in (fm_date, commit_date) if d]
+        lastmod = max(candidates) if candidates else date.today().isoformat()
         posts.append((f"/blogs/{name[:-3]}", lastmod))
     return posts
 

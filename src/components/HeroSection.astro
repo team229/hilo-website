@@ -1,12 +1,6 @@
 ---
-import { Image, getImage } from 'astro:assets';
-import heroBanner from '../assets/hero-banner-suburb.webp';
-import heroBannerMobile from '../assets/hero-banner-suburb-mobile.webp';
 import { ShieldCheck, Phone } from 'lucide-react';
-
-// widths go up to the source's full 1969w so a 1920px viewport never has to
-// upscale a smaller candidate - that was the source of the visible blur.
-const heroDesktop = await getImage({ src: heroBanner, widths: [1969, 1600, 1300, 1000, 800], format: 'webp', quality: 82 });
+import { heroDesktop, heroMobile } from '../data/heroImages';
 ---
 
 <section class="relative isolate overflow-hidden">
@@ -16,15 +10,17 @@ const heroDesktop = await getImage({ src: heroBanner, widths: [1969, 1600, 1300,
       the crop is vertical, so the van and house stay intact at every width. */}
   <picture class="absolute inset-0 -z-10 block h-full w-full">
     <source media="(min-width: 1024px)" type="image/webp" srcset={heroDesktop.srcSet.attribute} sizes="100vw" />
-    <Image
-      src={heroBannerMobile}
+    <img
+      src={heroMobile.src}
+      srcset={heroMobile.srcSet.attribute}
+      sizes="100vw"
       alt="HiLo Heating &amp; Air branded service van on a sunlit suburban street in Orange County"
       class="h-full w-full object-cover object-[center_52%]"
-      widths={[799, 640, 520, 420, 320]}
-      sizes="100vw"
-      quality={68}
+      width="799"
+      height="799"
       loading="eager"
       fetchpriority="high"
+      decoding="async"
     />
   </picture>
 

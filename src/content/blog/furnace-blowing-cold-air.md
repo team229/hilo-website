@@ -42,7 +42,7 @@ If the furnace is producing heat but some rooms stay cold, [ducts in the attic o
 
 ## 8. Condensate or overheating problems
 
-High-efficiency furnaces produce condensate. A clogged drain line or faulty pump can trigger a safety shutdown. Repeated overheating can also signal a blower or heat exchanger problem that needs professional attention.
+High-efficiency furnaces produce condensate. A clogged drain line or faulty pump can trigger a safety shutdown. Repeated overheating can also signal a blower or heat exchanger problem that needs professional attention. If the furnace also shuts off after a few minutes, read about [furnace short cycling](/blogs/furnace-short-cycling).
 
 ## Quick troubleshooting table
 
