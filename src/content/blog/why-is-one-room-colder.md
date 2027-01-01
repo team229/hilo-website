@@ -16,12 +16,17 @@ If the whole house is cold, the problem is probably the furnace or thermostat. I
 
 Turn the heat on and wait until warm air is coming from the vents. Hold your hand near the vent in the cold room, then do the same in a comfortable room.
 
-| What you notice in the cold room | What it often means |
-|---|---|
-| Little or no air from the vent | Closed vent, closed damper, or a crushed or disconnected duct |
-| Good airflow, but the air is cooler than in other rooms | A long duct run, a duct leak or missing duct insulation |
-| Warm air and good airflow, but the room is still cold | Heat loss through windows, walls or the ceiling |
-| The room warms up when the door is open | Poor return airflow |
+<div class="table-scroll" style="overflow-x:auto;max-width:100%;-webkit-overflow-scrolling:touch">
+<table>
+<thead><tr><th>What you notice in the cold room</th><th>What it often means</th></tr></thead>
+<tbody>
+<tr><td>Little or no air from the vent</td><td>Closed vent, closed damper, or a crushed or disconnected duct</td></tr>
+<tr><td>Good airflow, but the air is cooler than in other rooms</td><td>A long duct run, a duct leak or missing duct insulation</td></tr>
+<tr><td>Warm air and good airflow, but the room is still cold</td><td>Heat loss through windows, walls or the ceiling</td></tr>
+<tr><td>The room warms up when the door is open</td><td>Poor return airflow</td></tr>
+</tbody>
+</table>
+</div>
 
 This test will not give you a final diagnosis, but it tells you where to look first.
 
