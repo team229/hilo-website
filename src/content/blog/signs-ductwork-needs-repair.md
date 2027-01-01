@@ -16,7 +16,7 @@ Your HVAC system can only perform as well as the ducts that carry its air. In ma
 
 ### 1. Uneven temperatures
 
-Some rooms are always too hot in summer or too cold in winter, even though the system is running.
+Some rooms are always too hot in summer or too cold in winter, even though the system is running. If it is only one room, see why [one room can be colder than the rest](/blogs/why-is-one-room-colder).
 
 ### 2. Rising energy bills
 

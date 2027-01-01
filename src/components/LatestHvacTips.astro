@@ -1,4 +1,6 @@
 ---
+import BlogImage from '../components/BlogImage.astro';
+import { blogImageDims } from '../data/blogImage';
 import { getCollection } from 'astro:content';
 import imageDims from '../data/imageDims.json';
 
@@ -30,11 +32,11 @@ const posts = (await getCollection('blog'))
             <a href={`/blogs/${post.id}`} class="flex h-full flex-col">
               {post.data.image && (
                 <div class="aspect-[16/10] overflow-hidden">
-                  <img
+                  <BlogImage
                     src={post.data.image}
                     alt={post.data.imageAlt || post.data.title}
-                    width={(imageDims as any)[post.data.image]?.w}
-                    height={(imageDims as any)[post.data.image]?.h}
+                    width={blogImageDims(post.data.image).w}
+                    height={blogImageDims(post.data.image).h}
                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />

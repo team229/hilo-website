@@ -1,0 +1,43 @@
+---
+/**
+ * Blog image component. width and height are REQUIRED (TypeScript errors and a
+ * runtime build error if missing), so a new post can never ship a blog image
+ * without intrinsic dimensions.
+ */
+interface Props {
+  src: string;
+  alt: string;
+  width: number;
+  height: number;
+  class?: string;
+  loading?: 'eager' | 'lazy';
+  fetchpriority?: 'high' | 'low' | 'auto';
+  decoding?: 'async' | 'sync' | 'auto';
+}
+
+const {
+  src,
+  alt,
+  width,
+  height,
+  class: className = '',
+  loading = 'lazy',
+  fetchpriority,
+  decoding = 'async',
+} = Astro.props;
+
+if (!Number.isFinite(width) || !Number.isFinite(height) || width <= 0 || height <= 0) {
+  throw new Error(`BlogImage: width and height are required (got ${width}x${height} for ${src})`);
+}
+---
+
+<img
+  src={src}
+  alt={alt}
+  width={width}
+  height={height}
+  class={className}
+  loading={loading}
+  fetchpriority={fetchpriority}
+  decoding={decoding}
+/>

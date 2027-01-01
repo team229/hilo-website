@@ -162,6 +162,121 @@ def main():
         fh.write("\n".join(lines) + "\n")
 
     print(f"wrote {len(ordered)} urls")
+    write_llms(ordered, date.today().isoformat())
+
+
+# --------------------------------------------------------------------------- llms.txt
+CORE_NAMES = {
+    "/": "Home",
+    "/about-us": "About Us",
+    "/blogs": "Blogs",
+    "/contact-us": "Contact Us",
+    "/service-areas": "Service Areas",
+    "/services": "All HVAC Services in Orange County",
+    "/sitemap.html": "HTML Sitemap",
+    "/projects": "HVAC Projects Gallery",
+    "/privacy-policy": "Privacy Policy",
+    "/terms-of-service": "Terms of Service",
+}
+
+
+def source_file(route: str) -> Optional[str]:
+    if route == "/":
+        return "src/pages/index.astro"
+    base = "src/pages" + route
+    for cand in (base + ".astro", base + "/index.astro"):
+        if os.path.exists(cand):
+            return cand
+    return None
+
+
+def page_h1(route: str) -> str:
+    """Current H1 / page name for a route, read from the page source (same source as the sitemap)."""
+    if route in CORE_NAMES:
+        return CORE_NAMES[route]
+    if route.startswith("/blogs/"):
+        slug = route[len("/blogs/"):].strip("/")
+        md = os.path.join("src/content/blog", slug + ".md")
+        if os.path.exists(md):
+            fm = frontmatter(md)
+            m = re.search(r'^title:\s*"?(.*?)"?\s*$', fm, re.M)
+            if m:
+                return m.group(1).replace('\\"', '"')
+        return slug.replace("-", " ").title()
+    src = source_file(route)
+    if src:
+        text = open(src, encoding="utf-8").read()
+        m = re.search(r'heroTitle="([^"]+)"', text)
+        if m:
+            return m.group(1)
+        m = re.search(r'<h1[^>]*>(.*?)</h1>', text, re.S)
+        if m:
+            return re.sub(r"<[^>]+>", "", m.group(1)).strip()
+    return route.strip("/").replace("-", " ").title() or "Home"
+
+
+def service_group(route: str) -> str:
+    if route.startswith("/services/air-conditioning-services"):
+        return "Air Conditioning"
+    if route.startswith("/services/heating-services"):
+        return "Heating"
+    if route.startswith("/services/hvac-services"):
+        return "HVAC Services"
+    if route.startswith("/services/indoor-air-quality-solutions"):
+        return "Indoor Air Quality"
+    if route.startswith("/services/thermostat-services"):
+        return "Thermostat Services"
+    if route.startswith("/services/commercial-hvac-services"):
+        return "Commercial HVAC"
+    if route.startswith("/services/ductless-mini-split-services"):
+        return "Ductless Mini-Split"
+    return "Other Services"
+
+
+def write_llms(ordered, today: str) -> None:
+    """Build public/llms.txt from the same page list as the sitemap so it never goes stale."""
+    path = "public/llms.txt"
+    old = open(path, encoding="utf-8").read().split("\n") if os.path.exists(path) else []
+    header = []
+    for line in old:
+        if line.startswith("- Last reviewed:"):
+            break
+        header.append(line)
+    if not header:
+        header = ["# HiLo Heating & Air", ""]
+    header.append(f"- Last reviewed: {today}")
+
+    routes = [r for r, _ in ordered]
+    lines = list(header) + ["", "## Core pages", ""]
+    for r in routes:
+        if r in CORE_NAMES:
+            lines.append(f"- [{CORE_NAMES[r]}]({BASE}{r})")
+    service_routes = [r for r in routes if r.startswith("/services/")]
+    group_order = ["Air Conditioning", "Heating", "HVAC Services", "Indoor Air Quality", "Thermostat Services", "Commercial HVAC", "Ductless Mini-Split", "Other Services"]
+    for g in group_order:
+        grp = [r for r in service_routes if service_group(r) == g]
+        if not grp:
+            continue
+        lines += ["", f"## {g}", ""]
+        for r in grp:
+            lines.append(f"- [{page_h1(r)}]({BASE}{r})")
+    area_routes = [r for r in routes if r.startswith("/service-areas/")]
+    lines += ["", "## Service Areas", ""]
+    for r in area_routes:
+        lines.append(f"- [{page_h1(r)}]({BASE}{r})")
+    blog_routes = sorted(r for r in routes if r.startswith("/blogs/"))
+    lines += ["", "## Blog", ""]
+    for r in blog_routes:
+        lines.append(f"- [{page_h1(r)}]({BASE}{r})")
+    other = [r for r in routes if r not in CORE_NAMES and not r.startswith("/services/") and not r.startswith("/service-areas/") and not r.startswith("/blogs/") and r != "/sitemap.html"]
+    if other:
+        lines += ["", "## Other pages", ""]
+        for r in other:
+            lines.append(f"- [{page_h1(r)}]({BASE}{r})")
+    lines += ["", "## Sitemaps", "", f"- [XML sitemap]({BASE}/sitemap.xml)", f"- [HTML sitemap]({BASE}/sitemap.html)", ""]
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines))
+    print(f"wrote llms.txt ({len(blog_routes)} blog posts, {len(routes)} sitemap routes)")
 
 
 if __name__ == "__main__":

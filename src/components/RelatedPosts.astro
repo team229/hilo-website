@@ -1,4 +1,6 @@
 ---
+import BlogImage from '../components/BlogImage.astro';
+import { blogImageDims } from '../data/blogImage';
 import { getCollection } from 'astro:content';
 import imageDims from '../data/imageDims.json';
 
@@ -33,7 +35,7 @@ related = related.sort((a,b) => b.data.date.valueOf() - a.data.date.valueOf()).s
           <a href={`/blogs/${post.id}`} class="group bg-white rounded-xl overflow-hidden border border-slate-200 hover:shadow-lg hover:border-brand-blue/20 transition-all flex flex-col">
             {post.data.image && (
               <div class="aspect-[16/10] overflow-hidden">
-                <img src={post.data.image} alt={post.data.title} width={(imageDims as any)[post.data.image]?.w} height={(imageDims as any)[post.data.image]?.h} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <BlogImage src={post.data.image} alt={post.data.title} width={blogImageDims(post.data.image).w} height={blogImageDims(post.data.image).h} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
               </div>
             )}
             <div class="p-5 flex flex-col flex-1">

@@ -1,4 +1,6 @@
 ---
+import BlogImage from '../../components/BlogImage.astro';
+import { blogImageDims } from '../../data/blogImage';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
@@ -17,42 +19,12 @@ for (const post of posts) {
   if (a) postAuthors[post.id] = a;
 }
 
-const faqSchemaObject = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What topics do you cover on your blog?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "HVAC tips, seasonal maintenance guides, energy efficiency advice, and common repair guides."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How often do you publish new articles?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We regularly publish new content to help homeowners maintain their HVAC systems."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I suggest a blog topic?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Absolutely — contact us with your suggestion and we'll consider it for a future post."
-      }
-    }
-  ]
-};
 
 const title = 'HVAC Tips & Guides for Orange County | HiLo';
 const description = 'HVAC tips and guides from HiLo Heating & Air for Orange County homeowners: AC repair, heating maintenance and indoor air quality. Call (714) 853-5534.';
 ---
 
-<BaseLayout title={title} description={description} faqSchema={faqSchemaObject}>
+<BaseLayout title={title} description={description}>
   <Header />
   <main>
     <section class="bg-gradient-to-br from-brand-blue to-blue-800 py-20 sm:py-28">
@@ -70,11 +42,11 @@ const description = 'HVAC tips and guides from HiLo Heating & Air for Orange Cou
               <a href={`/blogs/${post.id}`} class="block">
                 {post.data.image && (
                   <div class="aspect-[16/10] overflow-hidden">
-                    <img
+                    <BlogImage
                       src={post.data.image}
                       alt={post.data.imageAlt || post.data.title}
-                      width={(imageDims as any)[post.data.image]?.w}
-                      height={(imageDims as any)[post.data.image]?.h}
+                      width={blogImageDims(post.data.image).w}
+                      height={blogImageDims(post.data.image).h}
                       class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
                     />

@@ -548,5 +548,13 @@
   "w": 1000,
   "h": 1018,
   "bytes": 139241
+ },
+ "/images/blog/furnace-short-cycling.webp": {
+  "w": 1200,
+  "h": 675
+ },
+ "/images/blog/why-is-one-room-colder.webp": {
+  "w": 1200,
+  "h": 675
  }
 }

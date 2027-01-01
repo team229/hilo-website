@@ -10,59 +10,67 @@
 - California C-20 HVAC contractor license: #1155955
 - Credentials stated by the site: licensed, bonded, insured; EPA-certified technicians
 - Service highlights stated by the site: same-day service, 24/7 emergency availability, free estimates, free diagnostic fee when an approved repair is performed, and upfront pricing
-- Last reviewed: 2026-09-24
+- Last reviewed: 2027-01-01
 
 ## Core pages
 
 - [Home](https://www.hiloheatingandair.com/)
-- [About Us](https://www.hiloheatingandair.com/about-us)
-- [Blogs](https://www.hiloheatingandair.com/blogs)
-- [Contact Us](https://www.hiloheatingandair.com/contact-us)
-- [Service Areas](https://www.hiloheatingandair.com/service-areas)
 - [All HVAC Services in Orange County](https://www.hiloheatingandair.com/services)
-- [HTML Sitemap](https://www.hiloheatingandair.com/sitemap.html)
+- [Service Areas](https://www.hiloheatingandair.com/service-areas)
+- [Blogs](https://www.hiloheatingandair.com/blogs)
+- [About Us](https://www.hiloheatingandair.com/about-us)
+- [Contact Us](https://www.hiloheatingandair.com/contact-us)
+- [Privacy Policy](https://www.hiloheatingandair.com/privacy-policy)
 - [HVAC Projects Gallery](https://www.hiloheatingandair.com/projects)
+- [HTML Sitemap](https://www.hiloheatingandair.com/sitemap.html)
+- [Terms of Service](https://www.hiloheatingandair.com/terms-of-service)
 
 ## Air Conditioning
 
-- [Air Conditioning Maintenance Services](https://www.hiloheatingandair.com/services/air-conditioning-services)
-- [AC Repair Services](https://www.hiloheatingandair.com/services/air-conditioning-services/ac-repair)
-- [AC Maintenance & Seasonal HVAC Tune-Ups](https://www.hiloheatingandair.com/services/air-conditioning-services/ac-maintenance)
+- [Air Conditioning Services in Orange County](https://www.hiloheatingandair.com/services/air-conditioning-services)
+- [AC Maintenance in Orange County](https://www.hiloheatingandair.com/services/air-conditioning-services/ac-maintenance)
+- [AC Repair in Orange County](https://www.hiloheatingandair.com/services/air-conditioning-services/ac-repair)
 - [AC Installation in Orange County](https://www.hiloheatingandair.com/services/air-conditioning-services/air-conditioning-installation)
-- [Emergency AC Repair & Same-Day Service](https://www.hiloheatingandair.com/services/air-conditioning-services/emergency-ac-repair)
-- [Mini Split Installation | Cost & Contractors](https://www.hiloheatingandair.com/services/air-conditioning-services/mini-split-installation)
-- [Ductless Mini-Split Services](https://www.hiloheatingandair.com/services/ductless-mini-split-services)
+- [Emergency AC Repair in Orange County](https://www.hiloheatingandair.com/services/air-conditioning-services/emergency-ac-repair)
+- [Mini Split Installation in Orange County](https://www.hiloheatingandair.com/services/air-conditioning-services/mini-split-installation)
 
 ## Heating
 
 - [Heating Services in Orange County](https://www.hiloheatingandair.com/services/heating-services)
-- [Furnace Installation in Orange County](https://www.hiloheatingandair.com/services/heating-services/heating-installation)
-- [Heating Maintenance & Seasonal HVAC Service](https://www.hiloheatingandair.com/services/heating-services/heating-maintenance)
-- [Emergency Heating Repair & Furnace Repair Los Angeles](https://www.hiloheatingandair.com/services/heating-services/heating-repair)
+- [Heating Installation in Orange County](https://www.hiloheatingandair.com/services/heating-services/heating-installation)
+- [Heating Maintenance in Orange County](https://www.hiloheatingandair.com/services/heating-services/heating-maintenance)
+- [Heating Repair in Orange County](https://www.hiloheatingandair.com/services/heating-services/heating-repair)
 
 ## HVAC Services
 
-- [HVAC Maintenance & System Inspection Services](https://www.hiloheatingandair.com/services/hvac-services)
-- [HVAC Repair Services](https://www.hiloheatingandair.com/services/hvac-services/hvac-repair)
-- [Thermostat Services](https://www.hiloheatingandair.com/services/thermostat-services)
-- [Emergency HVAC Repair & 24/7 Emergency HVAC Services](https://www.hiloheatingandair.com/services/hvac-services/emergency-hvac-repair)
-- [New HVAC System Installation Orange County](https://www.hiloheatingandair.com/services/hvac-services/hvac-installation)
-- [HVAC Replacement After System Inspection](https://www.hiloheatingandair.com/services/hvac-services/hvac-replacement)
-
-## Commercial HVAC
-
-- [Commercial HVAC Services Orange County](https://www.hiloheatingandair.com/services/commercial-hvac-services)
+- [HVAC Services in Orange County](https://www.hiloheatingandair.com/services/hvac-services)
+- [Emergency HVAC Repair in Orange County](https://www.hiloheatingandair.com/services/hvac-services/emergency-hvac-repair)
+- [New HVAC System Installation in Orange County](https://www.hiloheatingandair.com/services/hvac-services/hvac-installation)
+- [HVAC Repair in Orange County](https://www.hiloheatingandair.com/services/hvac-services/hvac-repair)
+- [HVAC Replacement in Orange County](https://www.hiloheatingandair.com/services/hvac-services/hvac-replacement)
 
 ## Indoor Air Quality
 
-- [Indoor Air Quality Solutions Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions)
-- [HVAC Duct Cleaning Services](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/duct-cleaning)
-- [HVAC Humidifier Installation Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/air-humidifiers)
-- [Dryer Vent Cleaning Services Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/dryer-vent-cleaning)
-- [Duct Installation Services Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/duct-installation)
-- [HVAC Air Balancing & System Inspection](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/hvac-air-balancing)
-- [HVAC Duct Repair & Ductwork Replacement](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/hvac-duct-repair)
-- [HVAC Duct Sealing & Air Leak Fixes](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/hvac-duct-sealing)
+- [Indoor Air Quality](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions)
+- [HVAC Humidifier Installation in Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/air-humidifiers)
+- [Dryer Vent Cleaning in Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/dryer-vent-cleaning)
+- [HVAC Duct Cleaning in Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/duct-cleaning)
+- [Duct Installation in Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/duct-installation)
+- [HVAC Air Balancing in Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/hvac-air-balancing)
+- [HVAC Duct Repair & Replacement in Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/hvac-duct-repair)
+- [HVAC Duct Sealing in Orange County](https://www.hiloheatingandair.com/services/indoor-air-quality-solutions/hvac-duct-sealing)
+
+## Thermostat Services
+
+- [Thermostat Services in Orange County](https://www.hiloheatingandair.com/services/thermostat-services)
+
+## Commercial HVAC
+
+- [Commercial HVAC Services in Orange County](https://www.hiloheatingandair.com/services/commercial-hvac-services)
+
+## Ductless Mini-Split
+
+- [Ductless Mini-Split Services in Orange County](https://www.hiloheatingandair.com/services/ductless-mini-split-services)
 
 ## Service Areas
 
@@ -75,18 +83,18 @@
 - [AC Repair Fullerton CA](https://www.hiloheatingandair.com/service-areas/fullerton)
 - [Air Conditioning Repair Garden Grove](https://www.hiloheatingandair.com/service-areas/garden-grove)
 - [AC Repair Huntington Beach CA](https://www.hiloheatingandair.com/service-areas/huntington-beach)
-- [AC Repair & Furnace Repair Irvine](https://www.hiloheatingandair.com/service-areas/irvine)
+- [Air Conditioning Repair Irvine & Furnace Repair Irvine](https://www.hiloheatingandair.com/service-areas/irvine)
 - [AC Repair La Habra CA](https://www.hiloheatingandair.com/service-areas/la-habra)
 - [Furnace Installation Laguna Hills CA](https://www.hiloheatingandair.com/service-areas/laguna-hills)
 - [AC Repair Lake Forest CA](https://www.hiloheatingandair.com/service-areas/lake-forest)
-- [AC Repair, Installation & Heating Repair Los Angeles](https://www.hiloheatingandair.com/service-areas/los-angeles)
+- [Air Conditioning Repair Los Angeles](https://www.hiloheatingandair.com/service-areas/los-angeles)
 - [AC Repair Mission Viejo CA](https://www.hiloheatingandair.com/service-areas/mission-viejo)
-- [Air Conditioning Repair Newport Beach](https://www.hiloheatingandair.com/service-areas/newport-beach)
-- [Furnace Repair in Orange, CA](https://www.hiloheatingandair.com/service-areas/orange)
-- [Air Conditioning Repair Orange County](https://www.hiloheatingandair.com/service-areas/orange-county)
+- [AC Repair Newport Beach](https://www.hiloheatingandair.com/service-areas/newport-beach)
+- [Furnace Repair Orange CA](https://www.hiloheatingandair.com/service-areas/orange)
+- [AC Repair Orange County](https://www.hiloheatingandair.com/service-areas/orange-county)
 - [AC Repair Placentia CA](https://www.hiloheatingandair.com/service-areas/placentia)
 - [Furnace Repair Rancho Santa Margarita](https://www.hiloheatingandair.com/service-areas/rancho-santa-margarita)
-- [AC & Furnace Repair Santa Ana](https://www.hiloheatingandair.com/service-areas/santa-ana)
+- [Air Conditioning Repair Santa Ana & Furnace Repair Santa Ana](https://www.hiloheatingandair.com/service-areas/santa-ana)
 - [HVAC Services in Stanton, CA](https://www.hiloheatingandair.com/service-areas/stanton)
 - [AC Repair Tustin CA](https://www.hiloheatingandair.com/service-areas/tustin)
 - [AC Repair Westminster CA](https://www.hiloheatingandair.com/service-areas/westminster)
@@ -98,34 +106,61 @@
 - [What Nobody Tells You Before You Install a New AC in LA](https://www.hiloheatingandair.com/blogs/ac-installation-los-angeles-guide)
 - [Planning a New Cooling System That Actually Fits Your Home](https://www.hiloheatingandair.com/blogs/ac-installation-los-angeles-planning)
 - [Your AC Just Died. Here's What to Actually Do Before You Panic-Call](https://www.hiloheatingandair.com/blogs/ac-just-died-what-to-do)
+- [AC Leaking Water? Why It Happens in Orange County Homes](https://www.hiloheatingandair.com/blogs/ac-leaking-water-orange-county)
 - [AC Repair in Anaheim: Same-Day & 24/7 Emergency Air Conditioner Repair From a Licensed C-20 Contractor](https://www.hiloheatingandair.com/blogs/ac-repair-anaheim-same-day-emergency)
 - [AC Repair Anaheim: Warning Signs, Common Failures, and Smart Decisions for Homeowners](https://www.hiloheatingandair.com/blogs/ac-repair-anaheim-warning-signs-common-failures)
 - [Keeping Cool in a City That Rarely Gives Your AC a Break](https://www.hiloheatingandair.com/blogs/ac-repair-los-angeles-city-strain)
 - [Why Newport Beach Homeowners Can't Afford to Ignore a Struggling AC Unit](https://www.hiloheatingandair.com/blogs/ac-repair-newport-beach-coastal)
 - [How Geography Shapes the Way Cooling Systems Wear Out in Orange County](https://www.hiloheatingandair.com/blogs/ac-repair-orange-county-geography)
+- [AC Repair vs Replace: How to Decide](https://www.hiloheatingandair.com/blogs/ac-repair-vs-replace)
+- [Why Does My AC Smell? A Guide for Orange County Homes](https://www.hiloheatingandair.com/blogs/ac-smells-musty-burning-orange-county)
 - [Your AC Will Quit On You — Unless You Do This First](https://www.hiloheatingandair.com/blogs/ac-will-quit)
 - [The Anaheim Homeowner's Honest Guide to Getting Your AC Fixed](https://www.hiloheatingandair.com/blogs/anaheim-ac-repair-guide)
 - [Beat the Heat: A Homeowner's Guide to Keeping Your AC System Running Strong](https://www.hiloheatingandair.com/blogs/beat-the-heat-ac-guide)
 - [What Every Business Owner Gets Wrong About Commercial HVAC Services](https://www.hiloheatingandair.com/blogs/commercial-hvac-mistakes)
 - [Commercial HVAC Services in Orange County and Los Angeles: What Business Owners Should Know](https://www.hiloheatingandair.com/blogs/commercial-hvac-services-guide)
+- [Ductless Mini Split Guide: Cost Factors, Pros & Cons](https://www.hiloheatingandair.com/blogs/ductless-mini-split-guide)
 - [When the Heat Dies at the Worst Possible Time: What You Need to Know About Emergency Heating Repair](https://www.hiloheatingandair.com/blogs/emergency-heating-repair)
+- [Furnace Blowing Cold Air? 8 Causes & Fixes](https://www.hiloheatingandair.com/blogs/furnace-blowing-cold-air)
 - [What Homeowners Should Know Before Replacing a Heating System in Laguna Hills](https://www.hiloheatingandair.com/blogs/furnace-installation-laguna-hills)
+- [Furnace Making Noise? What Each Sound Means in Orange County](https://www.hiloheatingandair.com/blogs/furnace-making-noise-orange-county)
 - [Why Heating Systems in a Mild Climate Still Break Down](https://www.hiloheatingandair.com/blogs/furnace-repair-los-angeles-mild-climate)
 - [Reading the Warning Signs Before a Furnace Fails Completely](https://www.hiloheatingandair.com/blogs/furnace-repair-rancho-santa-margarita)
+- [Furnace Short Cycling: 7 Causes and What to Do](https://www.hiloheatingandair.com/blogs/furnace-short-cycling)
+- [Heat Pump vs. Furnace: Which Fits Your Orange County Home?](https://www.hiloheatingandair.com/blogs/heat-pump-vs-furnace-orange-county)
+- [Heat Pump vs Furnace in Southern California: Which Is Better?](https://www.hiloheatingandair.com/blogs/heat-pump-vs-furnace-southern-california)
+- [Heater Blowing Cold Air? A Technician's Diagnostic Guide](https://www.hiloheatingandair.com/blogs/heater-blowing-cold-air-orange-county)
 - [Your Heater Died at 2 AM — Here's Exactly What to Do Next](https://www.hiloheatingandair.com/blogs/heater-died-2am)
 - [The Wide Range of Home Heating Problems Across Los Angeles](https://www.hiloheatingandair.com/blogs/heating-repair-los-angeles-equipment-types)
 - [Staying Warm: A Homeowner's Guide to Heating Repairs](https://www.hiloheatingandair.com/blogs/heating-repairs-los-angeles-guide)
 - [The Home Comfort Habit Most People Skip Until It's Too Late](https://www.hiloheatingandair.com/blogs/home-comfort-habit)
+- [How Long Does an AC Last in Orange County? 12 to 15 Years](https://www.hiloheatingandair.com/blogs/how-long-does-ac-last-orange-county)
+- [How Often Should You Change Your HVAC Filter? (+ MERV Guide)](https://www.hiloheatingandair.com/blogs/how-often-to-change-hvac-filter)
+- [HVAC Duct Repair in Stanton, CA: Signs, Costs to Consider and When to Replace](https://www.hiloheatingandair.com/blogs/hvac-duct-repair-stanton-ca)
+- [HVAC Maintenance Checklist: What a Tune-Up Should Include](https://www.hiloheatingandair.com/blogs/hvac-maintenance-checklist)
 - [HVAC Maintenance Service: What a Real Tune-Up Should Include](https://www.hiloheatingandair.com/blogs/hvac-maintenance-service-what-a-real-tune-up-includes)
 - [The HVAC Replacement Conversation Nobody Prepares You For](https://www.hiloheatingandair.com/blogs/hvac-replacement)
+- [HVAC Replacement Cost in Orange County (2026 Prices)](https://www.hiloheatingandair.com/blogs/hvac-replacement-cost-orange-county)
 - [HVAC System Inspection: What Really Gets Checked and Why It Protects Your Home and Wallet](https://www.hiloheatingandair.com/blogs/hvac-system-inspection)
+- [HVAC System Inspection in Stanton, CA: What to Expect and Why It Matters](https://www.hiloheatingandair.com/blogs/hvac-system-inspection-stanton-ca)
+- [Is Duct Cleaning Worth It in Orange County? An Honest Look](https://www.hiloheatingandair.com/blogs/is-duct-cleaning-worth-it-orange-county)
 - [New HVAC System Installation: What to Verify Before You Sign the Contract](https://www.hiloheatingandair.com/blogs/new-hvac-system-installation-what-to-verify)
 - [Why Seasonal HVAC Maintenance Is the Secret to a Comfortable Home Year-Round](https://www.hiloheatingandair.com/blogs/seasonal-hvac-maintenance)
 - [Why "Set It and Forget It" Doesn't Work for Your HVAC System](https://www.hiloheatingandair.com/blogs/set-it-and-forget-it-hvac)
+- [8 Signs Your Ductwork Needs Repair or Sealing](https://www.hiloheatingandair.com/blogs/signs-ductwork-needs-repair)
 - [Why Skipping HVAC Maintenance Almost Always Costs You More Later](https://www.hiloheatingandair.com/blogs/skipping-hvac-maintenance-costs-more)
+- [Are Smart Thermostats Worth It? Orange County Buyer's Guide](https://www.hiloheatingandair.com/blogs/smart-thermostat-worth-it-orange-county)
 - [Thinking About Ductless Cooling? Here's What a Split System Air Conditioner Installation Really Involves](https://www.hiloheatingandair.com/blogs/split-system-installation)
+- [Thermostat Blank or Not Responding? Orange County Fixes](https://www.hiloheatingandair.com/blogs/thermostat-blank-not-responding-orange-county)
+- [What Size AC Do I Need? Manual J Sizing for Orange County](https://www.hiloheatingandair.com/blogs/what-size-ac-do-i-need-orange-county)
+- [Is a Whole-Home Air Purifier Worth It in Orange County?](https://www.hiloheatingandair.com/blogs/whole-home-air-purifier-worth-it-orange-county)
 - [The Real Reason Your AC Dies in July (And How to Stop It)](https://www.hiloheatingandair.com/blogs/why-ac-dies-in-july)
+- [Why Your House Feels Stuffy With the AC On in Orange County](https://www.hiloheatingandair.com/blogs/why-house-feels-stuffy-with-ac-on-orange-county)
+- [Why Is My AC Leaking Water? 6 Causes & Fixes](https://www.hiloheatingandair.com/blogs/why-is-my-ac-leaking-water)
+- [Why Is One Room Colder Than the Rest of the House?](https://www.hiloheatingandair.com/blogs/why-is-one-room-colder)
+- [Why Is My Energy Bill So High in Winter? Check This First](https://www.hiloheatingandair.com/blogs/winter-energy-bill-high-orange-county)
 
 ## Sitemaps
 
 - [XML sitemap](https://www.hiloheatingandair.com/sitemap.xml)
+- [HTML sitemap](https://www.hiloheatingandair.com/sitemap.html)

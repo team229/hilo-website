@@ -38,7 +38,7 @@ Make sure the gas valve to the furnace is on and that other gas appliances are w
 
 ## 7. Leaky or disconnected ducts
 
-If the furnace is producing heat but some rooms stay cold, [ducts in the attic or crawlspace may be leaking](/services/indoor-air-quality-solutions/hvac-duct-repair) or disconnected, sending warm air where you don’t need it. See signs your ductwork needs repair.
+If the furnace is producing heat but some rooms stay cold, [ducts in the attic or crawlspace may be leaking](/services/indoor-air-quality-solutions/hvac-duct-repair) or disconnected, sending warm air where you don’t need it. See signs your ductwork needs repair. For a single cold room, read why [one room is colder than the others](/blogs/why-is-one-room-colder).
 
 ## 8. Condensate or overheating problems
 

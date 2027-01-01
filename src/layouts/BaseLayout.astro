@@ -18,6 +18,8 @@ interface Props {
   article?: ArticleProp;
   /** Extra class(es) for <body> (e.g. home-page for homepage-only styles). */
   bodyClass?: string;
+  /** Service node for /services/* and /service-areas/* pages (one per page). */
+  service?: { name: string; serviceType: string; description: string; areaServed: { '@type': string; name: string } };
 }
 
 const { 
@@ -28,6 +30,7 @@ const {
   faqSchema,
   article,
   bodyClass = '',
+  service,
 } = Astro.props;
 
 const siteUrl = 'https://www.hiloheatingandair.com';
@@ -188,6 +191,19 @@ if (article) {
   });
 }
 
+if (service) {
+  schemaGraph.push({
+    "@type": "Service",
+    "@id": `${pageCanonical}#service`,
+    "url": pageCanonical,
+    "name": service.name,
+    "serviceType": service.serviceType,
+    "description": service.description,
+    "provider": { "@id": `${siteUrl}/#organization` },
+    "areaServed": service.areaServed,
+  });
+}
+
 const schemaOrg = {
   "@context": "https://schema.org",
   "@graph": schemaGraph,
@@ -268,43 +284,30 @@ const schemaOrg = {
         if (loaded) return;
         loaded = true;
         var w = window, d = document;
-        // Stagger the two third-party bundles: gtag.js (AW config) first, then the
-        // GTM container in a separate idle slot after gtag.js has loaded, so its
-        // boot and the Google tag it injects do not run in the same long task.
-        var gtmStarted = false;
-        function startGtm() {
-          if (gtmStarted) return;
-          gtmStarted = true;
-          w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
-          var j = d.createElement('script');
-          j.async = true;
-          j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-K6JCR8GK';
-          d.head.appendChild(j);
-        }
         var g = d.createElement('script');
         g.async = true;
         g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18314297181';
-        g.onload = function () {
-          if ('requestIdleCallback' in w) w.requestIdleCallback(startGtm, {timeout: 1500});
-          else setTimeout(startGtm, 300);
-        };
-        g.onerror = startGtm;
         d.head.appendChild(g);
-        setTimeout(startGtm, 1800);
+        w.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+        var j = d.createElement('script');
+        j.async = true;
+        j.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-K6JCR8GK';
+        var first = d.getElementsByTagName('script')[0];
+        if (first && first.parentNode) first.parentNode.insertBefore(j, first); else d.head.appendChild(j);
       }
       ['pointerdown', 'mousedown', 'keydown', 'touchstart', 'scroll'].forEach(function (evt) {
         window.addEventListener(evt, loadHiloTags, {once: true, passive: true});
       });
       function scheduleIdle() {
         if ('requestIdleCallback' in window) {
-          window.requestIdleCallback(function () { setTimeout(loadHiloTags, 1200); }, {timeout: 2500});
+          window.requestIdleCallback(function () { setTimeout(loadHiloTags, 1800); }, {timeout: 2500});
         } else {
-          setTimeout(loadHiloTags, 1800);
+          setTimeout(loadHiloTags, 2200);
         }
       }
       if (document.readyState === 'complete') scheduleIdle();
       else window.addEventListener('load', scheduleIdle, {once: true});
-      setTimeout(loadHiloTags, 4500);
+      setTimeout(loadHiloTags, 6500);
     })();
   </script>
   <!-- Global phone click tracking for all tel: links.

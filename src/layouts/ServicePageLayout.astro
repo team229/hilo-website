@@ -36,9 +36,20 @@ const { title, description, heroTitle, heroSubtitle, canonical, robots, faqKey, 
 const faqEntry = faqKey ? faqData[faqKey] : undefined;
 const pageFaqs = faqs ?? faqEntry?.faqs;
 const pageFaqSchema = faqSchema ?? faqEntry?.faqSchema;
+
+// One Service node per service detail page (not on /services or /service-areas).
+const servicePath = Astro.url.pathname.replace(/\/+$/, '');
+const serviceNode = /^\/services\/.+/.test(servicePath)
+  ? {
+      name: heroTitle,
+      serviceType: heroTitle.replace(/\s+in\s+Orange County.*$/i, '').trim(),
+      description,
+      areaServed: { '@type': 'AdministrativeArea', name: 'Orange County' },
+    }
+  : undefined;
 ---
 
-<BaseLayout title={title} description={description} canonical={canonical} robots={robots} faqSchema={pageFaqSchema}>
+<BaseLayout title={title} description={description} canonical={canonical} robots={robots} faqSchema={pageFaqSchema} service={serviceNode}>
   <Header />
   <Breadcrumbs />
   <main>
