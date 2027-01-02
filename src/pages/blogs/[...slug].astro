@@ -655,6 +655,17 @@ const blogFaqSchemas: Record<string, object> = {
       { "@type": "Question", "name": "Do I need a new furnace if one room is cold?", "acceptedAnswer": { "@type": "Answer", "text": "Usually not. If the other rooms are comfortable, the furnace is probably making enough heat. Have the ducts, airflow and insulation checked before you think about replacing it." } }
     ]
   }
+,
+  'why-dryer-takes-so-long-to-dry': {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Why is my dryer hot but the clothes are still wet?", "acceptedAnswer": { "@type": "Answer", "text": "The dryer is making heat, but the damp air is probably not getting out. A clogged lint screen, a crushed hose or a blocked vent is the usual cause. Check the airflow at the outside vent cover." } },
+      { "@type": "Question", "name": "How long should a dryer take to dry a load?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the dryer, the fabric and the size of the load, so compare it with what is normal for your machine. If the same type of load now takes much longer than it used to, check the lint screen and the vent." } },
+      { "@type": "Question", "name": "How often should a dryer vent be cleaned?", "acceptedAnswer": { "@type": "Answer", "text": "About once a year for most homes. Clean it sooner if drying times get longer, or if the vent is long, has many bends or exits through the roof." } },
+      { "@type": "Question", "name": "Can I clean a dryer vent myself?", "acceptedAnswer": { "@type": "Answer", "text": "You can clean the lint screen, check the hose and clear an outside cover you can reach from the ground. Long vents, roof exits and gas dryers are better left to a professional." } }
+    ]
+  }
 };
 
 const faqSchema = blogFaqSchemas[slugKey];
